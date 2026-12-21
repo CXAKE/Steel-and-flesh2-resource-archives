@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/IL2CPP-metadata%20v39-5b6ee1?style=flat-square" alt="IL2CPP metadata v39">
   <img src="https://img.shields.io/badge/Android-arm64--v8a-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android arm64-v8a">
   <img src="https://img.shields.io/badge/包名-com.VS.SteelAndFlesh2-8b5cf6?style=flat-square" alt="package">
-  <img src="https://img.shields.io/badge/文件-8%2C838-0ea5e9?style=flat-square" alt="files">
+  <img src="https://img.shields.io/badge/文件-8%2C839-0ea5e9?style=flat-square" alt="files">
   <img src="https://img.shields.io/badge/体积-约%201.25%20GiB-f59e0b?style=flat-square" alt="size">
 </p>
 
@@ -51,7 +51,7 @@
 | 🌄 `resources/` | 8,730 | 约 1.04 GiB | 6,889 PNG、880 OGG + 880 FSB5、3 MP4、20 字体、12 清单 |
 | 🧠 `code-analysis/` | 103 | 约 215.5 MiB | 1,734 个类型、938 个游戏类、1,051 个关键方法 RVA 索引 |
 | 📚 `docs/` | 2 | 少量 | 资源说明、README 横幅 |
-| **总计** | **8,838** | **约 1.25 GiB** | 已按 GitHub 仓库结构整理（含根目录文件） |
+| **总计** | **8,839** | **约 1.25 GiB** | 已按 GitHub 仓库结构整理（含根目录文件） |
 
 <details>
 <summary><b>📦 资源包内容明细（点击展开）</b></summary>
@@ -217,6 +217,7 @@ column -t -s $'\t' code-analysis/清单/关键方法RVA索引.tsv | less
 
 ## ⚠️ 说明与版权
 
+- 详细版权与使用限制见 [`NOTICE.md`](NOTICE.md)。
 - 本仓库仅用于**技术学习、逆向研究与资源存档**，不是官方发布渠道。
 - 游戏本体、素材、商标及相关内容的版权归原作者/发行方所有；请勿将资源用于商业用途。
 - `dump.cs` 与 `游戏类/` 是 IL2CPP 元数据导出，不代表游戏官方公开源码。
