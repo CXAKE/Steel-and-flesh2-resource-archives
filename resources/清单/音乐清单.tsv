@@ -1,0 +1,18 @@
+﻿序号	名称	时长秒	采样率	声道	资源文件	资源偏移	OGG文件	FSB5文件	备注
+1	Medieval Thoughts - Whole song(Edit)	89.74	48000	2	sharedassets2.resource	0	Medieval Thoughts - Whole song(Edit).ogg	Medieval Thoughts - Whole song(Edit).fsb	Music 脚本播放列表
+2	10. Follow The Heroes	120.56	44100	2	sharedassets2.resource	871776	10. Follow The Heroes.ogg	10. Follow The Heroes.fsb	Music 脚本播放列表
+3	Thermopylae_24_48_T132	144.67	48000	2	sharedassets2.resource	1957664	Thermopylae_24_48_T132.ogg	Thermopylae_24_48_T132.fsb	Music 脚本播放列表
+4	3. Lower The Sail	128.52	44100	2	sharedassets2.resource	3436064	3. Lower The Sail.ogg	3. Lower The Sail.fsb	Music 脚本播放列表
+5	Bonus Theme 1 Tribal Victory(Edit)	96.68	44100	2	sharedassets2.resource	4687296	Bonus Theme 1 Tribal Victory(Edit).ogg	Bonus Theme 1 Tribal Victory(Edit).fsb	Music 脚本播放列表
+6	Teutoburg_24_48	213.96	48000	2	sharedassets2.resource	5765088	Teutoburg_24_48.ogg	Teutoburg_24_48.fsb	Music 脚本播放列表
+7	1. The Entrance	105.64	44100	2	sharedassets2.resource	7803488	1. The Entrance.ogg	1. The Entrance.fsb	Music 脚本播放列表
+8	Knight Thoughts - (Whole song)	103.27	48000	2	sharedassets2.resource	8730432	Knight Thoughts - (Whole song).ogg	Knight Thoughts - (Whole song).fsb	Music 脚本播放列表
+9	Medieval Party - Lg (Edit)	76.56	48000	2	sharedassets2.resource	9692480	Medieval Party - Lg (Edit).ogg	Medieval Party - Lg (Edit).fsb	Music 脚本播放列表
+10	Battle Theme 3 Forward	107.13	44100	2	sharedassets2.resource	10477824	Battle Theme 3 Forward.ogg	Battle Theme 3 Forward.fsb	Music 脚本播放列表
+11	6. Guild Tavern	142.11	44100	2	sharedassets2.resource	11514432	6. Guild Tavern.ogg	6. Guild Tavern.fsb	Music 脚本播放列表
+12	1. To The Sea	133.59	44100	2	sharedassets2.resource	12886336	1. To The Sea.ogg	1. To The Sea.fsb	Music 脚本播放列表
+13	bigbattle_2_FULL(Edit)	101.75	44100	2	sharedassets2.resource	14122624	bigbattle_2_FULL(Edit).ogg	bigbattle_2_FULL(Edit).fsb	Music 脚本播放列表
+14	Tavern Lively (Edit)	86.47	44100	2	sharedassets2.resource	15131552	Tavern Lively (Edit).ogg	Tavern Lively (Edit).fsb	Music 脚本播放列表
+15	Epic Battle #9 (No Drums)	47.20	44100	2	sharedassets2.resource	15920704	Epic Battle #9 (No Drums).ogg	Epic Battle #9 (No Drums).fsb	Music 脚本播放列表
+16	Under the Iron Gates (LOOP)	69.80	44100	2	sharedassets2.resource	16357024	Under the Iron Gates (LOOP).ogg	Under the Iron Gates (LOOP).fsb	Music 脚本播放列表
+17	capture	79.16	44100	2	sharedassets0.resource	0	capture.ogg	capture.fsb	主菜单 AudioSource 循环

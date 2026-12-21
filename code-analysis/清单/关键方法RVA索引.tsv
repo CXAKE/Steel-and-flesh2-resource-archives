@@ -1,0 +1,1052 @@
+﻿类名	方法名	签名	RVA	文件偏移(Offset)	属性
+sc_create_normalmap	SaveTexture	private void SaveTexture(Texture2D _texture, string _path, string _name)	0x1710860	0x170C860	
+sc_animation_man_test	Fade	private void Fade(int _layer)	0x1724078	0x1720078	
+sc_animation_man_test	FadeAll	private void FadeAll()	0x1723D24	0x171FD24	
+sc_animation_man_test	FadeFalse	private void FadeFalse(int _layer)	0x17242DC	0x17202DC	
+sc_animation_man_test	AddLODController	private void AddLODController()	0x1721EB0	0x171DEB0	
+sc_weather	SaveTime	public void SaveTime()	0x172617C	0x172217C	
+sc_nature_creator	AddTerrainGroupObj	private void AddTerrainGroupObj(sc_nature_creator.ClassObjectInfo _obj, Transform _tra, sc_nature_creator.EnumObjectType _type)	0x1729D2C	0x1725D2C	
+sc_nature_creator	AddObjectInfo	public void AddObjectInfo(sc_nature_creator.EnumObjectType _object_type, int _object_index, int _prefab_index, int _texture_index, float _distance)	0x172CAC0	0x1728AC0	
+sc_nature_creator	AddHelpPoints	public void AddHelpPoints(Vector3 _pont, Color _color, int _max_count)	0x172D778	0x1729778	
+AI_Manager	Add	public static void Add(AI_Unit unit)	0x1889674	0x1885674	
+ArmySpawner	LoadFromPool	private GameObject LoadFromPool(ArmySpawner.Unit unit)	0x188A3C0	0x18863C0	
+sc_animation_man	Fade	private void Fade(int _layer)	0x1893998	0x188F998	
+sc_animation_man	Fade	private void Fade(sc_animation_clip _anim, int _layer)	0x1892904	0x188E904	
+sc_animation_man	FadeAll	private void FadeAll()	0x1892460	0x188E460	
+sc_animation_man	AddLODController	private void AddLODController()	0x1893AB8	0x188FAB8	
+sc_animation_rec	SelectWeaponSound	public void SelectWeaponSound()	0x1894C48	0x1890C48	
+sc_animation_rec	SelectWeaponFalse	public void SelectWeaponFalse()	0x1894C4C	0x1890C4C	
+sc_avatar_creator	SaveScreenshot	private IEnumerator SaveScreenshot()	0x1B00068	0x1AFC068	[IteratorStateMachine(typeof(sc_avatar_creator.<SaveScreenshot>d__8))]
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, sc_global_unit _unit, int _interior, Transform _target)	0x1B07794	0x1B03794	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, ClassGlobalMapUnit _unit, int _interior, Transform _target)	0x1B07B98	0x1B03B98	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, ClassGlobalUnit _unit, int _interior, Transform _target)	0x1B07E38	0x1B03E38	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, ClassUnit _unit, int _interior, Transform _target)	0x1B08060	0x1B04060	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, ClassGlobalTypeUnit _unit, int _interior, Transform _target)	0x1B08260	0x1B04260	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, sc_man _unit, int _interior, Transform _target)	0x1B0849C	0x1B0449C	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, int _element, sc_global_unit _unit, int _interior, Transform _target)	0x1B0872C	0x1B0472C	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, int _element, ClassGlobalMapUnit _unit, int _interior, Transform _target)	0x1B0886C	0x1B0486C	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, int _element, ClassGlobalUnit _unit, int _interior, Transform _target)	0x1B088D0	0x1B048D0	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, int _element, ClassUnit _unit, int _interior, Transform _target)	0x1B08934	0x1B04934	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, int _element, ClassGlobalTypeUnit _unit, int _interior, Transform _target)	0x1B08998	0x1B04998	
+sc_dialog	LoadDialogFULL	public void LoadDialogFULL(EnumDialog _dialog, int _element, sc_man _unit, int _interior, Transform _target)	0x1B089FC	0x1B049FC	
+sc_dialog	SetDialogUnit	public void SetDialogUnit(sc_global_unit _unit)	0x1B077F0	0x1B037F0	
+sc_dialog	SetDialogUnit	public void SetDialogUnit(ClassGlobalMapUnit _unit)	0x1B07BF4	0x1B03BF4	
+sc_dialog	SetDialogUnit	public void SetDialogUnit(ClassGlobalUnit _unit)	0x1B07E94	0x1B03E94	
+sc_dialog	SetDialogUnit	public void SetDialogUnit(ClassUnit _unit)	0x1B080BC	0x1B040BC	
+sc_dialog	SetDialogUnit	public void SetDialogUnit(ClassGlobalTypeUnit _unit)	0x1B082BC	0x1B042BC	
+sc_dialog	SetDialogUnit	public void SetDialogUnit(sc_man _unit)	0x1B084F8	0x1B044F8	
+sc_dialog	LoadDialog	public void LoadDialog(EnumDialog _dialog)	0x1B07A64	0x1B03A64	
+sc_dialog	LoadDialog	public void LoadDialog(EnumDialog _dialog, int _element)	0x1B08790	0x1B04790	
+sc_dialog	LoadDialog	public void LoadDialog(ClassDialog _dialog)	0x1B08D50	0x1B04D50	
+sc_dialog	LoadElement	private void LoadElement(ClassDialogElement _element)	0x1B08E6C	0x1B04E6C	
+sc_dialog	PreLoadElement	private void PreLoadElement(ClassDialogElement _element)	0x1B08AEC	0x1B04AEC	
+sc_dialog	LoadQuestion	private void LoadQuestion(ClassDialogElement _element)	0x1B09080	0x1B05080	
+sc_dialog	OpensFightWindow	private bool OpensFightWindow(ClassDialogElement _element)	0x1B0AB78	0x1B06B78	
+sc_dialog	LoadResetElement	private void LoadResetElement()	0x1B0ABE8	0x1B06BE8	
+sc_dialog	LoadQuitElement	private void LoadQuitElement()	0x1B0AC90	0x1B06C90	
+sc_dialog	LoadAnswer	private string LoadAnswer(ClassAnswer[] _element)	0x1B08FB0	0x1B04FB0	
+sc_dialog	LoadAnswerElement	private string LoadAnswerElement(ClassAnswer _answer)	0x1B0ACA8	0x1B06CA8	
+sc_dialog	GetLanguageDialog	private string GetLanguageDialog(int _index)	0x1B0AF74	0x1B06F74	
+sc_dialog	GetLanguageDialog	private string GetLanguageDialog(int _index, ClassDialogInsert _insert)	0x1B0CE68	0x1B08E68	
+sc_dialog	GetLanguageDialog	private string GetLanguageDialog(string _text, ClassDialogInsert _insert)	0x1B0CFE0	0x1B08FE0	
+sc_dialog	GetLanguageDialogInsert	private string GetLanguageDialogInsert(int _index, string _insert_symbol, string _insert_text)	0x1B0D0DC	0x1B090DC	
+sc_dialog	GetPriceGlobalUnit	private int GetPriceGlobalUnit(sc_global_unit _unit, int _index)	0x1B0A7B8	0x1B067B8	
+sc_dialog	AddMoney	private void AddMoney(int _money)	0x1B0BC10	0x1B07C10	
+sc_dialog	AddPlayerRelation	public void AddPlayerRelation(int _relation)	0x1B10314	0x1B0C314	
+sc_add_global_builds	AddBuilds	public void AddBuilds()	0x1BABB7C	0x1BA7B7C	
+sc_clan_ai.ClassArmy	AddUnits	public void AddUnits(List<sc_global_unit> _units)	0x1BACDA4	0x1BA8DA4	[Serializable]
+sc_clan_ai.ClassArmy	RemoveUnit	public void RemoveUnit(sc_global_unit _unit)	0x1BAEDB4	0x1BAADB4	
+sc_clan_ai.ClassArmy	IsPlayerOnly	public bool IsPlayerOnly()	0x1BAF148	0x1BAB148	
+sc_clan_ai.ClassArmy	GetLordLeader	public sc_global_unit GetLordLeader()	0x1BAE498	0x1BAA498	
+sc_clan_ai.ClassArmy	SetLeader	public void SetLeader(sc_global_unit _unit)	0x1BAF40C	0x1BAB40C	
+sc_clan_ai.ClassArmy	SetBestLeader	public void SetBestLeader(bool _player)	0x1BAC8EC	0x1BA88EC	
+sc_clan_ai.ClassArmy	CheckLeader	public void CheckLeader()	0x1BAEEE0	0x1BAAEE0	
+sc_clan_ai.ClassArmy	GetUnitsAliveCount	public int GetUnitsAliveCount()	0x1BAF464	0x1BAB464	
+sc_clan_ai.ClassArmy	GetUnitsCount	public int GetUnitsCount()	0x1BAF508	0x1BAB508	
+sc_clan_ai	IsReadyToAttack	public bool IsReadyToAttack(int _count)	0x1BAD32C	0x1BA932C	
+sc_clan_ai	IsReadyToDefence	public bool IsReadyToDefence(int _count)	0x1BADBF4	0x1BA9BF4	
+sc_clan_ai	IsPlayerInArmy	private bool IsPlayerInArmy(List<sc_global_unit> _units)	0x1BAD62C	0x1BA962C	
+sc_clan_ai	FindEnemyClan	private ClassClan FindEnemyClan()	0x1BAE914	0x1BAA914	
+sc_global_bot	IsArmySiege	public bool IsArmySiege()	0x1BB01C8	0x1BAC1C8	
+sc_global_bot	IsArmyLeader	public bool IsArmyLeader()	0x1BB0318	0x1BAC318	
+sc_global_bot	Siege	public void Siege(sc_global_unit _unit)	0x1BB1294	0x1BAD294	
+sc_global_bot	SiegeFalse	public void SiegeFalse()	0x1BB12EC	0x1BAD2EC	
+sc_global_bot	CheckSiegePower	private void CheckSiegePower()	0x1BB03F0	0x1BAC3F0	
+sc_global_build	LoadSettings	private void LoadSettings()	0x1BB1D64	0x1BADD64	
+sc_global_build	Siege	public void Siege(sc_global_unit _unit)	0x1BB1B98	0x1BADB98	
+sc_global_build	SiegeAttack	private void SiegeAttack()	0x1BB2044	0x1BAE044	
+sc_global_build	SiegeFalse	public void SiegeFalse()	0x1BB2064	0x1BAE064	
+sc_global_build	AddRecruit	private void AddRecruit()	0x1BB2084	0x1BAE084	
+sc_global_build	AddMercenary	private void AddMercenary()	0x1BB2224	0x1BAE224	
+sc_global_build	AddProducts	private void AddProducts()	0x1BB2530	0x1BAE530	
+sc_global_build	AddProduct	public void AddProduct(ClassInventoryItem _item)	0x1BB2C78	0x1BAEC78	
+sc_global_build	AddProductPrice	public void AddProductPrice(ClassInventoryItem _item, int _value)	0x1BB2BF8	0x1BAEBF8	
+sc_global_build_set	AddBuild	public void AddBuild()	0x1BCED24	0x1BCAD24	
+sc_global_fight	Fight	private void Fight()	0x1BCF400	0x1BCB400	
+sc_global_fight	ColculateUnits	public void ColculateUnits()	0x1BCFBC0	0x1BCBBC0	
+sc_global_fight	UpdateUnits	private void UpdateUnits()	0x1BCF4A8	0x1BCB4A8	
+sc_global_game	CheckSquadStamina	private void CheckSquadStamina()	0x1BB55AC	0x1BB15AC	
+sc_global_game	SquadStaminaCamp	private void SquadStaminaCamp()	0x1BB6ECC	0x1BB2ECC	
+sc_global_game	DeclareWarClan	private void DeclareWarClan()	0x1BB6FE4	0x1BB2FE4	
+sc_global_game	RestoreWoundedUnits	private void RestoreWoundedUnits()	0x1BB7FB4	0x1BB3FB4	
+sc_global_game	TrainingSquad	private void TrainingSquad()	0x1BB90D8	0x1BB50D8	
+sc_global_game	AddTask	public void AddTask()	0x1BB9E48	0x1BB5E48	
+sc_global_game	LoadTask	private void LoadTask()	0x1BBAB58	0x1BB6B58	
+sc_global_game	HungerUnits	private void HungerUnits()	0x1BBB950	0x1BB7950	
+sc_global_game	SquadStamina	private void SquadStamina()	0x1BBCC8C	0x1BB8C8C	
+sc_global_game	AddFlagFightSpirit	private void AddFlagFightSpirit()	0x1BBDEC8	0x1BB9EC8	
+sc_global_game	AddPoliticalStats	private void AddPoliticalStats()	0x1BBE2A4	0x1BBA2A4	
+sc_global_game	AddStartMoney	private void AddStartMoney()	0x1BC0D84	0x1BBCD84	
+sc_global_game	SetPlayer	public void SetPlayer(Transform _player)	0x1BC0D9C	0x1BBCD9C	
+sc_global_game	HitUnit	public void HitUnit(sc_global_unit _unit1, sc_global_unit _unit2, bool _ready_to_fight)	0x1BC0F80	0x1BBCF80	
+sc_global_game	AddTeamFight	public void AddTeamFight(sc_global_unit _unit1, sc_global_unit _unit2, bool _friend)	0x1BC3DD8	0x1BBFDD8	
+sc_global_game	HUAddSiegeWeapon	public void HUAddSiegeWeapon(sc_global_unit _unit, int _team)	0x1BC373C	0x1BBF73C	
+sc_global_game	CreateGlobalFight	public void CreateGlobalFight(sc_global_unit _unit1, sc_global_unit _unit2)	0x1BC40C4	0x1BC00C4	
+sc_global_game	GlobalFight	public ClassAutoFightUnit GlobalFight(List<sc_global_unit> units1, List<sc_global_unit> units2, int _fight_scale)	0x1BC4EBC	0x1BC0EBC	
+sc_global_game	GFAddFightUnits	private int GFAddFightUnits(List<sc_global_unit> _units)	0x1BC5190	0x1BC1190	
+sc_global_game	GFAddExperience	private void GFAddExperience(sc_global_unit _global_unit, ClassGlobalTypeUnit _dead_unit)	0x1BC5504	0x1BC1504	
+sc_global_game	GFDamageUnit	private ClassGlobalTypeUnit GFDamageUnit(sc_global_unit _global_unit, ClassAutoFightUnit _loss, int _unit_loss)	0x1BC53CC	0x1BC13CC	
+sc_global_game	EndFight	public void EndFight(List<sc_global_unit> unit_0, List<sc_global_unit> unit_1, List<sc_global_unit> unit_all_0, List<sc_global_unit> unit_all_1, Transform _fight, bool _end_fight)	0x1BC57A4	0x1BC17A4	
+sc_global_game	AddDeclareWar	public void AddDeclareWar(int clan_0, int clan_1, int _reason, string _reason_text, bool _clan_1_aggressor)	0x1BC67D0	0x1BC27D0	
+sc_global_game	ActivateUnits	public void ActivateUnits(bool _active)	0x1BC6968	0x1BC2968	
+sc_global_game	FightInfo	public void FightInfo()	0x1BC6B64	0x1BC2B64	
+sc_global_game	AddInfo	public void AddInfo()	0x1BC6CC8	0x1BC2CC8	
+sc_global_game	AddMoney	public void AddMoney(int _money, bool _visual)	0x1BC7734	0x1BC3734	
+sc_global_game	AddSoldersOldClan	public bool AddSoldersOldClan(ClassGlobalTypeUnit temp_solders)	0x1BC7804	0x1BC3804	
+sc_global_game	AddProductBuisness	private void AddProductBuisness()	0x1BC796C	0x1BC396C	
+sc_global_game	Siege	public void Siege(sc_global_unit _unit, int _clan)	0x1BC859C	0x1BC459C	
+sc_global_game	OpenTaskInfo	private void OpenTaskInfo(string _text)	0x1BC92B4	0x1BC52B4	
+sc_global_game	PlayerTownAttack	public void PlayerTownAttack(int _clan, sc_global_unit _unit)	0x1BC883C	0x1BC483C	
+sc_global_game	MiddleClanPos	public Vector3 MiddleClanPos(ClassClan _clan)	0x1BBAC18	0x1BB6C18	
+sc_global_game	NearClanFriend	public ClassClan NearClanFriend(ClassClan _clan, int _buildings, bool _peace_time)	0x1BBE5F4	0x1BBA5F4	
+sc_global_game	LowClanFriend	public ClassClan LowClanFriend(ClassClan _clan)	0x1BC9818	0x1BC5818	
+sc_global_game	HighClanEnemy	public ClassClan HighClanEnemy(ClassClan _clan)	0x1BC99A4	0x1BC59A4	
+sc_global_game	ClanTribute	public ClassClan ClanTribute(ClassClan _clan)	0x1BC9B28	0x1BC5B28	
+sc_global_game	ClanFriendCount	public int ClanFriendCount(ClassClan _clan)	0x1BC9CC4	0x1BC5CC4	
+sc_global_game	ClanEnemyCount	public int ClanEnemyCount(ClassClan _clan)	0x1BC9E18	0x1BC5E18	
+sc_global_game	VisualSave	public void VisualSave()	0x1BC9F6C	0x1BC5F6C	
+sc_global_game	SaveAfterMessage	public void SaveAfterMessage()	0x1BB46C8	0x1BB06C8	
+sc_global_game	InfoAdd	public void InfoAdd(string _text)	0x1BB62A4	0x1BB22A4	
+sc_global_game	AddFame	public void AddFame(int _num)	0x1BC6D28	0x1BC2D28	
+sc_global_game	AddRespect	public void AddRespect(int _num)	0x1BB62C8	0x1BB22C8	
+sc_global_game	AddThrone	public void AddThrone(int _num)	0x1BB6528	0x1BB2528	
+sc_global_game	AddLordSupport	public void AddLordSupport(int _num)	0x1BB6788	0x1BB2788	
+sc_global_game	AddSpirit	public void AddSpirit(int _num)	0x1BB52A0	0x1BB12A0	
+sc_global_game	AddSquadStamina	public void AddSquadStamina(int _num)	0x1BB56EC	0x1BB16EC	
+sc_global_game	AddSkillExperience	public void AddSkillExperience(EnumSkill _skill, int _exp, bool _mex)	0x1BC9F78	0x1BC5F78	
+sc_global_game	AddSkillScore	public void AddSkillScore(EnumSkill _skill, int _exp)	0x1BCA310	0x1BC6310	
+sc_global_game	AddClanRespect	public void AddClanRespect(int _clan1, int _clan2, int _respect)	0x1BC5DC8	0x1BC1DC8	
+sc_global_game	AddClanEnemiesRespect	public void AddClanEnemiesRespect(int _clan)	0x1BC6398	0x1BC2398	
+sc_global_game	FindNearBuildClan	public sc_global_unit FindNearBuildClan(int _clan, Vector3 _pos)	0x1BCA69C	0x1BC669C	
+sc_global_game	FindBuildClan	public sc_global_unit FindBuildClan(int _clan, Vector3 _pos, float _distance)	0x1BCAA24	0x1BC6A24	
+sc_global_game	SetLandscapePlayer	public void SetLandscapePlayer()	0x1BCB480	0x1BC7480	
+sc_global_game	GetLandscapeBattleScene	public EnumScene GetLandscapeBattleScene()	0x1BC35B0	0x1BBF5B0	
+sc_global_game	LoadFonCastle	public void LoadFonCastle()	0x1BCB398	0x1BC7398	
+sc_global_game	AddFightMessages	private void AddFightMessages()	0x1BB3778	0x1BAF778	
+sc_global_game	GetClanBuildings	public List<Transform> GetClanBuildings(ClassClan _clan)	0x1BCBFA8	0x1BC7FA8	
+sc_global_game	GetClanBuildings	public List<Transform> GetClanBuildings(int _clan)	0x1BCC130	0x1BC8130	
+sc_global_game	AddQueuedInfo	private void AddQueuedInfo(string _text, string _help, int _image, bool _save)	0x1BC96EC	0x1BC56EC	
+sc_global_game	AddUnionDuty	private void AddUnionDuty(int _aggressor, int _target)	0x1BC6674	0x1BC2674	
+sc_global_game	IsBotUnionClan	private bool IsBotUnionClan(int _clan)	0x1BCD7D0	0x1BC97D0	
+sc_global_game	SendPlayerUnionHelp	public void SendPlayerUnionHelp(sc_global_unit _target)	0x1BCE518	0x1BCA518	
+sc_global_game	UnionClanName	private string UnionClanName(int _clan)	0x1BCC7A0	0x1BC87A0	
+sc_global_game	IsPlayerUnion	private bool IsPlayerUnion(int _clan1, int _clan2)	0x1BCC7E4	0x1BC87E4	
+sc_global_move	IsReadyToArmy	public bool IsReadyToArmy(bool _player)	0x1BD2638	0x1BCE638	
+sc_global_move	UpdatePlayerRelation	public void UpdatePlayerRelation()	0x1BD2C5C	0x1BCEC5C	
+sc_global_player	PlayerArmy	public void PlayerArmy(sc_clan_ai.ClassArmy _army)	0x1BD2A98	0x1BCEA98	
+sc_global_player	FindNearUnit	private List<sc_global_unit> FindNearUnit(Vector3 _position)	0x1BD4268	0x1BD0268	
+sc_global_player	Save	public void Save()	0x1BD4914	0x1BD0914	
+sc_global_player	Load	private void Load()	0x1BD3D84	0x1BCFD84	
+sc_global_player	AddStartMoney	public void AddStartMoney()	0x1BD4DE0	0x1BD0DE0	
+sc_global_unit	AddSoldierTimer	private void AddSoldierTimer()	0x1BD5EF8	0x1BD1EF8	
+sc_global_unit	RestoreWoundedUnits	private void RestoreWoundedUnits()	0x1BD600C	0x1BD200C	
+sc_global_unit	AddWoundedUnits	private void AddWoundedUnits()	0x1BD674C	0x1BD274C	
+sc_global_unit	SetIgnoreUnit	public void SetIgnoreUnit(int _unit)	0x1BD68A0	0x1BD28A0	
+sc_global_unit	CheckIgnoreUnit	private void CheckIgnoreUnit()	0x1BD53C4	0x1BD13C4	
+sc_global_unit	IgnoreUnitFalse	private void IgnoreUnitFalse()	0x1BD68B8	0x1BD28B8	
+sc_global_unit	RomoveAllUnits	public void RomoveAllUnits()	0x1BD6B34	0x1BD2B34	
+sc_global_unit	SetSquadSkills	public void SetSquadSkills()	0x1BD51E4	0x1BD11E4	
+sc_global_unit	AddUnits	public void AddUnits(bool _add, List<ClassGlobalTypeUnit> _units)	0x1BD6D24	0x1BD2D24	
+sc_global_unit	AddSolders	public void AddSolders(ClassGlobalTypeUnit _solders)	0x1BD6EE0	0x1BD2EE0	
+sc_global_unit	AddSoldersSingle	public void AddSoldersSingle(ClassGlobalTypeUnit _solders, bool _insert, bool _add_alive)	0x1BD7090	0x1BD3090	
+sc_global_unit	AddSoldersNew	public void AddSoldersNew(ClassGlobalTypeUnit _solders)	0x1BD7314	0x1BD3314	
+sc_global_unit	AddSoldersClan	public void AddSoldersClan(int _min, int _max)	0x1BD7558	0x1BD3558	
+sc_global_unit	AddSoldersOldClan	public void AddSoldersOldClan(int _min, int _max)	0x1BD63D8	0x1BD23D8	
+sc_global_unit	HitUnit	public void HitUnit(sc_global_unit _unit)	0x1BD2CCC	0x1BCECCC	
+sc_global_unit	FightFalse	public void FightFalse()	0x1BCFECC	0x1BCBECC	
+sc_global_unit	NewClan	public void NewClan(int _clan)	0x1BD779C	0x1BD379C	
+sc_global_unit	CheckNewClan	public void CheckNewClan(int _clan)	0x1BD7B0C	0x1BD3B0C	
+sc_global_unit	AddToSector	private void AddToSector()	0x1BD5438	0x1BD1438	
+sc_global_unit	LoadName	private void LoadName()	0x1BD8474	0x1BD4474	
+sc_global_unit	LoadNameText	public void LoadNameText()	0x1BD5204	0x1BD1204	
+sc_global_unit	GetLeaderAvatar	public Sprite GetLeaderAvatar()	0x1BD871C	0x1BD471C	
+sc_global_unit	GetClan	public ClassClan GetClan()	0x1BD89C8	0x1BD49C8	
+sc_global_unit	IsKing	public bool IsKing()	0x1BD8B0C	0x1BD4B0C	
+sc_global_unit	IsKingOrWarlord	public bool IsKingOrWarlord()	0x1BD8B4C	0x1BD4B4C	
+sc_global_unit	IsPlayerClan	public bool IsPlayerClan()	0x1BD8B70	0x1BD4B70	
+sc_global_unit	IsReadySoldiers	public bool IsReadySoldiers()	0x1BD8BB0	0x1BD4BB0	
+sc_global_unit	IsReadyAndRestoreSoldiers	public bool IsReadyAndRestoreSoldiers()	0x1BD8C30	0x1BD4C30	
+sc_global_unit	IsReadyAndRestoreSoldiers	public bool IsReadyAndRestoreSoldiers(int _percent)	0x1BD27A4	0x1BCE7A4	
+sc_global_unit	IsNeedLeadership	public bool IsNeedLeadership()	0x1BD2734	0x1BCE734	
+sc_global_unit	AddPlayerRelation	public void AddPlayerRelation(int _relation)	0x1BD8CA4	0x1BD4CA4	
+global_windows	OpenArmorPreview	public void OpenArmorPreview(int _object)	0x1BDA980	0x1BD6980	
+global_windows	OpenExchangeUnits	public void OpenExchangeUnits(sc_global_unit _unit_0, sc_global_unit _unit_1, int _interior)	0x1BDAEC8	0x1BD6EC8	
+global_windows	OpenBattlePrisoners	public bool OpenBattlePrisoners()	0x1BDAF38	0x1BD6F38	
+global_windows	CanOpenBattlePrisoners	public bool CanOpenBattlePrisoners()	0x1BDB024	0x1BD7024	
+global_windows	LoadLevel	public void LoadLevel(int _level)	0x1BDB174	0x1BD7174	
+global_windows	LoadScene	public void LoadScene()	0x1BDB23C	0x1BD723C	
+global_windows	LoadRate	public void LoadRate()	0x1BD8EDC	0x1BD4EDC	
+global_windows	LoadShopObjects	private void LoadShopObjects()	0x1BDBCBC	0x1BD7CBC	
+global_windows	CalculateUnitsPower	public int CalculateUnitsPower(List<sc_global_unit> _units)	0x1BDBEB0	0x1BD7EB0	
+global_windows	SiegeCamp	public void SiegeCamp()	0x1BDBF58	0x1BD7F58	
+global_windows	SiegeCampFalse	public void SiegeCampFalse()	0x1BDBFD8	0x1BD7FD8	
+global_windows	OpenInfo_Save_Damaged	public void OpenInfo_Save_Damaged()	0x1BDC448	0x1BD8448	
+global_windows	OI_Save_Damaged_Menu	public void OI_Save_Damaged_Menu()	0x1BDC604	0x1BD8604	
+global_windows	AddInfoAccept	public void AddInfoAccept(UnityAction _action)	0x1BDC810	0x1BD8810	
+global_windows	AddInfoReject	public void AddInfoReject(UnityAction _action)	0x1BDC8B4	0x1BD88B4	
+global_windows	AcceptSiegeCamp	public void AcceptSiegeCamp()	0x1BDCC00	0x1BD8C00	
+sc_arena	get_CanFight	public bool get_CanFight()	0x1BDD79C	0x1BD979C	
+sc_arena	Fight	public void Fight()	0x1BDD8F8	0x1BD98F8	
+sc_arena	StartPlayerGame	public void StartPlayerGame()	0x1BDE47C	0x1BDA47C	
+sc_arena	StartFight	public void StartFight()	0x1BDE600	0x1BDA600	
+sc_arena	CreatePlayer	private void CreatePlayer(int _man, int _team, bool _player)	0x1BDE1A0	0x1BDA1A0	
+sc_arena	LoadPoints	private void LoadPoints()	0x1BDDCAC	0x1BD9CAC	
+sc_fight	SetFightUnits	public void SetFightUnits(List<ClassGlobalMapUnit> _FU_0, List<ClassGlobalMapUnit> _FU_1, int _catapults_0, int _catapults_1)	0x1BDF3B8	0x1BDB3B8	
+sc_fight	CreateFight	private void CreateFight()	0x1BE01EC	0x1BDC1EC	
+sc_fight	IsSiegeAttackTeam	private bool IsSiegeAttackTeam(int _team)	0x1BE0DF8	0x1BDCDF8	
+sc_fight	GetSiegeAttackStep	private float GetSiegeAttackStep(ClassFS _fs)	0x1BE0E8C	0x1BDCE8C	
+sc_fight	SetSiegeAttackFormation	private void SetSiegeAttackFormation(int _team)	0x1BE116C	0x1BDD16C	
+sc_fight	CheckStuckUnits	private void CheckStuckUnits()	0x1BE1260	0x1BDD260	
+sc_fight	GetStuckUnit	private sc_fight.ClassStuckUnit GetStuckUnit(sc_man _man)	0x1BE199C	0x1BDD99C	
+sc_fight	IsUnitReachable	private bool IsUnitReachable(sc_man _man, List<sc_man> _enemies)	0x1BE1B68	0x1BDDB68	
+sc_fight	MoveStuckUnit	private bool MoveStuckUnit(sc_man _man, List<sc_man> _enemies)	0x1BE1BE8	0x1BDDBE8	
+sc_fight	SetStuckUnitPosition	private void SetStuckUnitPosition(sc_man _man, Vector3 _point)	0x1BE22F4	0x1BDE2F4	
+sc_fight	LoadFightUnits	public void LoadFightUnits()	0x1BE2588	0x1BDE588	
+sc_fight	GetFightScale	public int GetFightScale(int _team)	0x1BE41B8	0x1BE01B8	
+sc_fight	GetFightScaleMax	public int GetFightScaleMax()	0x1BE41DC	0x1BE01DC	
+sc_fight	CreateFightUnits	private void CreateFightUnits()	0x1BE3960	0x1BDF960	
+sc_fight	AddSupport	private void AddSupport()	0x1BE5420	0x1BE1420	
+sc_fight	AddCatapults	private void AddCatapults(sf_spawn_point _point_0, sf_spawn_point _point_1)	0x1BE34BC	0x1BDF4BC	
+sc_fight	LoadRecources	private void LoadRecources()	0x1BE0028	0x1BDC028	
+sc_fight	LoadRecourcesObject	private void LoadRecourcesObject()	0x1BE5F7C	0x1BE1F7C	
+sc_fight	DeathUnit	public void DeathUnit(ClassFU _unit)	0x1BE618C	0x1BE218C	
+sc_fight	AddExperience	public void AddExperience(ClassFU _unit, int _exp)	0x1BE65AC	0x1BE25AC	
+sc_fight	CalculateUnits	private void CalculateUnits()	0x1BE3FA0	0x1BDFFA0	
+sc_fight	OpenEndFightWin	private void OpenEndFightWin()	0x1BE6B50	0x1BE2B50	
+sc_fight	EndFight	public void EndFight()	0x1BE6CD0	0x1BE2CD0	
+sc_fight	BackFight	public void BackFight()	0x1BE6D74	0x1BE2D74	
+sc_fight	OpenFightLossWindow	private void OpenFightLossWindow()	0x1BE6BFC	0x1BE2BFC	
+sc_fight	Restart	public void Restart()	0x1BE6D90	0x1BE2D90	
+sc_fight	FightReady	public void FightReady()	0x1BE10AC	0x1BDD0AC	
+sc_fight	AddStones	public void AddStones()	0x1BDF4CC	0x1BDB4CC	
+sc_fight	SaveUnits	public void SaveUnits()	0x1BE70DC	0x1BE30DC	
+sc_fight	Damage0	private void Damage0()	0x1BE0A48	0x1BDCA48	
+sc_fight	Damage1	private void Damage1()	0x1BE0C04	0x1BDCC04	
+sc_fight	CreateSiegeWeapons	private void CreateSiegeWeapons(bool _support)	0x1BE41EC	0x1BE01EC	
+sc_fight	ReadyToFight	public void ReadyToFight()	0x1BE72DC	0x1BE32DC	
+sc_town	CreatePlayer	public void CreatePlayer()	0x1BE8774	0x1BE4774	
+sc_town	AddProcent	private void AddProcent()	0x1BE8974	0x1BE4974	
+sc_town	SpawnManInterior	private void SpawnManInterior(sc_interior _interior, int _man)	0x1BEB798	0x1BE7798	
+sc_town	LoadTown	private void LoadTown()	0x1BE8534	0x1BE4534	
+sc_town	LoadInterior	private void LoadInterior()	0x1BE890C	0x1BE490C	
+sc_animator	SelectWeaponSound	public void SelectWeaponSound()	0x1BEC63C	0x1BE863C	
+sc_animator	SelectWeaponFalse	public void SelectWeaponFalse()	0x1BEC6C0	0x1BE86C0	
+sc_body_death	Load	private void Load()	0x1BEC7DC	0x1BE87DC	
+sc_body_death	AddDelete	private void AddDelete()	0x1BECB58	0x1BE8B58	
+sc_bot	SetSquad	public void SetSquad(Transform _target, EnumSquadCommand _command)	0x1BF0840	0x1BEC840	
+sc_bot	GoToSiege	public void GoToSiege(sc_siege _siege)	0x1BF0DA4	0x1BECDA4	
+sc_bot_town	LoadDialogParams	private void LoadDialogParams()	0x1C08FD8	0x1C04FD8	
+sc_horse	SetTeamSpawn	public void SetTeamSpawn(int _team)	0x1C0BF00	0x1C07F00	
+sc_horse	AddAnimClips	private void AddAnimClips()	0x1C0C3C0	0x1C083C0	
+sc_horse	Damage	public void Damage(float _damage, int _material, sc_man _killer)	0x1C0C680	0x1C08680	
+sc_horse	DamagePUN	public void DamagePUN(int _damage)	0x1C0CBD8	0x1C08BD8	[PunRPC]
+sc_horse	DamageALLPUN	public void DamageALLPUN()	0x1C0CB2C	0x1C08B2C	[PunRPC]
+sc_horse	AddLODController	private void AddLODController()	0x1C0C474	0x1C08474	
+sc_horse	AddDeathController	private sc_body_death AddDeathController()	0x1C0CBF4	0x1C08BF4	
+sc_man	LoadParams	private void LoadParams()	0x1BF24A4	0x1BEE4A4	
+sc_man	AddScriptBot	private void AddScriptBot()	0x1BFAFA4	0x1BF6FA4	
+sc_man	FindPlayerInfo	public void FindPlayerInfo()	0x1BFBEDC	0x1BF7EDC	
+sc_man	HitWeapon	public void HitWeapon()	0x1BF6CB8	0x1BF2CB8	
+sc_man	HitUnit	public void HitUnit(sc_unit _unit)	0x1BFCEF0	0x1BF8EF0	
+sc_man	CalculateDamage	public float CalculateDamage(float _velocity)	0x1BFD2CC	0x1BF92CC	
+sc_man	HitWeaponVisual	public void HitWeaponVisual(sc_man.EnumWeaponHit _type, int _material1, int _material2)	0x1BFC4FC	0x1BF84FC	
+sc_man	HitWeaponVisualPUN	public void HitWeaponVisualPUN(int _type, int _material1, int _material2)	0x1BFD730	0x1BF9730	[PunRPC]
+sc_man	Damage	public float Damage(float _power, Vector3 _position, int _material, sc_man _killer, int _direction, EnumDamageType _type)	0x1BF73C8	0x1BF33C8	
+sc_man	DamagePUN	public void DamagePUN(float _damage, int _material, int _type)	0x1BFE9FC	0x1BFA9FC	[PunRPC]
+sc_man	ShieldDamage	public void ShieldDamage(int _power, int _material, sc_man _killer)	0x1BFD378	0x1BF9378	
+sc_man	ShieldDamagePUN	public void ShieldDamagePUN(float _damage, int _material)	0x1BFFADC	0x1BFBADC	[PunRPC]
+sc_man	ActivateWeaponCollider	public void ActivateWeaponCollider(bool _activate)	0x1BFF2C4	0x1BFB2C4	
+sc_man	StaminaWeapon	private void StaminaWeapon()	0x1C00090	0x1BFC090	
+sc_man	SelectWeaponSound	public void SelectWeaponSound()	0x1C0073C	0x1BFC73C	
+sc_man	SelectWeaponFalse	public void SelectWeaponFalse()	0x1BFBBFC	0x1BF7BFC	
+sc_man	PlaySoundEffectLanguage	public void PlaySoundEffectLanguage(ClassAudioClip[] _sound, bool _loop)	0x1C00F48	0x1BFCF48	
+sc_man	VoiceSiegeForce	public void VoiceSiegeForce()	0x1C012A4	0x1BFD2A4	
+sc_man	CheeringPlayer	public void CheeringPlayer()	0x1C012AC	0x1BFD2AC	
+sc_man	HorseDamage	public void HorseDamage(int _health)	0x1C01BAC	0x1BFDBAC	
+sc_man	UseSiege	public void UseSiege(sc_siege _siege)	0x1C01D44	0x1BFDD44	
+sc_man	UnuseSiege	public void UnuseSiege()	0x1BF61E0	0x1BF21E0	
+sc_man	Fight	public void Fight(bool _can_attack)	0x1BFFEAC	0x1BFBEAC	
+sc_man	FightFalse	public void FightFalse()	0x1BF7840	0x1BF3840	
+sc_man	SetUnit	public void SetUnit(ClassGlobalUnit _unit)	0x1BF24C4	0x1BEE4C4	
+sc_man	SetShadow	private void SetShadow()	0x1C037C8	0x1BFF7C8	
+sc_man	CreateHead	public void CreateHead(int _head, int _hair, int _beard, int _face, int _color_hair, int _color_beard)	0x1C04798	0x1C00798	
+sc_man	CreateArmor	public Transform CreateArmor(Transform _object, ClassObject _object_class, int _object_index, Transform _bone)	0x1C06B24	0x1C02B24	
+sc_man	CreateWeaponController	public void CreateWeaponController()	0x1C071C8	0x1C031C8	
+sc_man	SelectWeaponNetwork	public void SelectWeaponNetwork(int _weapon, bool _shield)	0x1BFA0D4	0x1BF60D4	
+sc_man	AddWeapon	public void AddWeapon(int _index)	0x1C04FA8	0x1C00FA8	
+sc_man	CreateWeapon	public void CreateWeapon(ClassWeapon _weapon)	0x1C05440	0x1C01440	
+sc_man	WeaponSelect	public void WeaponSelect(int _index, bool _shield, bool _ignore_kick)	0x1C01FE8	0x1BFDFE8	
+sc_man	WeaponSelectIndex	public void WeaponSelectIndex(int _index)	0x1C07394	0x1C03394	
+sc_man	WeaponSelectCurrent	public void WeaponSelectCurrent()	0x1C02940	0x1BFE940	
+sc_man	WeaponSelectCharacter	public void WeaponSelectCharacter()	0x1C05144	0x1C01144	
+sc_man	WeaponSelectRandom	public void WeaponSelectRandom(bool _without_hands)	0x1C07444	0x1C03444	
+sc_man	WeaponSelectAnim	public void WeaponSelectAnim()	0x1C074C0	0x1C034C0	
+sc_man	NextWeapon	public void NextWeapon(bool _next)	0x1C07544	0x1C03544	
+sc_man	CalculateArmor	private void CalculateArmor()	0x1C06EEC	0x1C02EEC	
+sc_man	SetPlayerInfo	public void SetPlayerInfo(sc_player_info _player_info)	0x1C07EFC	0x1C03EFC	
+sc_man	SetPlayerInfoPUN	public void SetPlayerInfoPUN(int _viewID)	0x1C07F2C	0x1C03F2C	[PunRPC]
+sc_man	AddLODController	private void AddLODController()	0x1C068B0	0x1C028B0	
+sc_man	AddDeathController	private sc_body_death AddDeathController()	0x1BFF444	0x1BFB444	
+sc_man	IsKinematic	public void IsKinematic(bool _iskinematic)	0x1C088E0	0x1C048E0	
+sc_man	UnDamaged	public void UnDamaged(bool _activate)	0x1BFB020	0x1BF7020	
+sc_unit	Damage	public virtual void Damage(float _damage, Vector3 _force, int _material, sc_man _killer)	0x1C0DC20	0x1C09C20	"[Header(""UNIT"")];[HideInInspector];[HideInInspector]"
+sf_lod_group	LoadLODS	private void LoadLODS()	0x1C0DEF0	0x1C09EF0	
+sc_main_menu	OpenArmorPreview	public void OpenArmorPreview(int _object)	0x1C10A6C	0x1C0CA6C	
+sc_main_menu	CloseArmorPreview	public void CloseArmorPreview()	0x1C10B2C	0x1C0CB2C	
+sc_main_menu	SetMultiplayer	public void SetMultiplayer(bool _multiplayer)	0x1C10C14	0x1C0CC14	
+sc_main_menu	CheckBanDate	private bool CheckBanDate()	0x1C11EA4	0x1C0DEA4	
+sc_main_menu	ActivateLanguageGUI	public void ActivateLanguageGUI()	0x1C0F2F4	0x1C0B2F4	
+sc_main_menu	LoadMainOptions	public void LoadMainOptions()	0x1C0EF38	0x1C0AF38	
+sc_main_menu	SaveMainOptions	public void SaveMainOptions()	0x1C12150	0x1C0E150	
+sc_main_menu	LoadOptions	private void LoadOptions()	0x1C0F228	0x1C0B228	
+sc_main_menu	CheckBan	public void CheckBan()	0x1C12CF0	0x1C0ECF0	
+sc_main_menu	UnBan	public void UnBan()	0x1C12DB8	0x1C0EDB8	
+sc_bomb	Damage	public override void Damage(float _damage, Vector3 _force, int _material, sc_man _killer)	0x1C15270	0x1C11270	
+sc_bomb	DamagePUN	public void DamagePUN(int _damage)	0x1C15464	0x1C11464	[PunRPC]
+sc_bomb	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1C15488	0x1C11488	
+sc_flag	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1C16A10	0x1C12A10	
+sc_gate_network	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1C16CE8	0x1C12CE8	
+sc_horse_network	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1C17640	0x1C13640	
+sc_man_network	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1C1874C	0x1C1474C	
+sc_player_info	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x172E56C	0x172A56C	
+sc_player_info	LoadPlayerInfo	public void LoadPlayerInfo()	0x172E7C8	0x172A7C8	
+sc_player_info	SetSpawnTimer	public void SetSpawnTimer(float _timer)	0x172E7CC	0x172A7CC	
+sc_player_info	Ready	public void Ready()	0x172E520	0x172A520	
+sc_player_info	AddExperience	public void AddExperience(int _experience, bool _kill)	0x172E834	0x172A834	
+sc_player_info	AddWeapon	private void AddWeapon(int _weapon)	0x172F060	0x172B060	
+sc_player_info	AddMoney	public void AddMoney(int _money)	0x172EFFC	0x172AFFC	
+sc_player_info	Restart	public void Restart(float _timer)	0x172F128	0x172B128	
+sc_player_info	RestartPUN	public void RestartPUN(float _timer)	0x172E530	0x172A530	[PunRPC]
+sc_player_info	Ban	public void Ban()	0x172F7F0	0x172B7F0	
+sc_player_info	BanPUN	public void BanPUN()	0x172F7F4	0x172B7F4	[PunRPC]
+sc_player_info	BanMin	public void BanMin(int _min)	0x172F7F8	0x172B7F8	
+sc_player_info	BanMinPUN	public void BanMinPUN(int _min)	0x172F7FC	0x172B7FC	[PunRPC]
+sc_player_info	BanForever	public void BanForever()	0x172F800	0x172B800	
+sc_player_info	BanForeverPUN	public void BanForeverPUN()	0x172F804	0x172B804	[PunRPC]
+sc_player_info	UnBan	public void UnBan()	0x172F808	0x172B808	
+sc_player_info	UnBanPUN	public void UnBanPUN()	0x172F80C	0x172B80C	[PunRPC]
+sc_siege_network	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1730AF4	0x172CAF4	
+sc_object	Damage	public void Damage(float _power, Vector3 _force)	0x1734080	0x1730080	
+sc_screen_shot	SaveScreenshot	private IEnumerator SaveScreenshot(string name)	0x1734A50	0x1730A50	[IteratorStateMachine(typeof(sc_screen_shot.<SaveScreenshot>d__8))]
+sc_squad	SquadCommand	public void SquadCommand(int _command)	0x1735710	0x1731710	
+sc_squad	Squad	public void Squad(int _squad)	0x1735A90	0x1731A90	
+sc_squad	CommandRanSquad	public void CommandRanSquad(int _command)	0x1735FD4	0x1731FD4	
+sc_squad	SquadPos	private void SquadPos()	0x1736484	0x1732484	
+sc_test_0	SaveTexture	private static void SaveTexture(Texture2D texture, string _path, string _name)	0x1736F08	0x1732F08	
+sc_squad_controll	get_SelectedSquad	public sc_squad_soldiers get_SelectedSquad()	0x1738D1C	0x1734D1C	
+sc_squad_controll	get_CanCommandSquad	public bool get_CanCommandSquad()	0x1738DA0	0x1734DA0	
+sc_squad_controll	HasSquad	public bool HasSquad(int _slot)	0x173AB9C	0x1736B9C	
+sc_squad_controll	CheckSquad	public void CheckSquad()	0x173B734	0x1737734	
+sc_squad_controll	SelectSquad	public void SelectSquad()	0x173BC08	0x1737C08	
+sc_squad_controll	SelectSquad	public void SelectSquad(sc_squad_soldiers _squad)	0x173BDBC	0x1737DBC	
+sc_squad_new	AddSquad	public sc_squad_soldiers AddSquad(int _type)	0x173ADB4	0x1736DB4	
+sc_squad_soldiers	CreateSquad	public void CreateSquad(EnumSquadType _type)	0x173BFF8	0x1737FF8	
+sc_squad_soldiers	CreateSquadCatapult	public void CreateSquadCatapult()	0x173DFC8	0x1739FC8	
+sc_squad_soldiers	BreakSquad	public void BreakSquad(bool _can_command)	0x173DBE8	0x1739BE8	
+sc_squad_soldiers	CheckSquad	private void CheckSquad()	0x173E698	0x173A698	
+ClassObjectsAreas	Add	public void Add(Vector3 _pos, float _radius, bool _greater)	0x1752EFC	0x174EEFC	[Serializable]
+sf_terrain	LoadVariants	private void LoadVariants()	0x173ECF8	0x173ACF8	
+sf_terrain	LoadTerrain	public void LoadTerrain()	0x173F350	0x173B350	
+sf_terrain	SetOptionsShadows	public void SetOptionsShadows()	0x1745FC4	0x1741FC4	
+sf_terrain	GenerateShadows	public void GenerateShadows()	0x1743100	0x173F100	
+sf_terrain	SetShadowMap	public void SetShadowMap()	0x1743124	0x173F124	
+sf_terrain	ChangeShadowMap2	public void ChangeShadowMap2(Texture2D stampTexture, int position_x, int position_y, int stampWidth, int stampHeight, float rotationAngle)	0x1747014	0x1743014	
+sf_terrain	ChangeShadowMap	public void ChangeShadowMap(Texture2D stampTexture, int position_x, int position_y, int stampWidth, int stampHeight, float rotationAngle)	0x1747534	0x1743534	
+sf_terrain	ChangeShadowMap2	public void ChangeShadowMap2(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x1747AB8	0x1743AB8	
+sf_terrain	ChangeShadowMap4	public void ChangeShadowMap4(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x1748350	0x1744350	
+sf_terrain	ChangeShadowMap5	public void ChangeShadowMap5(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x1748D18	0x1744D18	
+sf_terrain	ChangeShadowMap6	public void ChangeShadowMap6(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x17494F8	0x17454F8	
+sf_terrain	ChangeShadowMap7	public void ChangeShadowMap7(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x1749CF8	0x1745CF8	
+sf_terrain	ChangeShadowMap8	public void ChangeShadowMap8(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x174A5C4	0x17465C4	
+sf_terrain	ChangeShadowMap9	public void ChangeShadowMap9(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x174ADFC	0x1746DFC	
+sf_terrain	ChangeShadowMap10	public void ChangeShadowMap10(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x174B6F0	0x17476F0	
+sf_terrain	ChangeShadowMapC2	public void ChangeShadowMapC2(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x174BFF4	0x1747FF4	
+sf_terrain	ChangeShadowMapS	public void ChangeShadowMapS(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x174C8B0	0x17488B0	
+sf_terrain	ChangeShadowMapC	public void ChangeShadowMapC(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x174CFA8	0x1748FA8	
+sf_terrain	ChangeShadowMap	public void ChangeShadowMap(List<sf_terrain.ClassLandscapeShadowStamp> _stamps)	0x1746680	0x1742680	
+sf_terrain	AddStampFromGlobalPositionRaycast	public void AddStampFromGlobalPositionRaycast(Texture2D stampTexture, Vector3 _position)	0x174D974	0x1749974	
+sf_terrain	AddStampFromGlobalPosition	public void AddStampFromGlobalPosition(Texture2D stampTexture, Vector3 _position)	0x174DE50	0x1749E50	
+sf_terrain_lodgroup	AddLodGroups	public void AddLodGroups()	0x175404C	0x175004C	"[ContextMenu(""AddLodGroups"")]"
+sf_terrain_lodgroup	AddCustomLodGroups45Size	public void AddCustomLodGroups45Size()	0x17550DC	0x17510DC	"[ContextMenu(""AddCustomLodGroups45Size"")]"
+sf_terrain_lodgroup	AddCustomLodGroups90Size	public void AddCustomLodGroups90Size()	0x17550E4	0x17510E4	"[ContextMenu(""AddCustomLodGroups90Size"")]"
+sf_terrain_lodgroup	AddCustomLodGroups	public void AddCustomLodGroups(int _size)	0x17541FC	0x17501FC	
+sf_terrain_lodgroup	AddTerrainFon	public void AddTerrainFon()	0x1754EAC	0x1750EAC	"[ContextMenu(""AddTerrainFon"")]"
+ui_cb_clan_element	AddUnit	public void AddUnit()	0x1756EF4	0x1752EF4	[HideInInspector]
+ui_cb_clan_element	SelectClan	public void SelectClan(int _select)	0x1756F78	0x1752F78	
+ui_cb_clan_element	RemoveClan	public void RemoveClan()	0x1757010	0x1753010	
+ui_cb_unit_element	RemoveUnit	public void RemoveUnit()	0x17571B8	0x17531B8	[HideInInspector]
+ui_cb_unit_element	SelectUnit	public void SelectUnit(int _select)	0x1757240	0x1753240	
+ui_cb_unit_element	SelectCurrentUnit	public void SelectCurrentUnit()	0x17572F0	0x17532F0	
+ui_drop_down_controller	AddElement	public void AddElement(Color _color)	0x17576A0	0x17536A0	
+ui_info	AddElement	public void AddElement(string _text)	0x1758744	0x1754744	
+ui_info	AddElement	public void AddElement(string _text, Color _color)	0x17588A4	0x17548A4	
+ui_kills_list	AddElement	public void AddElement(string _name_left, string _name_right, Color _color_left, Color _color_right, Sprite _weapon, bool _horse)	0x175A3A4	0x17563A4	
+ui_kills_list	AddElement	public void AddElement(ClassUKLInfoElement _element)	0x175A59C	0x175659C	
+ui_list	AddElement	public void AddElement(int _index, Sprite _image, string _text, float _bar_0, float _bar_1)	0x175A790	0x1756790	[SerializeField];[SerializeField];[HideInInspector];[HideInInspector]
+ui_player_element	BanForever	public void BanForever()	0x175B448	0x1757448	
+ui_player_element	Ban	public void Ban()	0x175B44C	0x175744C	
+ui_player_element	BanMin	public void BanMin()	0x175B450	0x1757450	
+ui_player_element	UnBan	public void UnBan()	0x175B454	0x1757454	
+sc_catapult_new	Damage	public override void Damage(float _damage, Vector3 _force, int _material, sc_man _killer)	0x1760064	0x175C064	
+sc_gate	Damage	public override void Damage(float _damage, Vector3 _force, int _material, sc_man _killer)	0x17629FC	0x175E9FC	
+sc_gate_new	Damage	public void Damage(float _damage)	0x1763D20	0x175FD20	
+sc_gate_old	Damage	public void Damage(int _power, Vector3 _direction)	0x1764258	0x1760258	
+sc_katel	Damage	private void Damage()	0x1764A28	0x1760A28	
+sc_ship	AddPoints	private void AddPoints()	0x1766298	0x1762298	
+sc_ship	Restart	public void Restart()	0x17666B4	0x17626B4	
+sc_ship	RestartShip	public void RestartShip()	0x17669C0	0x17629C0	
+sc_siege	GateDamage	public void GateDamage()	0x176A134	0x1766134	
+sc_siege	Load	public void Load()	0x1767AC8	0x1763AC8	
+sc_siege	LoadPUN	public void LoadPUN()	0x176A7C0	0x17667C0	[PunRPC]
+sc_siege	LoadSound	public void LoadSound()	0x1767C48	0x1763C48	
+sc_siege	LoadSoundPUN	public void LoadSoundPUN()	0x176A834	0x1766834	[PunRPC]
+sc_siege	Loaded	public void Loaded()	0x1768028	0x1764028	
+sc_siege	LoadedPUN	public void LoadedPUN()	0x176A89C	0x176689C	[PunRPC]
+sc_siege	FindSiegeEnemy	private float FindSiegeEnemy()	0x176BBF0	0x1767BF0	
+sc_siege	Damage	public override void Damage(float _damage, Vector3 _force, int _material, sc_man _killer)	0x176CE34	0x1768E34	
+sc_siege	DamagePUN	public void DamagePUN(int _damage)	0x176D1C0	0x17691C0	[PunRPC]
+sc_siege	SetTeamSpawn	public void SetTeamSpawn(int _team)	0x17692F4	0x17652F4	
+sc_siege	SetSpawnDefenceIndex	public void SetSpawnDefenceIndex(int _index)	0x17693DC	0x17653DC	
+sc_siege_new	GateDamage	public void GateDamage()	0x17705A8	0x176C5A8	
+sc_siege_new	Load	public void Load()	0x176F240	0x176B240	
+sc_siege_new	LoadPUN	public void LoadPUN()	0x1770C74	0x176CC74	[PunRPC]
+sc_siege_new	Loaded	public void Loaded()	0x176F0A4	0x176B0A4	
+sc_siege_new	LoadedPUN	public void LoadedPUN()	0x1770CE8	0x176CCE8	[PunRPC]
+sc_siege_new	Damage	public override void Damage(float _damage, Vector3 _force, int _material, sc_man _killer)	0x1771C28	0x176DC28	
+sc_siege_new	DamagePUN	public void DamagePUN(int _damage)	0x1771FB0	0x176DFB0	[PunRPC]
+sc_siege_old	Damage	public void Damage(float _damage)	0x1772214	0x176E214	
+sc_siege_tower	AddPoints	private void AddPoints()	0x1773E3C	0x176FE3C	
+sc_siege_tower	Restart	public void Restart()	0x17742F8	0x17702F8	
+sc_siege_tower_old	AddPoints	private void AddPoints()	0x1775458	0x1771458	
+sc_siege_tower_old	Restart	public void Restart()	0x1774624	0x1770624	
+sc_siege_tower_old	RestartShip	public void RestartShip()	0x1775784	0x1771784	
+sc_stone	Damage	private void Damage()	0x1775ECC	0x1771ECC	
+sc_wall_crusher2	Restart	public void Restart()	0x1778924	0x1774924	
+wn_custom_battle	AddDropDown	private void AddDropDown(Dropdown _drop_down, int _clan)	0x1783CF8	0x177FCF8	
+wn_custom_battle	AddClanFU_0	public void AddClanFU_0()	0x1783EB8	0x177FEB8	
+wn_custom_battle	AddClanFU_1	public void AddClanFU_1()	0x1784058	0x1780058	
+wn_custom_battle	RemoveClan	public void RemoveClan(int _team, int _clan_element)	0x17841F8	0x17801F8	
+wn_custom_battle	SelectClan	public void SelectClan(int _team, int _clan_element, int _select)	0x1784284	0x1780284	
+wn_custom_battle	AddUnit	public void AddUnit(int _team, int _clan_element)	0x178490C	0x178090C	
+wn_custom_battle	RemoveUnit	public void RemoveUnit(int _team, int _clan_element, int _unit_element)	0x1784A88	0x1780A88	
+wn_custom_battle	SelectUnit	public void SelectUnit(int _team, int _clan_element, int _unit_element, int _select)	0x1784B44	0x1780B44	
+wn_custom_battle	SelectCurrentUnit	public void SelectCurrentUnit(int _team, int _clan_element, int _unit_element)	0x1784D3C	0x1780D3C	
+wn_custom_battle	SelectUnitElement	public void SelectUnitElement(ui_cb_unit_element _element)	0x1784EC0	0x1780EC0	
+wn_custom_battle	LoadClans	public void LoadClans()	0x17839F8	0x177F9F8	
+wn_help	ButtonMoney	public void ButtonMoney()	0x17DB760	0x17D7760	
+wn_options	Save	private void Save()	0x17DC7E0	0x17D87E0	
+wn_options	LoadResolutions	public void LoadResolutions()	0x17DDB98	0x17D9B98	
+wn_player_list	ButtonAddBot	public void ButtonAddBot()	0x17DE8E4	0x17DA8E4	
+wn_player_list	ButtonRestart	public void ButtonRestart()	0x17DE944	0x17DA944	
+wn_player_list	ButtonVoteCick	public void ButtonVoteCick()	0x17DE980	0x17DA980	
+wn_player_list	UpdatePlayerList	public void UpdatePlayerList()	0x17DE378	0x17DA378	
+wn_profile	PurchaseSuccessfully	public void PurchaseSuccessfully(Product product)	0x17E03B0	0x17DC3B0	
+wn_profile	PurchaseFailed	public void PurchaseFailed()	0x17E068C	0x17DC68C	
+wn_profile	ClosePurchaseWindow	private IEnumerator ClosePurchaseWindow()	0x17E0750	0x17DC750	[IteratorStateMachine(typeof(wn_profile.<ClosePurchaseWindow>d__25))]
+wn_profile	ClosePurchase	public void ClosePurchase()	0x17DF988	0x17DB988	
+wn_profile	OpenPurchase	public void OpenPurchase(int _index)	0x17E07E4	0x17DC7E4	
+wn_profile	LoadOfflineProfile	private void LoadOfflineProfile()	0x17DF588	0x17DB588	
+wn_profile	LoadOnlineProfile	private void LoadOnlineProfile()	0x17DF828	0x17DB828	
+wn_save_slots	UpdadeSlotParams	private void UpdadeSlotParams()	0x17E17F4	0x17DD7F4	
+sc_body_screen	CreateUnit	public void CreateUnit(ClassGlobalUnit _unit, bool _sword, bool _bow, bool _shield, bool _player, bool _horse, bool _helmet, bool _lider, int _point, int _anim)	0x17E2B30	0x17DEB30	
+sc_body_screen	CreateUnitPreview	public void CreateUnitPreview(ClassObject _object)	0x17E52F0	0x17E12F0	
+sc_body_screen	DestroyUnit	public void DestroyUnit()	0x17E49CC	0x17E09CC	
+sc_body_screen	CreateArmor	public Transform CreateArmor(Transform _object, ClassObject _object_class, int _object_index, Transform _bone, bool _equip)	0x17E5028	0x17E1028	
+sc_body_screen	CreateWeapon	public void CreateWeapon(int _object)	0x17E5968	0x17E1968	
+ClassGlobalTypeUnit	AddCount	public void AddCount(int _value, bool _add_alive)	0x17E6110	0x17E2110	[Serializable]
+ClassGlobalTypeUnitSimpleArray	Add	public void Add(int _clan, int _type)	0x17E6278	0x17E2278	[Serializable]
+ClassInventory	Add	public bool Add(ClassInventoryItem value)	0x17E753C	0x17E353C	"[Serializable];[Header(""<color=#5FFF5F>INVENTORY================================================================================================================================================================================================================================================</color>"")]"
+ClassObjectRes	OnSceneUnloaded	private void OnSceneUnloaded(Scene scene)	0x17E7F70	0x17E3F70	
+sc_fight_info	LoadBuildInfo	public void LoadBuildInfo(int _index, sc_info _info)	0x17E8348	0x17E4348	
+sc_fight_info	AddMessage	public void AddMessage(int _text, Color _color)	0x17E8BC8	0x17E4BC8	
+sc_fight_info	OnSceneLoaded	private void OnSceneLoaded(Scene scene, LoadSceneMode mode)	0x17E8E3C	0x17E4E3C	
+ClassSpawnArea	AddAP	public void AddAP(Vector3 _pos, Vector3 _rot, EnumSoldierPoint _type, bool _ambush)	0x17E9958	0x17E5958	[Serializable]
+ClassSpawnArea	AddSP	public void AddSP(Vector3 _pos, Vector3 _rot, EnumSoldierPoint _type, bool _ambush)	0x17E9A94	0x17E5A94	
+sc_game	AdminFalse	private void AdminFalse()	0x178A3D0	0x17863D0	
+sc_game	LoadGame	public void LoadGame()	0x1785884	0x1781884	
+sc_game	Restart	public void Restart()	0x178E140	0x178A140	
+sc_game	OpenUnitsWindow	public void OpenUnitsWindow()	0x178A4D8	0x17864D8	
+sc_game	AddBot	public void AddBot()	0x1790860	0x178C860	
+sc_game	VoteMap	public void VoteMap()	0x1790D68	0x178CD68	
+sc_game	Vote	public void Vote(PhotonPlayer _player, string _reason, EnumVoteType _type)	0x1790D6C	0x178CD6C	
+sc_game	VotePUN	public void VotePUN(PhotonPlayer _player, string _reason, string _voter, EnumVoteType _type)	0x1790F9C	0x178CF9C	[PunRPC]
+sc_game	VoteWindowPUN	public void VoteWindowPUN(string _name, string _reason, EnumVoteType _type)	0x17913EC	0x178D3EC	[PunRPC]
+sc_game	VoteFalse	public void VoteFalse()	0x178A568	0x1786568	
+sc_game	VotePlus	public void VotePlus()	0x1791404	0x178D404	
+sc_game	VotePlusPUN	public void VotePlusPUN()	0x1791514	0x178D514	[PunRPC]
+sc_game	FindPlayerInfo	public sc_player_info FindPlayerInfo(PhotonPlayer _player)	0x17912A0	0x178D2A0	
+sc_game	AddKillsList	public void AddKillsList(string _name1, string _name2, int _team1, int _team2, int _weapon, bool _horse)	0x17916AC	0x178D6AC	
+sc_game	AddKillsListPUN	public void AddKillsListPUN(string _name1, string _name2, int _team1, int _team2, int _weapon, bool _horse)	0x1791980	0x178D980	[PunRPC]
+sc_game	AddChatMessage	public void AddChatMessage(string _text)	0x1791B34	0x178DB34	
+sc_game	LoadModUnits	public void LoadModUnits()	0x178E6A8	0x178A6A8	
+sc_game	SetPIUnit	public void SetPIUnit(int _clan, int _type, int _current_type)	0x1791BD8	0x178DBD8	
+sc_game	SpawnMe	public void SpawnMe()	0x179217C	0x178E17C	
+sc_game	SpawnAndPlay	public void SpawnAndPlay(bool _check_shop)	0x179222C	0x178E22C	
+sc_game	SpawnUnit	public void SpawnUnit(sc_player_info _player_info)	0x178A668	0x1786668	
+sc_game	SpawnSiege	public sc_siege SpawnSiege(int _index, int _team)	0x178BF08	0x1787F08	
+sc_game	SpawnHorse	public sc_horse SpawnHorse(int _index, int _team)	0x178C330	0x1788330	
+sc_game	CreateUnit	public sc_man CreateUnit(ClassGlobalUnit _unit, int _clan, int _type, Vector3 _pos, Vector3 _rot, bool _player, int _team, ClassFU _fu, int _type_bot, bool _team_point, bool _lod_controller)	0x17922D8	0x178E2D8	
+sc_game	CreateSiege	public sc_siege CreateSiege(int _index, Vector3 _pos, Vector3 _rot)	0x17928E0	0x178E8E0	
+sc_game	CreateSiege	public sc_siege CreateSiege(Transform _siege, Vector3 _pos, Vector3 _rot)	0x1792EB8	0x178EEB8	
+sc_game	CreateSiege	public sc_siege CreateSiege(ResourcesTransforms _resources, int _index, Vector3 _pos, Vector3 _rot)	0x178FF2C	0x178BF2C	
+sc_game	CreateSiegeRes	public sc_siege CreateSiegeRes(int _index, Vector3 _pos, Vector3 _rot)	0x178C758	0x1788758	
+sc_game	DamageMan	public void DamageMan(sc_man _man, sc_man _killer, float _damage, int _experience)	0x17930EC	0x178F0EC	
+sc_game	DamageManAll	public void DamageManAll(sc_man _man, float _damage)	0x1793848	0x178F848	
+sc_game	DeleteUnit	public void DeleteUnit(sc_man _unit)	0x1793B04	0x178FB04	
+sc_game	AddMoney	public void AddMoney(int _money)	0x1793BA4	0x178FBA4	
+sc_game	CheckMoneyInfo	public bool CheckMoneyInfo(int _money)	0x1793BD4	0x178FBD4	
+sc_game	AddMoneyInfo	public void AddMoneyInfo(int _money, bool _visual)	0x178F364	0x178B364	
+sc_game	CalculateArmor	public int CalculateArmor(ClassGlobalUnit _unit, bool _weapon)	0x17951D8	0x17911D8	
+sc_game	AddExperience	public void AddExperience(int _num)	0x17935CC	0x178F5CC	
+sc_game	AddSkillWeaponExperience	public void AddSkillWeaponExperience(sc_man _man, int _exp)	0x1793694	0x178F694	
+sc_game	AddSkillExperience	public void AddSkillExperience(ClassGlobalUnit _unit, EnumSkill _skill, int _exp)	0x17952C8	0x17912C8	
+sc_game	PlayerDeath	public void PlayerDeath()	0x1795558	0x1791558	
+sc_game	RestartBattle	public void RestartBattle()	0x179570C	0x179170C	
+sc_game	RestartClear	public void RestartClear()	0x178DAF4	0x1789AF4	
+sc_game	UnloaderStart	public void UnloaderStart()	0x1795858	0x1791858	
+sc_game	Unloader	private IEnumerator Unloader()	0x17958C8	0x17918C8	[IteratorStateMachine(typeof(sc_game.<Unloader>d__287))]
+sc_game	IsKinematic	public void IsKinematic(bool _iskinematic)	0x1795920	0x1791920	
+sc_game	ActivateSkin	public void ActivateSkin()	0x17962B4	0x17922B4	
+sc_game	ActivateSquadUI	public void ActivateSquadUI(bool _activate)	0x179667C	0x179267C	
+sc_game	AddLOD	public void AddLOD(sf_lod_group _lg)	0x17967EC	0x17927EC	
+sc_game	ActivateShadows	public void ActivateShadows()	0x17968E8	0x17928E8	
+sc_game	ActivateShadows	public void ActivateShadows(bool _activate)	0x17968F8	0x17928F8	
+sc_game	AddShadow	public void AddShadow(Transform _shadow)	0x17969F4	0x17929F4	
+sc_game	SetShadow	public void SetShadow(Transform _shadow, int _index)	0x1796B08	0x1792B08	
+sc_game	AddObjectParent	public void AddObjectParent(sc_object_parent _ob)	0x1796C80	0x1792C80	
+sc_game	LoadLight	public void LoadLight()	0x1785710	0x1781710	
+sc_game	SetTerrainOptionsShadows	public void SetTerrainOptionsShadows()	0x1796FDC	0x1792FDC	
+sc_game	AddFame	public void AddFame(int _num)	0x17973B0	0x17933B0	
+sc_game	AddSolder	public bool AddSolder(int _clan, int _type)	0x17975AC	0x17935AC	
+sc_game	AddSupport	public void AddSupport(bool enemy, int _count)	0x17975B4	0x17935B4	
+sc_game	AddEntSupport	public void AddEntSupport(bool enemy)	0x1797728	0x1793728	
+sc_game	AddSiegeDestroy	public void AddSiegeDestroy(int _type, int _team)	0x1797840	0x1793840	
+sc_game	InfoAdd	public void InfoAdd(string _text, Color _color)	0x1793C64	0x178FC64	
+sc_game	AddStats	public void AddStats(bool death, int _index)	0x17936D4	0x178F6D4	
+sc_game	PlaySoundLanguage	public void PlaySoundLanguage(ClassAudioClip _sound)	0x178F468	0x178B468	
+sc_game	PlaySoundLanguage	public void PlaySoundLanguage(ClassAudio[] _sound, int _index)	0x1797B14	0x1793B14	
+sc_global_input	OpenShopMoney	public void OpenShopMoney()	0x17EA4CC	0x17E64CC	
+sc_global_input	LoadHelp	private void LoadHelp()	0x17EA59C	0x17E659C	
+ClassClan	GetGlobalUnits	public List<sc_global_unit> GetGlobalUnits()	0x17EA684	0x17E6684	[Serializable];[HideInInspector];[HideInInspector];[HideInInspector]
+ClassGlobalMapUnit	RomoveDeadUnits	public void RomoveDeadUnits()	0x17EAF6C	0x17E6F6C	
+ClassGlobalMapUnit	AddPlayerRelation	public void AddPlayerRelation(int _relation)	0x17EB12C	0x17E712C	
+ClassGlobalMapUnit	IsKing	public bool IsKing()	0x17EB15C	0x17E715C	
+ClassGlobalMapUnit	IsKingOrWarlord	public bool IsKingOrWarlord()	0x17EB17C	0x17E717C	
+ClassGlobalMapUnit	GetPlayerRelation	public int GetPlayerRelation(bool _100)	0x17EB190	0x17E7190	
+sc_info	get_load_failed	public bool get_load_failed()	0x1798E00	0x1794E00	[CompilerGenerated]
+sc_info	set_load_failed	private void set_load_failed(bool value)	0x1798E08	0x1794E08	[CompilerGenerated]
+sc_info	FindSavePath	private void FindSavePath()	0x1799148	0x1795148	
+sc_info	SaveInfo	private void SaveInfo(string _name, XElement _element)	0x179C980	0x1798980	
+sc_info	LoadInfo	private XElement LoadInfo(string _name)	0x179CF5C	0x1798F5C	
+sc_info	WriteSaveFile	private static void WriteSaveFile(string _path, string _text)	0x179CB5C	0x1798B5C	
+sc_info	ReadSaveFile	private static XElement ReadSaveFile(string _path)	0x179D0F0	0x17990F0	
+sc_info	LoadFailed	private void LoadFailed(Exception _exception)	0x179B218	0x1797218	
+sc_info	ShowLoadFailed	private void ShowLoadFailed()	0x179B6B0	0x17976B0	
+sc_info	CreateGlobalUnits	public void CreateGlobalUnits()	0x179B638	0x1797638	
+sc_info	LoadGameInfo	private void LoadGameInfo()	0x179D3E0	0x17993E0	
+sc_info	LoadMod	private void LoadMod()	0x17991AC	0x17951AC	
+sc_info	LoadMain	private void LoadMain()	0x1799394	0x1795394	
+sc_info	LoadGame	private void LoadGame()	0x179D468	0x1799468	
+sc_info	LoadClans	private void LoadClans()	0x179DA58	0x1799A58	
+sc_info	LoadClansAfterCreate	private void LoadClansAfterCreate()	0x17A187C	0x179D87C	
+sc_info	LoadClanUnits	private void LoadClanUnits()	0x179BF18	0x1797F18	
+sc_info	LoadBusiness	private void LoadBusiness()	0x17A24D4	0x179E4D4	
+sc_info	LoadUnits	private void LoadUnits()	0x179E6DC	0x179A6DC	
+sc_info	LoadCharacters	private void LoadCharacters()	0x179B7EC	0x17977EC	
+sc_info	CreateUnits	private void CreateUnits()	0x17A024C	0x179C24C	
+sc_info	RestoreHiddenUnits	private void RestoreHiddenUnits(List<Vector2Int> _hidden)	0x17A4F60	0x17A0F60	
+sc_info	GetLoadBusiness	public ClassBuildBuisnes[] GetLoadBusiness(int _clan, int _index)	0x17A5200	0x17A1200	
+sc_info	GetSaveMaxSolders	public int GetSaveMaxSolders()	0x17A5E64	0x17A1E64	
+sc_info	AddGlobalUnits	public void AddGlobalUnits()	0x17A6120	0x17A2120	
+sc_info	LoadEnd	private void LoadEnd()	0x17A32A0	0x179F2A0	
+sc_info	LoadPlayer	private void LoadPlayer()	0x179B288	0x1797288	
+sc_info	LoadAvatar	public void LoadAvatar()	0x179C86C	0x179886C	
+sc_info	LoadSetting	private void LoadSetting()	0x1799298	0x1795298	
+sc_info	LoadClanName	private void LoadClanName(ClassClan _clan)	0x17A3F5C	0x179FF5C	
+sc_info	LoadClanUnitNames	private void LoadClanUnitNames(ClassClan _clan)	0x17A3BEC	0x179FBEC	
+sc_info	LoadClanProducts	private void LoadClanProducts(ClassClan _clan)	0x17A40E4	0x17A00E4	
+sc_info	LoadPlayerUnits	private void LoadPlayerUnits()	0x17A3304	0x179F304	
+sc_info	LoadOldLevel	private void LoadOldLevel(int _level)	0x17A3B90	0x179FB90	
+sc_info	Save	public void Save()	0x17A6F04	0x17A2F04	
+sc_info	SaveGameInfo	private void SaveGameInfo()	0x17A6FBC	0x17A2FBC	
+sc_info	SaveGame	public void SaveGame()	0x17A702C	0x17A302C	
+sc_info	SaveMain	public void SaveMain()	0x17A74E4	0x17A34E4	
+sc_info	SaveBusiness	public void SaveBusiness()	0x17A97D0	0x17A57D0	
+sc_info	SaveUnits	public void SaveUnits()	0x17AA7F0	0x17A67F0	
+sc_info	SaveCharacters	public void SaveCharacters()	0x17AD69C	0x17A969C	
+sc_info	SaveClans	public void SaveClans()	0x17AB8B4	0x17A78B4	
+sc_info	SaveClanUnits	public void SaveClanUnits()	0x17ACAB4	0x17A8AB4	
+sc_info	SaveFihtUnits	public void SaveFihtUnits(List<ClassGlobalMapUnit> _units)	0x17AE2C8	0x17AA2C8	
+sc_info	AddSolder	public void AddSolder(int _clan, int _type)	0x17AE934	0x17AA934	
+sc_info	AddHero	public void AddHero(int _clan, int _type)	0x17AF104	0x17AB104	
+sc_info	CreateClanAI	private void CreateClanAI()	0x179D80C	0x179980C	
+sc_info	SetPlayerName	public void SetPlayerName(string _name)	0x17AF930	0x17AB930	
+sc_info	ResetClanTribute	public void ResetClanTribute()	0x17AFBB4	0x17ABBB4	
+sc_info	AddMoney	public void AddMoney(int _money)	0x17AFCB4	0x17ABCB4	
+sc_info	AddInventoryOld	public void AddInventoryOld(int _inventory, int _object, int _condition, int _health)	0x17AFD64	0x17ABD64	
+sc_info	AddInventory	public void AddInventory(int _inventory, ClassInventoryItem _item)	0x17AFE40	0x17ABE40	
+sc_info	AddInventory	public bool AddInventory(EnumInventoryType _inventory, ClassInventoryItem _item)	0x17AFEB4	0x17ABEB4	
+sc_info	RemoveInventoryType	public void RemoveInventoryType(ClassItemInventoryType _item)	0x17AFF9C	0x17ABF9C	
+sc_info	AddTradeFactor	public void AddTradeFactor(int _price)	0x17B0088	0x17AC088	
+sc_info	AddExperience	public void AddExperience(int _num)	0x17B00D4	0x17AC0D4	
+sc_info	AddExperience	public void AddExperience(ClassGlobalUnit _unit, int _num)	0x17B00E4	0x17AC0E4	
+sc_info	AddLevel	public void AddLevel(ClassGlobalUnit _unit)	0x17B01B4	0x17AC1B4	
+sc_info	IsClanRank	public bool IsClanRank(int _index, int _clan, int _king)	0x17B0A28	0x17ACA28	
+sc_info	SetHealthUnit	public void SetHealthUnit(ClassGlobalUnit _unit)	0x17B0C14	0x17ACC14	
+sc_info	AddScoreHealthUnit	public void AddScoreHealthUnit(ClassGlobalUnit _unit, int _score)	0x17B0C7C	0x17ACC7C	
+sc_info	AddHealthUnit	public void AddHealthUnit(ClassGlobalUnit _unit, int _score)	0x17B0CF0	0x17ACCF0	
+sc_info	SetSquadSkills	public void SetSquadSkills(ClassGlobalMapUnit _unit)	0x17B0D38	0x17ACD38	
+sc_info	SetSquadSkill	private ClassReturnSquadSkill SetSquadSkill(ClassGlobalMapUnit _unit, EnumSkill _skill)	0x17B0F7C	0x17ACF7C	
+sc_info	KillTypeUnit	public bool KillTypeUnit(ClassGlobalMapUnit _global_unit, ClassGlobalTypeUnit _unit, ClassAutoFightUnit _loss, int _loss_units)	0x17B161C	0x17AD61C	
+sc_info	ColculateInventoryMax	public void ColculateInventoryMax()	0x17A692C	0x17A292C	
+sc_info	DestroyClan	public void DestroyClan(ClassClan _clan)	0x17B198C	0x17AD98C	
+sc_info	DestroyClanUnits	public void DestroyClanUnits(ClassClan _clan)	0x17B1C58	0x17ADC58	
+sc_info	CheckMoney	public bool CheckMoney(int _money)	0x17B221C	0x17AE21C	
+sc_info	GetTradeFactor	public float GetTradeFactor(bool _buy)	0x17B26C4	0x17AE6C4	
+sc_info	GetTradeFactor	public float GetTradeFactor(ClassInventoryItem _item, sc_global_build _build, bool _buy)	0x17B275C	0x17AE75C	
+sc_info	GetTradePercent	public int GetTradePercent(bool _buy)	0x17B2868	0x17AE868	
+sc_info	GetTradePercent	public int GetTradePercent(ClassInventoryItem _item, sc_global_build _build, bool _buy)	0x17B2958	0x17AE958	
+sc_info	CheckObjectInInventory	public bool CheckObjectInInventory(int _object)	0x17B3548	0x17AF548	
+sc_info	CheckObjectsInInventory	public List<ClassInventoryItem> CheckObjectsInInventory(EnumInventoryType _inventory, int _object)	0x17B36E0	0x17AF6E0	
+sc_info	CheckTypesInInventory	public List<ClassInventoryItem> CheckTypesInInventory(EnumInventoryType _inventory, int _type)	0x17B38B8	0x17AF8B8	
+sc_info	CheckTypeInInventory	public bool CheckTypeInInventory(int _type)	0x17B3AC8	0x17AFAC8	
+sc_info	CheckTypeInInventory	public bool CheckTypeInInventory(int _type, int _type2)	0x17B3CC4	0x17AFCC4	
+sc_info	GetInventory	public List<ClassInventoryItem> GetInventory(EnumInventoryType _type)	0x17B1928	0x17AD928	
+sc_info	GetInventoryItem	public List<int> GetInventoryItem(int _inventory)	0x17B3FBC	0x17AFFBC	
+sc_info	GetPlayerUnit	public ClassGlobalUnit GetPlayerUnit()	0x17B414C	0x17B014C	
+sc_info	GetClassGlobalUnit	public ClassGlobalMapUnit GetClassGlobalUnit(int _index)	0x17B41C0	0x17B01C0	
+sc_info	GetGlobalUnit	public sc_global_unit GetGlobalUnit(int _index)	0x17A4D5C	0x17A0D5C	
+sc_info	GetGlobalUnitName	public string GetGlobalUnitName(ClassGlobalMapUnit _unit)	0x17B4244	0x17B0244	
+sc_info	GetUnitName	public string GetUnitName(ClassGlobalUnit _unit)	0x17B42DC	0x17B02DC	
+sc_info	GetUnitName	public string GetUnitName(ClassGlobalTypeUnit _unit)	0x17B4528	0x17B0528	
+sc_info	GetUnitName	public string GetUnitName(ClassGlobalTypeUnitSimple _unit)	0x17B496C	0x17B096C	
+sc_info	GetUnitName	public string GetUnitName(ClassGlobalTypeUnit _unit, ClassGlobalMapUnit _global_unit)	0x17B4C70	0x17B0C70	
+sc_info	GetUnitAvatar	public Sprite GetUnitAvatar(ClassGlobalUnit _unit)	0x17B510C	0x17B110C	
+sc_info	CheckSiegeWeapon	public bool CheckSiegeWeapon()	0x17B59AC	0x17B19AC	
+sc_info	CheckFortSiegeWeapon	public bool CheckFortSiegeWeapon(ClassGlobalMapUnit _fort)	0x17B5AD8	0x17B1AD8	
+sc_info	GetFortSiegeWeaponInfo	public string GetFortSiegeWeaponInfo(ClassGlobalMapUnit _fort)	0x17B5D50	0x17B1D50	
+sc_info	GetClan	public ClassClan GetClan(int _index)	0x17B5ED8	0x17B1ED8	
+sc_info	GetPlayerClan	public ClassClan GetPlayerClan()	0x17B5F30	0x17B1F30	
+sc_info	GetPlayerClanIndex	public int GetPlayerClanIndex()	0x17B5F8C	0x17B1F8C	
+sc_info	GetAllClans	public List<ClassClan> GetAllClans(bool _with_builds)	0x17B5FA4	0x17B1FA4	
+sc_info	GetClans	public List<ClassClan> GetClans(bool _with_builds)	0x17B6174	0x17B2174	
+sc_info	GetMainClans	public List<ClassClan> GetMainClans(bool _with_builds)	0x17B2000	0x17AE000	
+sc_info	GetNativeClans	public List<ClassClan> GetNativeClans(bool _with_builds)	0x17B6344	0x17B2344	
+sc_info	GetClanName	public string GetClanName(int _clan)	0x17B6514	0x17B2514	
+sc_info	GetClanUnit	public ClassGlobalUnit GetClanUnit(ClassGlobalTypeUnit _unit)	0x17A4DE4	0x17A0DE4	
+sc_info	GetClanUnit	public ClassGlobalUnit GetClanUnit(ClassUnitIndex _unit)	0x17A6E7C	0x17A2E7C	
+sc_info	GetClanUnit	public ClassGlobalUnit GetClanUnit(int _clan, int _type)	0x17AF8A4	0x17AB8A4	
+sc_info	GetClanBuildings	public List<sc_global_unit> GetClanBuildings(ClassClan _clan, bool _village)	0x17B65BC	0x17B25BC	
+sc_info	IsClanWar	public bool IsClanWar(int _clan1, int _clan2)	0x17B6840	0x17B2840	
+sc_info	IsClanWar	public bool IsClanWar(ClassClan _clan1, ClassClan _clan2)	0x17B6918	0x17B2918	
+sc_info	GetClanWar	public bool GetClanWar(int _clan1, int _clan2)	0x17A5128	0x17A1128	
+sc_info	GetClanUnion	public bool GetClanUnion(int _clan1, int _clan2)	0x17B69CC	0x17B29CC	
+sc_info	GetClanRespect	public EnumClanRespectType GetClanRespect(int _clan1, int _clan2)	0x17B6AA4	0x17B2AA4	
+sc_info	GetClanWarGlobalUnits	public bool GetClanWarGlobalUnits(List<sc_global_unit> _units, int _clan)	0x17B6B74	0x17B2B74	
+sc_info	GetUnitArmorPrice	public int GetUnitArmorPrice(ClassGlobalUnit _unit)	0x17B907C	0x17B507C	
+sc_info	CalculateArmor	public int CalculateArmor(ClassGlobalUnit _unit, bool _weapon, bool _random)	0x17B9120	0x17B5120	
+sc_info	CalculateArmor	public int CalculateArmor(ClassGlobalUnit _unit, bool _weapon)	0x17B9294	0x17B5294	
+sc_info	GetClanRelation	public ClassClanRespect GetClanRelation(int _clan1, int _clan2)	0x17B93C0	0x17B53C0	
+sc_info	IsClanUnion	public bool IsClanUnion(int _clan1, int _clan2)	0x17B9500	0x17B5500	
+sc_info	GetClanUnions	public List<int> GetClanUnions(int _clan)	0x17B1E88	0x17ADE88	
+sc_info	GetClanUnionCount	public int GetClanUnionCount(int _clan)	0x17B959C	0x17B559C	
+sc_info	IsUnionClan	public bool IsUnionClan(int _clan, bool _with_player)	0x17B9754	0x17B5754	
+sc_info	HasUnionUnits	public bool HasUnionUnits(List<sc_global_unit> _units, int _clan)	0x17B9C24	0x17B5C24	
+sc_info	SaveWarQueue	private void SaveWarQueue(XElement _root)	0x17ADC44	0x17A9C44	
+sc_info	LoadWarQueue	private void LoadWarQueue(XElement _root)	0x17A44F8	0x17A04F8	
+sc_info	ApplySavedWars	public void ApplySavedWars()	0x17BAB78	0x17B6B78	
+sc_info	CommandSetUnitType	public void CommandSetUnitType()	0x17BACCC	0x17B6CCC	"[ContextMenu(""CommandSetUnitType"")]"
+sc_info	CommandSetGameModToClan	public void CommandSetGameModToClan()	0x17BB478	0x17B7478	"[ContextMenu(""CommandAddGameModToClan"")]"
+sc_info	CommandSetHealthUnits	public void CommandSetHealthUnits()	0x17BB5F4	0x17B75F4	"[ContextMenu(""CommandSetHealthUnits"")]"
+sc_info	CommandAddObjectInfo	public void CommandAddObjectInfo()	0x17BCD58	0x17B8D58	"[ContextMenu(""CommandAddObjectInfo"")]"
+sc_info	CommandSetWeaponStamina	public void CommandSetWeaponStamina()	0x17BDAB4	0x17B9AB4	"[ContextMenu(""CommandSetWeaponStamina"")]"
+sc_info	CommandSetUnitNativeClan	public void CommandSetUnitNativeClan()	0x17BE324	0x17BA324	"[ContextMenu(""CommandSetUnitNativeClan"")]"
+sc_info	CommandSetCommandersAndResetUnits	public void CommandSetCommandersAndResetUnits()	0x17BE718	0x17BA718	"[ContextMenu(""CommandSetCommandersAndResetUnits"")]"
+sc_info	CommandSetUnitCharacter	public void CommandSetUnitCharacter()	0x17BEA20	0x17BAA20	"[ContextMenu(""CommandSetUnitCharacter"")]"
+sc_info	CommandAddUnitProfiles	public void CommandAddUnitProfiles()	0x17BEBE4	0x17BABE4	"[ContextMenu(""CommandAddUnitProfiles"")]"
+sc_info	CommandSetRandomUnits	public void CommandSetRandomUnits()	0x17BEC4C	0x17BAC4C	"[ContextMenu(""CommandSetRandomUnits"")]"
+sc_info	CommandSetUnitsRange	public void CommandSetUnitsRange()	0x17BEECC	0x17BAECC	"[ContextMenu(""CommandSetUnitsRange"")]"
+sc_info	CommandSetBanditsCommanders	public void CommandSetBanditsCommanders()	0x17BF108	0x17BB108	"[ContextMenu(""CommandSetBanditsCommanders"")]"
+sc_info	CommandSetClanWeapon	public void CommandSetClanWeapon()	0x17BFAF4	0x17BBAF4	"[ContextMenu(""CommandSetClanWeapon"")]"
+sc_info	CommandSetLordsWeapon	public void CommandSetLordsWeapon()	0x17C5E60	0x17C1E60	"[ContextMenu(""CommandSetLordsWeapon"")]"
+sc_info	CommandUpdateModArmor	public void CommandUpdateModArmor()	0x17C72E0	0x17C32E0	"[ContextMenu(""CommandUpdateModArmor"")]"
+sc_info	SetSoldierTypeWeapon	private void SetSoldierTypeWeapon(EnumSoldierGlobalTypes _type, ClassGlobalUnit _unit)	0x17C47F0	0x17C07F0	
+sc_info	SetSoldierTypeWeaponArab	private void SetSoldierTypeWeaponArab(EnumSoldierGlobalTypes _type, ClassGlobalUnit _unit)	0x17C562C	0x17C162C	
+sc_info	SetClanBooty	private void SetClanBooty(int _clan)	0x17C5074	0x17C1074	
+sc_info	CommandAddNames	private List<string> CommandAddNames()	0x17C9B94	0x17C5B94	
+sc_info_simple	Load	private void Load()	0x17EB994	0x17E7994	
+sc_info_simple	SetFightOpt	public void SetFightOpt()	0x17DD4E0	0x17D94E0	
+sc_info_simple	FindSavePath	private void FindSavePath()	0x17EBA44	0x17E7A44	
+sc_info_simple	CreateSaveFiles	private void CreateSaveFiles()	0x17EBA68	0x17E7A68	
+sc_info_simple	CheckSaveSlots	public bool CheckSaveSlots()	0x17ECA80	0x17E8A80	
+sc_info_simple	LoadProfile	private void LoadProfile()	0x17EBF6C	0x17E7F6C	
+sc_info_simple	SaveProfile	public void SaveProfile()	0x17DFA60	0x17DBA60	
+sc_info_simple	LoadControllInfo	private void LoadControllInfo()	0x17EC9F8	0x17E89F8	
+sc_info_simple	SaveControllInfo	public void SaveControllInfo()	0x17DD460	0x17D9460	
+sc_info_simple	LoadShopObjects	public void LoadShopObjects()	0x17ECC00	0x17E8C00	
+sc_info_simple	LoadShopAvatars	public void LoadShopAvatars()	0x17E04A8	0x17DC4A8	
+sc_info_simple	LoadScene	public void LoadScene(EnumModScene _scene, bool _loading)	0x17E20A4	0x17DE0A4	
+sc_info_simple	LoadScene	public void LoadScene(EnumScene _scene, bool _loading)	0x17ED01C	0x17E901C	
+sc_info_simple	AddP	public ClassPurchashing AddP(string _id)	0x17ED130	0x17E9130	
+sc_info_simple	CommandAddAvatars	public void CommandAddAvatars()	0x17ED368	0x17E9368	"[ContextMenu(""CommandAddAvatars"")]"
+sc_input	Load	private void Load()	0x17EE4C0	0x17EA4C0	
+sc_input	LoadSettings	public void LoadSettings()	0x17DD628	0x17D9628	
+sc_input	LoadText	public void LoadText()	0x17EE530	0x17EA530	
+sc_input	OpenVoteWindow	public void OpenVoteWindow(string _name, string _reason, EnumVoteType _type)	0x17EE818	0x17EA818	
+sc_input	CloseVoteWindow	public void CloseVoteWindow()	0x17EEC4C	0x17EAC4C	
+sc_input	VotePlus	public void VotePlus()	0x17EECEC	0x17EACEC	
+sc_input	ReadyToFight	public void ReadyToFight()	0x17EF964	0x17EB964	
+sc_language	UpdateLanguages	private void UpdateLanguages()	0x1912648	0x190E648	"[ContextMenu(""UpdateLanguages"")]"
+sc_language	ClanName	private void ClanName()	0x191E788	0x191A788	
+sc_language	UnitName	private void UnitName()	0x17F00A4	0x17EC0A4	
+sc_language	UnitTypeNew	private void UnitTypeNew()	0x1927F70	0x1923F70	
+sc_language	UnitNation	private void UnitNation()	0x193D6D4	0x19396D4	
+sc_language	UnitTitle	private void UnitTitle()	0x1940CBC	0x193CCBC	
+sc_language	Inventory	private void Inventory()	0x19A6C28	0x19A2C28	
+sc_language	Fight	private void Fight()	0x19AAF70	0x19A6F70	
+sc_language	GwnOWMarket	private void GwnOWMarket()	0x1A15A7C	0x1A11A7C	
+sc_language	GwnSiegeShop	private void GwnSiegeShop()	0x1A3CE98	0x1A38E98	
+sc_language	GwnAdvisor	private void GwnAdvisor()	0x1A4B4D8	0x1A474D8	
+sc_language	GetLanguageType	public string GetLanguageType(EnumLanguageType _type, int _index, int _index2)	0x1A603E8	0x1A5C3E8	
+sc_language	SetLanguage	public void SetLanguage(int _language)	0x1A60634	0x1A5C634	
+sc_language	InvertLanguageText	public ClassString InvertLanguageText(ClassString _text)	0x1A603E0	0x1A5C3E0	
+sc_net_work	OnJoinedRoom	private void OnJoinedRoom()	0x1A60AE0	0x1A5CAE0	
+sc_net_work	CheckJoinToRoom	public void CheckJoinToRoom()	0x1A60CC4	0x1A5CCC4	
+sc_net_work	CheckJoinToRoomInvoke30Sec	public void CheckJoinToRoomInvoke30Sec()	0x1A60DD4	0x1A5CDD4	
+sc_net_work	CheckJoinToRoomInvoke1Min	public void CheckJoinToRoomInvoke1Min()	0x1A60EE4	0x1A5CEE4	
+sc_net_work	CheckJoinToRoomInvoke2Min	public void CheckJoinToRoomInvoke2Min()	0x1A60FF4	0x1A5CFF4	
+sc_net_work	AddPlayer	public void AddPlayer()	0x1A6123C	0x1A5D23C	
+sc_net_work	AddPlayerInfo	public sc_player_info AddPlayerInfo(string _name, string _id, bool _player)	0x1A61328	0x1A5D328	
+sc_net_work	InfoAdd	public void InfoAdd(EnumInfoAdd _type, string _name, string _text, bool _check_ban)	0x1A61694	0x1A5D694	
+sc_net_work	InfoAddPUN	public void InfoAddPUN(int _type, string _name, string _text)	0x1A61950	0x1A5D950	[PunRPC]
+sc_net_work	LoadBanList	public void LoadBanList()	0x1A61CF4	0x1A5DCF4	
+sc_net_work	AddBanList	public void AddBanList(string _name, string _id)	0x1A61CF8	0x1A5DCF8	
+sc_net_work	RemoveBanList	public void RemoveBanList(string _id)	0x1A61CFC	0x1A5DCFC	
+sc_net_work	CheckBanList	private void CheckBanList()	0x1A609A0	0x1A5C9A0	
+sc_net_work	CheckStartBan	private void CheckStartBan()	0x1A61D00	0x1A5DD00	
+sc_net_work	Ban	public void Ban()	0x1A61D04	0x1A5DD04	
+sc_net_work	BanMin	public void BanMin(int _min)	0x1A61D08	0x1A5DD08	
+sc_net_work	BanForever	public void BanForever()	0x1A61D0C	0x1A5DD0C	
+sc_net_work	UnBan	public void UnBan()	0x1A61D10	0x1A5DD10	
+sc_net_work	Disconnect	public void Disconnect()	0x1A609A4	0x1A5C9A4	
+sc_net_work	OnPhotonPlayerDisconnected	private void OnPhotonPlayerDisconnected(PhotonPlayer otherPlayer)	0x1A61DB0	0x1A5DDB0	
+sc_net_work	OnPhotonSerializeView	private void OnPhotonSerializeView(PhotonStream stream, PhotonMessageInfo info)	0x1A6225C	0x1A5E25C	
+sc_player	Save	public void Save()	0x1A699F8	0x1A659F8	
+sc_player	Load	public void Load()	0x1A62A38	0x1A5EA38	
+sc_player	SetPlayer	public void SetPlayer(sc_man _player)	0x1A699FC	0x1A659FC	
+sc_player	ResetPlayer	public void ResetPlayer()	0x1A69D0C	0x1A65D0C	
+sc_player	PlayerDeath	public void PlayerDeath()	0x1A69D3C	0x1A65D3C	
+sc_player	FindSiege	private void FindSiege()	0x1A67FB8	0x1A63FB8	
+sc_player	AddExperience	public void AddExperience(int _num)	0x1A69EB8	0x1A65EB8	
+sc_player	AdMobShow	private void AdMobShow()	0x1A69F8C	0x1A65F8C	
+sc_player	OpenSelectWeapon	private void OpenSelectWeapon()	0x1A67A10	0x1A63A10	
+sc_player	SelectWeapon	private void SelectWeapon()	0x1A67B14	0x1A63B14	
+sc_player	UpdateWeaponIcon	public void UpdateWeaponIcon()	0x1A69B78	0x1A65B78	
+sc_weather_new	ResetShaderParams	public void ResetShaderParams()	0x1A6C3FC	0x1A683FC	"[ContextMenu(""ResetShaderParams"")]"
+sc_window.<>c__DisplayClass24_0	<UpdateListGlobalUnits>b__0	internal void <UpdateListGlobalUnits>b__0()	0x1A72474	0x1A6E474	
+sc_window.<>c__DisplayClass25_0	<UpdateListGlobalUnits>b__0	internal void <UpdateListGlobalUnits>b__0()	0x1A72494	0x1A6E494	
+sc_window.<>c__DisplayClass25_1	<UpdateListGlobalUnits>b__1	internal void <UpdateListGlobalUnits>b__1()	0x1A724B4	0x1A6E4B4	
+sc_window.<>c__DisplayClass26_0	<UpdateListUnits>b__0	internal void <UpdateListUnits>b__0()	0x1A724DC	0x1A6E4DC	
+sc_window	LoadEvents	public void LoadEvents(sc_window.ClassEvent[] _events)	0x1A6F09C	0x1A6B09C	
+sc_window	UpdateListGlobalUnits	public void UpdateListGlobalUnits(List<sc_global_unit> _units, ui_list _list, bool _update_units)	0x1A6F3B0	0x1A6B3B0	
+sc_window	UpdateListGlobalUnits	public void UpdateListGlobalUnits(List<sc_global_unit> _units, ui_list _list, out int _count, out int _count_alive)	0x1A6F8E4	0x1A6B8E4	
+sc_window	UpdateListUnits	public void UpdateListUnits(ui_list _list, List<ClassGlobalTypeUnit> _units, bool _level_up, bool _raycast_target)	0x1A6F6F8	0x1A6B6F8	
+sc_window	SelectGloablUnit	public void SelectGloablUnit(sc_global_unit _unit)	0x1A701F4	0x1A6C1F4	
+sc_window	SelectGloablUnitElement	public void SelectGloablUnitElement(ui_element _element)	0x1A701FC	0x1A6C1FC	
+sc_window	SelectUnit_0	public virtual void SelectUnit_0(int _unit)	0x1A702B4	0x1A6C2B4	
+sc_window	Save	public void Save()	0x1A703BC	0x1A6C3BC	
+sc_window	SaveAndClose	public void SaveAndClose()	0x1A7046C	0x1A6C46C	
+sc_window	IsUnionFight	public bool IsUnionFight()	0x1A71754	0x1A6D754	
+sc_window	WF_Open_Inventory	public void WF_Open_Inventory(int _value)	0x1A71874	0x1A6D874	
+sc_window	WF_Reading	public void WF_Reading()	0x1A72254	0x1A6E254	
+sc_window	SetInventoryType	public void SetInventoryType(int _value)	0x1A71AE4	0x1A6DAE4	
+sc_window	SetInventoryIndex	public void SetInventoryIndex(int _value)	0x1A72444	0x1A6E444	
+sc_test_controller	CreateHorseSkin	public void CreateHorseSkin(int _count)	0x1A73EE0	0x1A6FEE0	
+LoadBalancingPeer	RoomOptionsToOpParameters	private void RoomOptionsToOpParameters(Dictionary<byte, object> op, RoomOptions roomOptions)	0x1A77704	0x1A73704	
+LoadBalancingPeer	OpCreateRoom	public virtual bool OpCreateRoom(EnterRoomParams opParams)	0x1A77BB8	0x1A73BB8	
+LoadBalancingPeer	OpJoinRoom	public virtual bool OpJoinRoom(EnterRoomParams opParams)	0x1A77E84	0x1A73E84	
+LoadBalancingPeer	OpJoinRandomRoom	public virtual bool OpJoinRandomRoom(OpJoinRandomRoomParams opJoinRandomRoomParams)	0x1A781BC	0x1A741BC	
+LoadBalancingPeer	OpLeaveRoom	public virtual bool OpLeaveRoom(bool becomeInactive)	0x1A7852C	0x1A7452C	
+LoadBalancingPeer	OpSetPropertyOfRoom	protected internal void OpSetPropertyOfRoom(byte propCode, object value)	0x1A78E90	0x1A74E90	
+LoadBalancingPeer	OpSetCustomPropertiesOfRoom	public bool OpSetCustomPropertiesOfRoom(Hashtable gameProperties, bool broadcast, byte channelId)	0x1A791B0	0x1A751B0	"[Obsolete(""Use the other overload method"")]"
+LoadBalancingPeer	OpSetCustomPropertiesOfRoom	public bool OpSetCustomPropertiesOfRoom(Hashtable gameProperties, Hashtable expectedProperties, bool webForward)	0x1A79224	0x1A75224	
+LoadBalancingPeer	OpSetPropertiesOfRoom	protected internal bool OpSetPropertiesOfRoom(Hashtable gameProperties, Hashtable expectedProperties, bool webForward)	0x1A78F44	0x1A74F44	
+sc_siege_move	AddSupportPoints	public void AddSupportPoints()	0x1AF60F0	0x1AF20F0	
+sc_siege_move	AddManPoints	private void AddManPoints()	0x1AF5730	0x1AF1730	
+sc_siege_move	Connected	private void Connected()	0x1AF61A8	0x1AF21A8	
+wn_create_game	LoadClans	private void LoadClans()	0x1AF7410	0x1AF3410	
+SC_UI_Damage_Feed	AddElement	public void AddElement(int index, string text)	0x1AFC7DC	0x1AF87DC	
+SC_UI_Equipment	add_SelectionChanged	public void add_SelectionChanged(Action<int, ClassInventoryItem> value)	0x1AFCFC8	0x1AF8FC8	"[DisallowMultipleComponent];[Header(""<color=#5FFF5F>EQUIPMENT================================================================================================================================================================================================================================================</color>"")];[SerializeField];[CompilerGenerated];[CompilerGenerated]"
+SC_UI_Equipment	get_Unit	public ClassGlobalUnit get_Unit()	0x1AFD128	0x1AF9128	
+SC_UI_Equipment	SetUnit	public void SetUnit(ClassGlobalUnit value)	0x1AFD58C	0x1AF958C	
+SC_UI_Inventory	add_SelectionChanged	public void add_SelectionChanged(Action<int, ClassInventoryItem> value)	0x1AFE054	0x1AFA054	"[DisallowMultipleComponent];[Header(""<color=#5FFF5F>INVENTORY================================================================================================================================================================================================================================================</color>"")];[SerializeField];[SerializeField];[SerializeField];[Header(""<color=#00FFD2>DISPLAY----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</color>"")];[SerializeField];[SerializeField];[CompilerGenerated];[CompilerGenerated];[CompilerGenerated]"
+SC_UI_Inventory	add_SelectedItemClicked	public void add_SelectedItemClicked(Action<int, ClassInventoryItem> value)	0x1AFE1B4	0x1AFA1B4	[CompilerGenerated]
+SC_UI_Inventory	get_Inventory	public ClassInventory get_Inventory()	0x1AFE314	0x1AFA314	
+SC_UI_Inventory	SetInventory	public void SetInventory(ClassInventory value, int initialSelection)	0x1AFE9E8	0x1AFA9E8	
+SC_UI_Inventory_Item	add_Clicked	public void add_Clicked(Action<SC_UI_Inventory_Item> value)	0x1AFD314	0x1AF9314	"[DisallowMultipleComponent];[Header(""<color=#5FFF5F>INVENTORY ITEM================================================================================================================================================================================================================================================</color>"")];[SerializeField];[SerializeField];[SerializeField];[Header(""<color=#00FFD2>BARS----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</color>"")];[SerializeField];[SerializeField];[SerializeField];[SerializeField];[Header(""<color=#00FFD2>OPTIONAL PRICE----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</color>"")];[SerializeField];[SerializeField];[SerializeField];[Header(""<color=#00FFD2>EMPTY SLOT----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</color>"")];[SerializeField];[SerializeField];[Header(""<color=#00FFD2>PROTECTION----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</color>"")];[SerializeField];[Header(""<color=#00FFD2>BADGES----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</color>"")];[SerializeField];[SerializeField];[SerializeField];[CompilerGenerated];[CompilerGenerated];[CompilerGenerated]"
+SC_UI_Inventory_Item	RefreshBadge	private void RefreshBadge(ClassObject definition)	0x1AFFC0C	0x1AFBC0C	
+SC_UI_Inventory_Item_Info	GetArmorInfo	private static string GetArmorInfo(sc_language language, ClassObject definition, ClassInventoryItem value)	0x1B11448	0x1B0D448	
+SC_UI_Item_View	get_BadgeCount	public int get_BadgeCount()	0x1B117FC	0x1B0D7FC	
+SC_UI_Item_View	SetBadge	public void SetBadge(int index, Sprite sprite)	0x1B11E68	0x1B0DE68	
+SC_UI_Item_View	HideBadges	public void HideBadges(int fromIndex)	0x1B11FA0	0x1B0DFA0	
+SC_UI_Money_Add	ShowMoney	public void ShowMoney(int _money, bool _visual)	0x1B12CEC	0x1B0ECEC	
+SC_UI_Player_Element	SetMoney	public void SetMoney(int value)	0x1B133A4	0x1B0F3A4	
+SC_UI_Player_Element	SetDead	public void SetDead(bool value)	0x1B13618	0x1B0F618	
+SC_UI_Rtl_Text	HasNoQuad	private static bool HasNoQuad(char _c)	0x1B14C08	0x1B10C08	
+ui_army_element	AddArmy	public void AddArmy()	0x1B1A74C	0x1B1674C	
+ui_army_lord_element	add_onButtonClick	public void add_onButtonClick(ui_army_lord_element.OnButtonClick value)	0x1B1A628	0x1B16628	[HideInInspector];[HideInInspector];[SerializeField];[SerializeField];[SerializeField];[SerializeField];[SerializeField];[SerializeField];[SerializeField];[CompilerGenerated];[CompilerGenerated]
+ui_element_functions	LoadFunctions	public void LoadFunctions()	0x1B1BBB8	0x1B17BB8	
+ui_list.<>c__DisplayClass7_0	<AddElement>b__0	internal void <AddElement>b__0()	0x1B1D230	0x1B19230	
+ui_list	AddElement	public ui_element AddElement(bool _select, bool _visual)	0x1B1C900	0x1B18900	
+ui_unit	SetUnit	public void SetUnit(ClassGlobalUnit _unit)	0x1B1D44C	0x1B1944C	[SerializeField];[SerializeField];[SerializeField]
+ui_unit	SetUnitType	public void SetUnitType(ClassGlobalTypeUnit _unit, bool _level_up)	0x1B1D4D8	0x1B194D8	
+SC_Start_Game	GetStartingMoney	public static int GetStartingMoney(int difficulty)	0x1B1D9B8	0x1B199B8	
+SC_Window_Advisor	ShowAdvice	public void ShowAdvice(int topic)	0x1B1F13C	0x1B1B13C	
+SC_Window_Advisor	PoliticalAdvice	private string PoliticalAdvice(ClassClan clan)	0x1B1F3D0	0x1B1B3D0	
+SC_Window_Advisor	ClanAdvice	private string ClanAdvice(ClassClan clan)	0x1B1FA10	0x1B1BA10	
+SC_Window_Advisor	TributeAdvice	private string TributeAdvice(ClassClan clan)	0x1B1FC70	0x1B1BC70	
+SC_Window_Advisor	TradeAdvice	private string TradeAdvice(ClassClan clan)	0x1B1F8AC	0x1B1B8AC	
+SC_Window_Advisor	AppendTradeOffers	private void AppendTradeOffers(StringBuilder text, ClassClan clan, bool lowPrice)	0x1B1FEE0	0x1B1BEE0	
+SC_Window_Advisor	CanTrade	private bool CanTrade(sc_global_unit building, ClassClan clan, int product)	0x1B2033C	0x1B1C33C	
+SC_Window_Advisor	SetAdvice	private void SetAdvice(string text)	0x1B1EEE4	0x1B1AEE4	
+SC_Window_Advisor	ClanName	private static string ClanName(ClassClan clan)	0x1B1FEBC	0x1B1BEBC	
+SC_Window_Advisor	HasAdvisor	private bool HasAdvisor()	0x1B1ED40	0x1B1AD40	
+SC_Window_Advisor	AdvisorText	private string AdvisorText(int index)	0x1B1EE34	0x1B1AE34	
+SC_Window_Advisor	PlayerClan	private ClassClan PlayerClan()	0x1B1F298	0x1B1B298	
+SC_Window_Arena	Fight	public void Fight()	0x1B20A94	0x1B1CA94	
+SC_Window_Armor_Preview	GetPreviewInventory	private ClassInventory GetPreviewInventory()	0x1B21060	0x1B1D060	
+SC_Window_Armor_Preview	SelectInventoryItem	private void SelectInventoryItem(int index, ClassInventoryItem item)	0x1B21554	0x1B1D554	
+SC_Window_Auto_Fight	FightStep	public void FightStep(int index)	0x1B22224	0x1B1E224	
+SC_Window_Auto_Fight	UpdateBattleInfo	private void UpdateBattleInfo()	0x1B228C0	0x1B1E8C0	
+SC_Window_Auto_Fight	CollectMapFights	private void CollectMapFights()	0x1B21978	0x1B1D978	
+SC_Window_Auto_Fight	AddMapFights	private void AddMapFights(List<sc_global_unit> units)	0x1B22D34	0x1B1ED34	
+SC_Window_Auto_Fight	EndMapFights	private void EndMapFights()	0x1B22A44	0x1B1EA44	
+SC_Window_Auto_Fight	GetFreeUnits	private static List<sc_global_unit> GetFreeUnits(List<sc_global_unit> units)	0x1B21FB8	0x1B1DFB8	
+SC_Window_Auto_Fight	AddLossRows	private void AddLossRows(SC_Window_Auto_Fight.SidePanel panel, ClassGlobalTypeUnitSimpleArray loss, int labelIndex, Color color, ref int visible)	0x1B238E0	0x1B1F8E0	
+SC_Window_Battle_Equipments	SelectEquipment	private void SelectEquipment(int slot, ClassInventoryItem item)	0x1B25514	0x1B21514	
+SC_Window_Battle_Equipments	CreateDisplayUnit	private static ClassGlobalUnit CreateDisplayUnit(ClassGlobalUnit source)	0x1B24D34	0x1B20D34	
+SC_Window_Battle_Equipments	UpdateMoney	private void UpdateMoney(sc_game game)	0x1B24360	0x1B20360	
+SC_Window_Battle_Losses	BackToBattle	public void BackToBattle()	0x1B263F0	0x1B223F0	
+SC_Window_Battle_Losses	UpdateFightInfo	private void UpdateFightInfo(sc_fight fight)	0x1B2616C	0x1B2216C	
+SC_Window_Battle_Losses	AddLossRows	private void AddLossRows(SC_Window_Battle_Losses.SidePanel panel, ClassGlobalTypeUnitSimpleArray loss, int labelIndex, Color color, ref int visible)	0x1B2662C	0x1B2262C	
+SC_Window_Battle_Units.<>c__DisplayClass25_0	<LoadUnits>b__0	internal void <LoadUnits>b__0()	0x1B28B68	0x1B24B68	
+SC_Window_Battle_Units	SelectUnit_0	public override void SelectUnit_0(int _unit)	0x1B27A40	0x1B23A40	
+SC_Window_Battle_Units	CountPlayers	private static int[] CountPlayers(sc_game game)	0x1B2861C	0x1B2461C	
+SC_Window_Battle_Units	LoadUnits	private void LoadUnits(sc_game game)	0x1B27710	0x1B23710	
+SC_Window_Battle_Units	SetClan	private void SetClan(List<ClassGlobalTypeUnit> units)	0x1B28758	0x1B24758	
+SC_Window_Battle_Units	CreateUnit	private ClassGlobalUnit CreateUnit(sc_game game, ClassGlobalTypeUnit type)	0x1B27B7C	0x1B23B7C	
+SC_Window_Battle_Units	RefreshUnit	private void RefreshUnit(sc_game game)	0x1B27EAC	0x1B23EAC	
+SC_Window_Character_Appearance	SetHead	public void SetHead(float value)	0x1B2A100	0x1B26100	
+SC_Window_Character_Appearance	StepHead	public void StepHead(int step)	0x1B2A54C	0x1B2654C	
+SC_Window_Control	SaveSettings	public void SaveSettings()	0x1B2B74C	0x1B2774C	
+SC_Window_Control	SaveDefaultPositions	private static void SaveDefaultPositions(sc_input input)	0x1B2B2D4	0x1B272D4	
+SC_Window_Control	SavePosition	private static void SavePosition(int version, Transform button)	0x1B2B884	0x1B27884	
+SC_Window_Countrry_States	TryGetClan	private bool TryGetClan(int index, out ClassClan clan)	0x1B2C29C	0x1B2829C	
+SC_Window_Country_Relations	TryGetClan	private bool TryGetClan(int index, out ClassClan clan)	0x1B2D6E0	0x1B296E0	
+SC_Window_Create_Soldiers	GetCustomClan	private ClassClan GetCustomClan()	0x1B2EDE0	0x1B2ADE0	
+SC_Window_Create_Soldiers	UpgradeEquipmentBudget	public void UpgradeEquipmentBudget()	0x1B2F2F4	0x1B2B2F4	
+SC_Window_Create_Soldiers_Edit.<>c	<SelectEquipment>b__43_0	internal int <SelectEquipment>b__43_0(ClassInventoryItem a, ClassInventoryItem b)	0x1B31520	0x1B2D520	
+SC_Window_Create_Soldiers_Edit	get_EquipmentCost	public int get_EquipmentCost()	0x1B2F5B0	0x1B2B5B0	
+SC_Window_Create_Soldiers_Edit	SelectEquipment	private void SelectEquipment(int slot, ClassInventoryItem item)	0x1B3097C	0x1B2C97C	
+SC_Window_Create_Soldiers_Edit	CanEquipSelected	public bool CanEquipSelected()	0x1B31110	0x1B2D110	
+SC_Window_Create_Soldiers_Edit	CanUnequipSelected	public bool CanUnequipSelected()	0x1B312C8	0x1B2D2C8	
+SC_Window_Create_Soldiers_Edit	Equip	public void Equip()	0x1B31348	0x1B2D348	
+SC_Window_Create_Soldiers_Edit	Unequip	public void Unequip()	0x1B3145C	0x1B2D45C	
+SC_Window_Create_Soldiers_Edit	EquipmentChanged	private void EquipmentChanged()	0x1B3139C	0x1B2D39C	
+SC_Window_Custom_Business.<>c__DisplayClass57_0	<InstallEquipment>b__0	internal bool <InstallEquipment>b__0(ClassInventoryItem item)	0x1B35688	0x1B31688	
+SC_Window_Custom_Business.<>c__DisplayClass58_0	<AddAnimal>b__0	internal bool <AddAnimal>b__0(ClassInventoryItem item)	0x1B356D4	0x1B316D4	
+SC_Window_Custom_Business.<>c__DisplayClass59_0	<AddFood>b__0	internal bool <AddFood>b__0(ClassInventoryItem item)	0x1B35700	0x1B31700	
+SC_Window_Custom_Business.<>c__DisplayClass81_0	<CountInventory>b__0	internal bool <CountInventory>b__0(ClassInventoryItem item)	0x1B35760	0x1B31760	
+SC_Window_Custom_Business	InstallEquipment	public void InstallEquipment()	0x1B343A0	0x1B303A0	
+SC_Window_Custom_Business	AddAnimal	public void AddAnimal()	0x1B3476C	0x1B3076C	
+SC_Window_Custom_Business	AddFood	public void AddFood()	0x1B34960	0x1B30960	
+SC_Window_Custom_Business	ToggleTrader	public void ToggleTrader()	0x1B34D60	0x1B30D60	
+SC_Window_Custom_Business	HasEquipment	private bool HasEquipment()	0x1B34E78	0x1B30E78	
+SC_Window_Custom_Business	CountInventory	private int CountInventory(int inventory, int index)	0x1B33234	0x1B2F234	
+SC_Window_Exchange_Units	HasBattleContext	private bool HasBattleContext()	0x1B371CC	0x1B331CC	
+SC_Window_Exchange_Units	CountUnits	private static int CountUnits(List<ClassGlobalTypeUnit> units)	0x1B375A0	0x1B335A0	
+SC_Window_Exchange_Units	HasSquads	private bool HasSquads()	0x1B37424	0x1B33424	
+SC_Window_Exchange_Units	SelectUnit	public void SelectUnit(bool player, int index)	0x1B387C4	0x1B347C4	
+SC_Window_Exchange_Units	HasTransferableUnits	private bool HasTransferableUnits(List<ClassGlobalTypeUnit> units)	0x1B38AC0	0x1B34AC0	
+SC_Window_Flags	EquippedFlag	private int EquippedFlag()	0x1B396F8	0x1B356F8	
+SC_Window_Fort_Control	SelectGateWeapon	public void SelectGateWeapon()	0x1B3B144	0x1B37144	
+SC_Window_Game_Map	SetBadges	private void SetBadges(SC_UI_Item_View item, bool isNew, bool horses, bool catapults)	0x1B3BF10	0x1B37F10	
+SC_Window_Game_Menu	IsBattle	private static bool IsBattle()	0x1B3C600	0x1B38600	
+SC_Window_Game_Mod	SetBadges	private void SetBadges(SC_UI_Item_View item, bool isNew, bool horses, bool catapults)	0x1B3D2F4	0x1B392F4	
+SC_Window_Global_Mods	SetMultiplayer	public void SetMultiplayer(bool value)	0x1B3DC04	0x1B39C04	
+SC_Window_Impose_Tribute	GetPlayerClan	private int GetPlayerClan()	0x1B3E580	0x1B3A580	
+SC_Window_Inventory	SelectInventoryItem	private void SelectInventoryItem(int index, ClassInventoryItem item)	0x1B41A10	0x1B3DA10	
+SC_Window_Inventory	SelectEquipment	private void SelectEquipment(int slot, ClassInventoryItem item)	0x1B41E4C	0x1B3DE4C	
+SC_Window_Inventory	GetEquipSlot	private int GetEquipSlot(ClassInventoryItem item)	0x1B41BC0	0x1B3DBC0	
+SC_Window_Inventory	Equip	public void Equip()	0x1B4219C	0x1B3E19C	
+SC_Window_Inventory	Unequip	public void Unequip()	0x1B424C0	0x1B3E4C0	
+SC_Window_Inventory	AfterEquipmentChange	private void AfterEquipmentChange(int slot, int selection)	0x1B423A0	0x1B3E3A0	
+SC_Window_Loot	PlayerSpace	private int PlayerSpace()	0x1B434F4	0x1B3F4F4	
+SC_Window_Loot	SelectPlayer	private void SelectPlayer(int index, ClassInventoryItem item)	0x1B43B38	0x1B3FB38	
+SC_Window_Market.<>c	<RefreshMarket>b__60_1	internal bool <RefreshMarket>b__60_1(ClassInventoryItem value)	0x1B475A0	0x1B435A0	
+SC_Window_Market.<>c	<RefreshMarket>b__60_2	internal int <RefreshMarket>b__60_2(ClassInventoryItem value)	0x1B475BC	0x1B435BC	
+SC_Window_Market.<>c	<RefreshMarket>b__60_0	internal bool <RefreshMarket>b__60_0(ClassInventoryItem value)	0x1B475D0	0x1B435D0	
+SC_Window_Market	HasMarketPrice	private bool HasMarketPrice(ClassObject definition)	0x1B457AC	0x1B417AC	
+SC_Window_Market	RefreshMarket	public void RefreshMarket()	0x1B448D0	0x1B408D0	
+SC_Window_Market	TradeOne	public void TradeOne()	0x1B46730	0x1B42730	
+SC_Window_Market	TradeFour	public void TradeFour()	0x1B46BB0	0x1B42BB0	
+SC_Window_Market	TradeAll	public void TradeAll()	0x1B46BDC	0x1B42BDC	
+SC_Window_Market	ShipsTraded	private void ShipsTraded()	0x1B46C10	0x1B42C10	
+SC_Window_Online_Vote	StartVote	public void StartVote()	0x1B4864C	0x1B4464C	
+SC_Window_Profit	GetClanColor	private Nullable<Color> GetClanColor(ClassProfit entry)	0x1B49308	0x1B45308	
+SC_Window_War_And_Peace	GetPlayerClan	private int GetPlayerClan()	0x1B4EC60	0x1B4AC60	
+SC_Window_War_And_Peace_Confirm	ClanList	private string ClanList(List<int> clans)	0x1B50BBC	0x1B4CBBC	
+SC_Window_War_And_Peace_Confirm	GetPlayerClan	private int GetPlayerClan()	0x1B4F938	0x1B4B938	
+SC_Window_Winner	FillTopPlayers	private void FillTopPlayers(sc_game game)	0x1B512B0	0x1B4D2B0	
+SC_Window_Winner	RefreshPlayers	private void RefreshPlayers(sc_game game)	0x1B51500	0x1B4D500	
+SC_Window_Winner	GetPlayerIcon	private Sprite GetPlayerIcon(sc_player_info info)	0x1B51968	0x1B4D968	
+wn_army_controll	AddArmy	public void AddArmy(sc_clan_ai.ClassArmy _army)	0x1B5294C	0x1B4E94C	
+wn_army_controll	ChooseBestLeader	public void ChooseBestLeader()	0x1B52A28	0x1B4EA28	
+wn_army_controll	LoadLordsFree	private List<sc_global_unit> LoadLordsFree(bool _free)	0x1B52AAC	0x1B4EAAC	
+wn_army_controll	SetLeader	public void SetLeader()	0x1B53494	0x1B4F494	
+wn_fight_settings	Fight	public void Fight()	0x1B54280	0x1B50280	
+wn_global_build.<>c__DisplayClass19_0	<LoadLords>b__0	internal void <LoadLords>b__0()	0x1B55838	0x1B51838	
+wn_global_build	LoadLords	public void LoadLords()	0x1B54C04	0x1B50C04	
+wn_global_build	ButtonFightSquad	public void ButtonFightSquad()	0x1B55228	0x1B51228	
+wn_global_build	ButtonSquad	public void ButtonSquad()	0x1B552F8	0x1B512F8	
+wn_global_build	ButtonSquadControl	public void ButtonSquadControl()	0x1B553D4	0x1B513D4	
+wn_global_build	ButtonMarket	public void ButtonMarket()	0x1B555A0	0x1B515A0	
+wn_global_fight	ButtonSquad	public void ButtonSquad()	0x1B55B70	0x1B51B70	
+wn_global_fight	ButtonFight	public void ButtonFight()	0x1B55C7C	0x1B51C7C	
+wn_global_fight	ButtonAutoFight	public void ButtonAutoFight()	0x1B55EBC	0x1B51EBC	
+wn_global_map.<>c__DisplayClass27_0	<CreateClanList>b__0	internal void <CreateClanList>b__0()	0x1B579D0	0x1B539D0	
+wn_global_map	CreateClanList	private void CreateClanList()	0x1B5629C	0x1B5229C	
+wn_global_map	UpdateClanList	private void UpdateClanList()	0x1B56480	0x1B52480	
+wn_global_map	UpdateClanListElement	private void UpdateClanListElement(ui_element _element, ClassClan _clan)	0x1B57590	0x1B53590	
+wn_global_map	ToggleListClans	public void ToggleListClans()	0x1B57630	0x1B53630	
+wn_global_map	SelectUnit	public void SelectUnit(sc_global_unit _unit)	0x1B576E8	0x1B536E8	
+wn_global_units_info	ButtonSquad	public void ButtonSquad()	0x1B57CDC	0x1B53CDC	
+wn_many_units	ButtonSquad	public void ButtonSquad()	0x1B58814	0x1B54814	
+wn_squad_menu	LoadSkills	public void LoadSkills()	0x1B589AC	0x1B549AC	
+wn_squad_menu	ButtonSquad	public void ButtonSquad()	0x1B59FC4	0x1B55FC4	
+wn_squad_units	SelectUnit_0	public override void SelectUnit_0(int _unit)	0x1B5A7D0	0x1B567D0	
+wn_squad_units	UpdateSquadInfo	private void UpdateSquadInfo()	0x1B5A1F4	0x1B561F4	
+wn_squad_units	UpdateUnitInfo	private void UpdateUnitInfo()	0x1B5A8D8	0x1B568D8	
+wn_squad_units	UpdateUnits	private void UpdateUnits()	0x1B5A6E8	0x1B566E8	
+wn_squad_units	LevelUpUnit	private EnumReturnVoid LevelUpUnit(ClassGlobalTypeUnit _unit, bool _random)	0x1B5B49C	0x1B5749C	
+wn_squad_units	LevelUpUnits	private EnumReturnVoid LevelUpUnits(ClassGlobalTypeUnit _unit, bool _random)	0x1B5B78C	0x1B5778C	
+wn_squad_units	UpdateButtonsDisband	private void UpdateButtonsDisband()	0x1B5AFA4	0x1B56FA4	
+wn_squad_units	CheckDisband	private bool CheckDisband()	0x1B5BF58	0x1B57F58	
+wn_squad_units	CheckDisbandAll	private bool CheckDisbandAll()	0x1B5BF80	0x1B57F80	
+wn_squad_units	ButtonDisband	public void ButtonDisband(int _type)	0x1B5C034	0x1B58034	
+wn_squad_units	ButtonDisbandAll	public void ButtonDisbandAll()	0x1B5C28C	0x1B5828C	
+sc_global_map	SetPlayerTarget	public void SetPlayerTarget(bool _value)	0x1B612F0	0x1B5D2F0	
+sc_global_map	ShowPlayer	public void ShowPlayer()	0x1B614C8	0x1B5D4C8	
+sc_global_map	ShowClan	public void ShowClan(int _clan)	0x1B61630	0x1B5D630	
+sc_settings	LoadSettings	public void LoadSettings()	0x1B63CC4	0x1B5FCC4	
+sc_settings	LoadLevelSettings	private void LoadLevelSettings()	0x1B64764	0x1B60764	
+sc_settings	LoadSupportedResolutions	private void LoadSupportedResolutions()	0x1B64C94	0x1B60C94	
+sc_settings	SetShadows	public void SetShadows(int _quality)	0x1B642B4	0x1B602B4	
+sc_settings	SetStaticShadows	public void SetStaticShadows(int _quality)	0x1B65064	0x1B61064	
+sc_settings	SetQualityShaders	public void SetQualityShaders(int _quality)	0x1B64380	0x1B60380	
+sc_settings	SetShaderSettingDV	public void SetShaderSettingDV(bool _value)	0x1B645D0	0x1B605D0	
+sc_settings	SetShaderSettingRE	public void SetShaderSettingRE(bool _value)	0x1B6465C	0x1B6065C	
+sc_settings	SwitchShaderKeyword	public void SwitchShaderKeyword(bool value, string keyword)	0x1B650B0	0x1B610B0	
+sc_settings	ResetShaderParams	public void ResetShaderParams()	0x1B65188	0x1B61188	"[ContextMenu(""ResetShaderParams"")]"
+sc_settings	SetRainShader	public void SetRainShader(float _value)	0x1B654F4	0x1B614F4	
+sc_settings	CheckRainShader	public void CheckRainShader()	0x1B6556C	0x1B6156C	
+sc_tool_log	AddLog	public void AddLog(string _message, Color _color)	0x1B88254	0x1B84254	
+sc_tool_log	AddLogTest	public void AddLogTest()	0x1B88518	0x1B84518	
+sc_set_mesh_bones	GetAllSkinnedMeshRenderers	private void GetAllSkinnedMeshRenderers(ref Dictionary<string, Transform> map)	0x1B8B998	0x1B87998	
+sc_pool_controller	Load	private void Load()	0x1B8C774	0x1B88774	
+sc_pool_controller	LoadObjectPool	private void LoadObjectPool()	0x1B8CD34	0x1B88D34	
+sc_pool_controller	PoolActiveAdd	public void PoolActiveAdd(int _pool, Transform _object, float _timer)	0x1B8D354	0x1B89354	
+sc_pool_controller	PoolReadyAdd	public void PoolReadyAdd(int _pool, Transform _object)	0x1B8D758	0x1B89758	
+sc_pool_controller	PoolReadyAddCheck	public void PoolReadyAddCheck(int _pool, Transform _object)	0x1B8D93C	0x1B8993C	
+sc_pool_controller	AddPool	public int AddPool(string _name, Transform _object, Material _material)	0x1B8D9F8	0x1B899F8	
+sc_lod_controller	Load	private void Load()	0x1B8E1A0	0x1B8A1A0	
+sc_lod_controller	LoadMatrix	private void LoadMatrix()	0x1B8EF7C	0x1B8AF7C	
+sc_lod_controller	AddLOD	public sc_lod_controller.LOD AddLOD(sc_lod _lod)	0x1B8DF98	0x1B89F98	
+sc_lod_controller	AddLOD	public sc_lod_controller.LOD AddLOD(sc_lod_group _lod)	0x1B8F8B0	0x1B8B8B0	
+sc_lod_controller	AddLOD	public sc_lod_controller.LOD AddLOD(LODGroup _lod_group, sc_lod_controller.EnumTypeDistance _type_dis, bool _fov, bool _clamp, int _size, Nullable<Vector3> _offset)	0x1B8F258	0x1B8B258	
+sc_lod_controller	AddLOD	public sc_lod_controller.LOD AddLOD(Transform _transform, Renderer[] _renderers, sc_lod_controller.EnumTypeDistance _type_dis, bool _fov, bool _clamp, int _size, Nullable<Vector3> _offset)	0x1B8F6A8	0x1B8B6A8	
+sc_lod_controller	AddLOD	public sc_lod_controller.LOD AddLOD(Transform _transform, sc_lod_controller.LOD_Renderer[] _renderers, sc_lod_controller.EnumTypeDistance _type_dis, bool _fov, bool _clamp, int _size, Nullable<Vector3> _offset)	0x1B8FA34	0x1B8BA34	
+sc_lod_controller	AddLOD	public sc_lod_controller.LOD AddLOD(Transform _transform, int[] _pools, sc_lod_controller.EnumTypeDistance _type_dis, bool _fov, bool _clamp, int _size, Nullable<Vector3> _offset)	0x1B8FD98	0x1B8BD98	
+sc_lod_controller	AddLodTransform	public void AddLodTransform(sc_lod_controller.LOD _lod, Transform _transform)	0x1B90088	0x1B8C088	
+sc_lod_controller	AddLodTransforms	public void AddLodTransforms(sc_lod_controller.LOD _lod, Transform[] _transform)	0x1B90194	0x1B8C194	
+sc_lod_controller	AddLodTransforms	public void AddLodTransforms(sc_lod_controller.LOD _lod, LODGroup _lod_group)	0x1B902F8	0x1B8C2F8	
+sc_ads.<>c	<AM_ShowRewardedAd>b__55_0	internal void <AM_ShowRewardedAd>b__55_0(Reward reward)	0x1B99B38	0x1B95B38	
+sc_ads.<>c	<ListenToAdEvents>b__63_1	internal void <ListenToAdEvents>b__63_1(LoadAdError error)	0x1B9A064	0x1B96064	
+sc_ads.<>c	<ListenToAdEvents>b__63_2	internal void <ListenToAdEvents>b__63_2(AdValue adValue)	0x1B9A108	0x1B96108	
+sc_ads.<>c	<ListenToAdEvents>b__63_3	internal void <ListenToAdEvents>b__63_3()	0x1B9A1C4	0x1B961C4	
+sc_ads.<>c	<ListenToAdEvents>b__63_4	internal void <ListenToAdEvents>b__63_4()	0x1B9A22C	0x1B9622C	
+sc_ads.<>c	<ListenToAdEvents>b__63_5	internal void <ListenToAdEvents>b__63_5()	0x1B9A294	0x1B96294	
+sc_ads.<>c	<ListenToAdEvents>b__63_6	internal void <ListenToAdEvents>b__63_6()	0x1B9A2FC	0x1B962FC	
+sc_ads	GetAdBlock	public bool GetAdBlock()	0x1B964CC	0x1B924CC	
+sc_ads	EnableAdBlock	public void EnableAdBlock()	0x1B964D4	0x1B924D4	
+sc_ads	DisableAdBlock	public void DisableAdBlock()	0x1B964E0	0x1B924E0	
+sc_ads	ShowInterstitialAdCoroutine	private IEnumerator ShowInterstitialAdCoroutine(float time_)	0x1B96894	0x1B92894	[IteratorStateMachine(typeof(sc_ads.<ShowInterstitialAdCoroutine>d__41))]
+sc_ads	ShowInterstitialAd	public void ShowInterstitialAd(bool _start_timer)	0x1B961C0	0x1B921C0	
+sc_ads	ShowRewardedAd	public void ShowRewardedAd(bool _start_timer)	0x1B96414	0x1B92414	
+sc_ads	ShowBannerAd	public void ShowBannerAd()	0x1B962C0	0x1B922C0	
+sc_ads	InterstitialAdIsReady	public bool InterstitialAdIsReady()	0x1B96938	0x1B92938	
+sc_ads	RewardedAdIsReady	public bool RewardedAdIsReady()	0x1B96FD0	0x1B92FD0	
+sc_ads	AM_LoadInterstitialAd	public void AM_LoadInterstitialAd()	0x1B9756C	0x1B9356C	
+sc_ads	AM_ShowInterstitialAd	public void AM_ShowInterstitialAd()	0x1B96A4C	0x1B92A4C	
+sc_ads	AM_DestroyInterstitialAd	public void AM_DestroyInterstitialAd()	0x1B9780C	0x1B9380C	
+sc_ads	AM_InterstitialAdIsReady	private bool AM_InterstitialAdIsReady()	0x1B96A20	0x1B92A20	
+sc_ads	AM_LoadRewardedAd	public void AM_LoadRewardedAd()	0x1B976B0	0x1B936B0	
+sc_ads	AM_ShowRewardedAd	public void AM_ShowRewardedAd()	0x1B97034	0x1B93034	
+sc_ads	AM_DestroyRewardAd	public void AM_DestroyRewardAd()	0x1B97840	0x1B93840	
+sc_ads	AM_RewardAdIsReady	private bool AM_RewardAdIsReady()	0x1B97008	0x1B93008	
+sc_ads	CreateBannerView	public void CreateBannerView()	0x1B97874	0x1B93874	
+sc_ads	LoadBannerView	public void LoadBannerView()	0x1B971C4	0x1B931C4	
+sc_ads	DestroyBanner	public void DestroyBanner()	0x1B962D8	0x1B922D8	
+sc_ads	ListenToAdEvents	private void ListenToAdEvents()	0x1B98010	0x1B94010	
+sc_ads	TryInitializeAds	private void TryInitializeAds()	0x1B98584	0x1B94584	
+sc_ads	OnUnityAdsAdLoaded	public void OnUnityAdsAdLoaded(string placementId)	0x1B98878	0x1B94878	
+sc_ads	OnUnityAdsFailedToLoad	public void OnUnityAdsFailedToLoad(string placementId, UnityAdsLoadError error, string message)	0x1B98968	0x1B94968	
+sc_ads	AdvertisementLoad	public void AdvertisementLoad(string placementId)	0x1B989FC	0x1B949FC	
+sc_ads	AdvertisementCondition	public void AdvertisementCondition(string placementId, sc_ads.EnumAdCondition _condition)	0x1B98900	0x1B94900	
+sc_ads	UA_InterstitialAdIsReady	public bool UA_InterstitialAdIsReady()	0x1B96B18	0x1B92B18	
+sc_ads	UA_RewardAdIsReady	public bool UA_RewardAdIsReady()	0x1B97148	0x1B93148	
+sc_ads	UA_InterstitialAdShow	public void UA_InterstitialAdShow()	0x1B96B28	0x1B92B28	
+sc_ads	UA_RewardAdShow	public void UA_RewardAdShow()	0x1B97158	0x1B93158	
+sc_ads	OnUnityAdsShowClick	public void OnUnityAdsShowClick(string placementId)	0x1B98B14	0x1B94B14	
+sc_ads	OnUnityAdsShowComplete	public void OnUnityAdsShowComplete(string placementId, UnityAdsShowCompletionState showCompletionState)	0x1B98B18	0x1B94B18	
+sc_ads	OnUnityAdsShowFailure	public void OnUnityAdsShowFailure(string placementId, UnityAdsShowError error, string message)	0x1B98C28	0x1B94C28	
+sc_ads	OnUnityAdsShowStart	public void OnUnityAdsShowStart(string placementId)	0x1B98C54	0x1B94C54	
+sc_ads	UNITY_ADS_ENABLED	public static bool UNITY_ADS_ENABLED()	0x1B98C58	0x1B94C58	
+sc_ads	CA_InterstitialAdIsReady	public bool CA_InterstitialAdIsReady()	0x1B96B94	0x1B92B94	
+sc_ads	CA_ShowInterstitialAd	public void CA_ShowInterstitialAd()	0x1B96C2C	0x1B92C2C	
+sc_ads	CA_CloseInterstitialAd	public void CA_CloseInterstitialAd()	0x1B98ED8	0x1B94ED8	
+sc_ads	CA_IsInterstitialAdViews	private bool CA_IsInterstitialAdViews()	0x1B98D68	0x1B94D68	
+sc_ads	LoadAdTimer	public void LoadAdTimer()	0x1B95E6C	0x1B91E6C	
+sc_ads	StartAdTimer	public void StartAdTimer(sc_ads.EnumAdType _type)	0x1B96978	0x1B92978	
+sc_ads	StopAdTimer	public void StopAdTimer()	0x1B9637C	0x1B9237C	
+sc_ads	LoadLanguages	private void LoadLanguages()	0x1B95EEC	0x1B91EEC	
+sc_ads	OnSceneLoaded	private void OnSceneLoaded(Scene scene, LoadSceneMode mode)	0x1B991B4	0x1B951B4	
+sc_ads	<AM_LoadInterstitialAd>b__50_0	private void <AM_LoadInterstitialAd>b__50_0(InterstitialAd ad, LoadAdError error)	0x1B992F4	0x1B952F4	[CompilerGenerated]
+sc_ads	<AM_LoadRewardedAd>b__54_0	private void <AM_LoadRewardedAd>b__54_0(RewardedAd ad, LoadAdError error)	0x1B99448	0x1B95448	[CompilerGenerated]
+sc_ads	<ListenToAdEvents>b__63_0	private void <ListenToAdEvents>b__63_0()	0x1B997F4	0x1B957F4	[CompilerGenerated]
+sc_ads	<TryInitializeAds>b__66_0	private void <TryInitializeAds>b__66_0(InitializationStatus initStatus)	0x1B9993C	0x1B9593C	[CompilerGenerated]
+sc_ads_events	ShowInterstitialAd	public void ShowInterstitialAd()	0x1B9A608	0x1B96608	
+sc_ads_events	ShowRewardedAd	public void ShowRewardedAd()	0x1B9A6AC	0x1B966AC	
+sc_ads_reward	RewardInPurchases	public void RewardInPurchases()	0x1B9A7B0	0x1B967B0	
+sc_custom_ads	LoadAd	private void LoadAd()	0x1B9ABDC	0x1B96BDC	
+sc_custom_ads	FadeToNewImage	private IEnumerator FadeToNewImage(Sprite newSprite)	0x1B9B4F8	0x1B974F8	[IteratorStateMachine(typeof(sc_custom_ads.<FadeToNewImage>d__41))]

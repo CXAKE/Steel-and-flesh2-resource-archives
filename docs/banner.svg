@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Steel and Flesh 2 2.3.0 Resource and Code Archive">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08111f"/>
+      <stop offset="55%" stop-color="#101c33"/>
+      <stop offset="100%" stop-color="#1b1330"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe6a7"/>
+      <stop offset="55%" stop-color="#d9a441"/>
+      <stop offset="100%" stop-color="#a66b1f"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d9e4ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#5f76a8" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6c5cff" stop-opacity="0.45"/>
+      <stop offset="62%" stop-color="#1b2d6b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0a1020" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9fb4ff" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <circle cx="1080" cy="160" r="240" fill="url(#glow)"/>
+
+  <!-- 左侧装饰 -->
+  <rect x="0" y="0" width="8" height="360" fill="url(#gold)"/>
+  <path d="M48 54H392" stroke="#d9a441" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M48 306H472" stroke="#7d92c4" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- 右侧盾牌徽标 -->
+  <g transform="translate(1010 178)" opacity="0.96">
+    <circle r="154" fill="#0c1528" fill-opacity="0.72" stroke="#8da5df" stroke-opacity="0.35" stroke-width="2"/>
+    <circle r="126" fill="none" stroke="#d9a441" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="3 10"/>
+    <path d="M0 -112 L96 -70 L96 24 C96 78 48 112 0 134 C-48 112 -96 78 -96 24 L-96 -70 Z"
+          fill="#0a1324" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M0 -92 L76 -58 L76 20 C76 62 40 90 0 110 C-40 90 -76 62 -76 20 L-76 -58 Z"
+          fill="none" stroke="url(#steel)" stroke-opacity="0.4" stroke-width="2"/>
+    <path d="M-36 -48 L0 -86 L36 -48 L36 62 L-36 62 Z" fill="url(#gold)" fill-opacity="0.12" stroke="url(#gold)" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="0" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" fill="url(#gold)">II</text>
+    <path d="M-118 42 L118 42" stroke="#d9a441" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="0" y="176" text-anchor="middle" font-family="'Segoe UI','Noto Sans SC',sans-serif" font-size="15" letter-spacing="4" fill="#93a7d4">ARCHIVE · 2.3.0</text>
+  </g>
+
+  <!-- 文字 -->
+  <text x="72" y="118" font-family="'Segoe UI','Noto Sans SC',sans-serif" font-size="20" font-weight="600" letter-spacing="7" fill="#e5be72">STEEL AND FLESH II</text>
+  <text x="72" y="198" font-family="'Segoe UI','Noto Sans SC',sans-serif" font-size="58" font-weight="800" fill="#f8faff">钢铁之躯2 · 2.3.0</text>
+  <text x="74" y="246" font-family="'Segoe UI','Noto Sans SC',sans-serif" font-size="24" fill="#b8c6e6">资源导出包 &amp; IL2CPP 代码结构分析档案</text>
+
+  <g transform="translate(72 280)">
+    <rect width="332" height="38" rx="19" fill="#d9a441" fill-opacity="0.12" stroke="#d9a441" stroke-opacity="0.45"/>
+    <circle cx="21" cy="19" r="5" fill="#3ddc84"/>
+    <text x="38" y="25" font-family="'Segoe UI','Noto Sans SC',sans-serif" font-size="14" letter-spacing="1.2" fill="#e7d6a8">ANDROID · ARM64-V8A · UNITY 6000.3.20f1</text>
+  </g>
+</svg>

@@ -1,0 +1,1735 @@
+﻿TypeDefIndex	类名	命名空间	基类	字段数	方法数	首个方法RVA	分类
+0	<Module>		0	0	0		Assembly-CSharp其他
+1	IAPButtonInitialized.ProductEvent		UnityEvent<Product>	0	1	0x1706ca4	Assembly-CSharp其他
+2	IAPButtonInitialized		MonoBehaviour	9	7	0x17067dc	Assembly-CSharp其他
+3	ClassIAPCheckPurchase		3	2	1	0x1706cec	06_其他游戏类
+4	IAPCheckPurchases		MonoBehaviour	1	2	0x1706cf4	Assembly-CSharp其他
+5	IAPInitializedEvents		MonoBehaviour	6	2	0x1706dbc	Assembly-CSharp其他
+6	IAPProductInitialized.ProductEvent		UnityEvent<Product>	0	1	0x17070c4	Assembly-CSharp其他
+7	IAPProductInitialized		MonoBehaviour	3	4	0x1706f78	Assembly-CSharp其他
+8	PathCreator		MonoBehaviour	9	12	0x170710c	Assembly-CSharp其他
+9	pc_point		MonoBehaviour	6	2	0x1708724	Assembly-CSharp其他
+10	MobilePostProcess.Uniforms		10	15	1	0x170af50	Assembly-CSharp其他
+11	MobilePostProcess.Keywords		11	9	0		Assembly-CSharp其他
+12	MobilePostProcess		MonoBehaviour	24	27	0x1708a08	Assembly-CSharp其他
+13	MobilePostProcessSettings.LumaVectorType			5	0		Assembly-CSharp其他
+14	MobilePostProcessSettings		ScriptableObject	35	1	0x170b278	Assembly-CSharp其他
+15	SceneLoader.Sound		15	2	1	0x170bfa8	Assembly-CSharp其他
+16	SceneLoader.<FadeToNewImage>d__26		IEnumerator<object>,	7	6	0x170beec	Assembly-CSharp其他
+17	SceneLoader.<ImageSlideshowRoutine>d__25		IEnumerator<object>,	5	6	0x170be3c	Assembly-CSharp其他
+18	SceneLoader.<LoadTargetSceneRoutine>d__21		IEnumerator<object>,	5	6	0x170ba04	Assembly-CSharp其他
+19	SceneLoader		MonoBehaviour	17	13	0x170b32c	Assembly-CSharp其他
+20	sm_marker		MonoBehaviour	3	1	0x170c63c	Assembly-CSharp其他
+21	sm_scene_marker.EnumMarkerType			10	0		Assembly-CSharp其他
+22	sm_scene_marker.EnumCondition			4	0		Assembly-CSharp其他
+23	sm_scene_marker.EnumBrushCondition			4	0		Assembly-CSharp其他
+24	sm_scene_marker.EnumSelect			5	0		Assembly-CSharp其他
+25	sm_scene_marker		MonoBehaviour	17	27	0x170c6c4	Assembly-CSharp其他
+26	sc_create_normalmap		MonoBehaviour	3	4	0x171059c	03_人物装备兵种
+27	sc_water_a		MonoBehaviour	0	3	0x1710abc	06_其他游戏类
+28	MultiKeyDictionary<T1,		Dictionary<T1,	0	3		Assembly-CSharp其他
+29	Images		29	26	1	0x1710b54	Assembly-CSharp其他
+30	Reporter._LogType			7	0		Assembly-CSharp其他
+31	Reporter.Sample		31	5	3	0x171b9e0	Assembly-CSharp其他
+32	Reporter.Log		32	5	3	0x171ba6c	Assembly-CSharp其他
+33	Reporter.ReportView			6	0		Assembly-CSharp其他
+34	Reporter.DetailView			5	0		Assembly-CSharp其他
+35	Reporter.<readInfo>d__183		IEnumerator<object>,	6	6	0x171bb34	Assembly-CSharp其他
+36	Reporter		MonoBehaviour	148	33	0x1710b5c	Assembly-CSharp其他
+37	ReporterGUI		MonoBehaviour	1	3	0x171be00	Assembly-CSharp其他
+38	ReporterMessageReceiver		MonoBehaviour	1	6	0x171bedc	Assembly-CSharp其他
+39	Rotate		MonoBehaviour	1	3	0x171c058	Assembly-CSharp其他
+40	TestReporter		MonoBehaviour	15	6	0x171c0e8	Assembly-CSharp其他
+41	ClassCameraType		41	15	1	0x171cc48	06_其他游戏类
+42	EnumCamera			14	0		06_其他游戏类
+43	EnumCameraType			6	0		06_其他游戏类
+44	EnumCameraTargetType			5	0		06_其他游戏类
+45	sc_camera2		MonoBehaviour	53	20	0x171cc78	06_其他游戏类
+46	EnumCameraCondition			5	0		06_其他游戏类
+47	sc_global_camera		MonoBehaviour	16	6	0x171ff24	06_其他游戏类
+48	sc_animation_bone_helper.ClassBone		48	4	1	0x1720c7c	06_其他游戏类
+49	sc_animation_bone_helper.Freeze		49	3	1	0x1720c84	06_其他游戏类
+50	sc_animation_bone_helper.LookRotation		50	3	1	0x1720c8c	06_其他游戏类
+51	sc_animation_bone_helper.SetRotation		51	3	1	0x1720c94	06_其他游戏类
+52	sc_animation_bone_helper		MonoBehaviour	1	4	0x1720888	06_其他游戏类
+53	ClassAnimBone		53	8	1	0x1720c9c	06_其他游戏类
+54	ClassAnimBoneLod		54	3	1	0x1720ca4	06_其他游戏类
+55	EnumAnimCondition			5	0		06_其他游戏类
+56	sc_animation_man_old		MonoBehaviour	18	11	0x1720cac	06_其他游戏类
+57	sc_animation_man_test.ClassAnimBone		57	3	1	0x1724854	06_其他游戏类
+58	sc_animation_man_test		MonoBehaviour	25	18	0x1721d44	06_其他游戏类
+59	ClassAnimMaskBone		59	2	1	0x172485c	06_其他游戏类
+60	ClassAnimMaskBoneLod		60	4	1	0x1724864	06_其他游戏类
+61	sc_animation_mask		MonoBehaviour	2	2	0x172486c	06_其他游戏类
+62	ClassAnimTree		62	2	1	0x17249b8	06_其他游戏类
+63	sc_animation_tree		MonoBehaviour	1	1	0x17249c0	06_其他游戏类
+64	sc_weather._Time			6	0		06_其他游戏类
+65	sc_weather.ClassSkyBox		65	7	1	0x172639c	06_其他游戏类
+66	sc_weather		MonoBehaviour	53	15	0x17249c8	06_其他游戏类
+67	nc_object_area		MonoBehaviour	3	2	0x17263a4	Assembly-CSharp其他
+68	nc_terrain_info.ClassPoint		68	3	1	0x1726c04	Assembly-CSharp其他
+69	nc_terrain_info.ClassPosPoints		69	1	1	0x1726ba0	Assembly-CSharp其他
+70	nc_terrain_info.ClassTexturePoints		70	1	1	0x1726c7c	Assembly-CSharp其他
+71	nc_terrain_info		MonoBehaviour	13	8	0x172645c	Assembly-CSharp其他
+72	sc_nature_creator.ClassCreateObject		72	11	1	0x1882bc0	06_其他游戏类
+73	sc_nature_creator.ClassCreateSample		73	8	1	0x1882bf4	06_其他游戏类
+74	sc_nature_creator.ClassHelpPoint		74	2	1	0x1882c0c	06_其他游戏类
+75	sc_nature_creator.ClassCheckDistance		75	2	1	0x1882c14	06_其他游戏类
+76	sc_nature_creator.ClassCheckTextureDistance		76	3	1	0x1882c1c	06_其他游戏类
+77	sc_nature_creator.ClassObjectInfo		77	4	1	0x1882c24	06_其他游戏类
+78	sc_nature_creator.EnumObjectType			7	0		06_其他游戏类
+79	sc_nature_creator		MonoBehaviour	24	35	0x17275dc	06_其他游戏类
+80	DragMouseOrbit		MonoBehaviour	13	4	0x1882c2c	Assembly-CSharp其他
+81	Explosion_Bloom.Settings		81	9	5	0x1883fbc	Assembly-CSharp其他
+82	Explosion_Bloom		MonoBehaviour	15	10	0x18830fc	Assembly-CSharp其他
+83	ExplosionDemoGUI		MonoBehaviour	8	4	0x1883ff4	Assembly-CSharp其他
+84	ExplosionDemoReactivator		MonoBehaviour	1	3	0x18846e4	Assembly-CSharp其他
+85	ExplosionPlatformActivator		MonoBehaviour	7	6	0x1884818	Assembly-CSharp其他
+86	ExplosionsFPS		MonoBehaviour	4	4	0x1884994	Assembly-CSharp其他
+87	ExplosionsBillboard		MonoBehaviour	7	3	0x1884b7c	Assembly-CSharp其他
+88	ExplosionsDeactivateRendererByTime		MonoBehaviour	2	4	0x1884f4c	Assembly-CSharp其他
+89	ExplosionsLightCurves		MonoBehaviour	6	4	0x1885038	Assembly-CSharp其他
+90	ExplosionsParticleSystemScaler		MonoBehaviour	2	3	0x188519c	Assembly-CSharp其他
+91	ExplosionsScaleCurves		MonoBehaviour	10	4	0x18851bc	Assembly-CSharp其他
+92	ExplosionsShaderColorGradient		MonoBehaviour	9	4	0x18853b4	Assembly-CSharp其他
+93	ExplosionsShaderFloatCurves		MonoBehaviour	9	4	0x1885694	Assembly-CSharp其他
+94	ExplosionsShaderQueue		MonoBehaviour	2	4	0x188592c	Assembly-CSharp其他
+95	ExplosionsSpriteSheetAnimation.<UpdateCorutine>d__26		IEnumerator<object>,	5	6	0x1885fd0	Assembly-CSharp其他
+96	ExplosionsSpriteSheetAnimation		MonoBehaviour	20	11	0x1885b5c	Assembly-CSharp其他
+97	BFX_DemoTest		MonoBehaviour	7	4	0x1886560	Assembly-CSharp其他
+98	BFX_BloodDecalLayers.DecalLayersProperty			4	0		Assembly-CSharp其他
+99	BFX_BloodDecalLayers.DepthMode			5	0		Assembly-CSharp其他
+100	BFX_BloodDecalLayers		MonoBehaviour	6	4	0x1886c60	Assembly-CSharp其他
+101	BFX_BloodSettings._DecalRenderinMode			4	0		Assembly-CSharp其他
+102	BFX_BloodSettings		MonoBehaviour	6	1	0x188712c	Assembly-CSharp其他
+103	BFX_DecaGizmo		MonoBehaviour	1	2	0x1887140	Assembly-CSharp其他
+104	BFX_DecalSettings		MonoBehaviour	18	9	0x1887488	Assembly-CSharp其他
+105	BFX_ManualAnimationUpdate		MonoBehaviour	8	4	0x18880f0	Assembly-CSharp其他
+106	BFX_MouseOrbit		MonoBehaviour	9	4	0x1888454	Assembly-CSharp其他
+107	BFX_RenderDepth		MonoBehaviour	1	3	0x1888b9c	Assembly-CSharp其他
+108	BFX_ShaderProperies		MonoBehaviour	14	7	0x18875c8	Assembly-CSharp其他
+109	Vintage		MonoBehaviour	9	6	0x188923c	Assembly-CSharp其他
+110	AI_Manager		MonoBehaviour	2	5	0x1889674	06_其他游戏类
+111	AI_Unit.ActionType			6	0		04_战斗攻城
+112	AI_Unit.AIAction		112	3	0		04_战斗攻城
+113	AI_Unit.<>c__DisplayClass16_0		113	2	2	0x188a1f8	04_战斗攻城
+114	AI_Unit		MonoBehaviour	11	6	0x1889a4c	04_战斗攻城
+115	ArmySpawner.Unit		115	5	0		04_战斗攻城
+116	ArmySpawner.<Start>d__5		IEnumerator<object>,	8	6	0x188a398	04_战斗攻城
+117	ArmySpawner		MonoBehaviour	4	5	0x188a32c	04_战斗攻城
+118	DelayedDestroy.<Start>d__1		IEnumerator<object>,	5	6	0x188aa84	Assembly-CSharp其他
+119	DelayedDestroy		MonoBehaviour	1	2	0x188aa18	Assembly-CSharp其他
+120	MouseOrbitImproved.<>c		120	2	3	0x188b67c	Assembly-CSharp其他
+121	MouseOrbitImproved		MonoBehaviour	13	4	0x188abf8	Assembly-CSharp其他
+122	PlayerControlled		MonoBehaviour	8	4	0x188b758	Assembly-CSharp其他
+123	BoidComponent.<Start>d__2		IEnumerator<object>,	5	6	0x188bfc4	Assembly-CSharp其他
+124	BoidComponent		MonoBehaviour	2	4	0x188bf58	Assembly-CSharp其他
+125	SetRandomColor.<Start>d__0		IEnumerator<object>,	5	6	0x188c570	Assembly-CSharp其他
+126	SetRandomColor		MonoBehaviour	0	2	0x188c504	Assembly-CSharp其他
+127	PrefabLightmapData.RendererInfo		127	4	0		Assembly-CSharp其他
+128	PrefabLightmapData.LightInfo		128	4	0		Assembly-CSharp其他
+129	PrefabLightmapData		MonoBehaviour	5	7	0x188c708	Assembly-CSharp其他
+130	ClassResTransforms		130	1	1	0x188cf90	06_其他游戏类
+131	ResourcesObject		131	2	5	0x188cf98	Assembly-CSharp其他
+132	ResourcesTransform		132	2	6	0x188d22c	Assembly-CSharp其他
+133	ResourcesTransforms		133	2	7	0x188d72c	Assembly-CSharp其他
+134	ResourcesTexture		134	3	8	0x188de0c	Assembly-CSharp其他
+135	ResourcesTextures		135	2	7	0x188e38c	Assembly-CSharp其他
+136	ResourcesSprite		136	2	6	0x188e9c0	Assembly-CSharp其他
+137	ResourcesSprites		137	2	6	0x188ee88	Assembly-CSharp其他
+138	ResourcesMaterial		138	2	6	0x188f47c	Assembly-CSharp其他
+139	ResourcesMaterials		139	2	7	0x188f97c	Assembly-CSharp其他
+140	ResourcesSkin		140	2	6	0x1890228	Assembly-CSharp其他
+141	sc_resources_controller		MonoBehaviour	0	1	0x18906f0	06_其他游戏类
+142	ClassAnimClipBone		142	5	1	0x18906f8	06_其他游戏类
+143	ClassAnimFrame		143	1	1	0x1890700	06_其他游戏类
+144	sc_animation_clip		MonoBehaviour	7	1	0x1890708	06_其他游戏类
+145	sc_animation_controller		MonoBehaviour	3	3	0x18907d4	06_其他游戏类
+146	ClassAnimLayer		146	16	2	0x1890988	06_其他游戏类
+147	ClassAnimLayerMask		147	1	1	0x1890abc	06_其他游戏类
+148	EnumAnimBone			19	0		06_其他游戏类
+149	sc_animation_man.ClassAnimBone		149	3	1	0x189413c	06_其他游戏类
+150	sc_animation_man		MonoBehaviour	21	22	0x1890ac4	06_其他游戏类
+151	sc_animation_rec		MonoBehaviour	13	20	0x1894144	06_其他游戏类
+152	sc_avatar_creator.<SaveScreenshot>d__8		IEnumerator<object>,	6	6	0x1b000d4	02_存档设置
+153	sc_avatar_creator		MonoBehaviour	5	7	0x1affec0	02_存档设置
+154	sc_bs_landscape_interior		MonoBehaviour	3	2	0x1b004f8	05_势力经济经营
+155	ButtonMoney		MonoBehaviour	27	9	0x1b00958	Assembly-CSharp其他
+156	Comander		MonoBehaviour	0	28	0x1b01364	Assembly-CSharp其他
+157	CommanderHelper		MonoBehaviour	3	2	0x1b0676c	Assembly-CSharp其他
+158	ClassDialog		158	2	1	0x1b06860	06_其他游戏类
+159	ClassDialogElement		159	8	1	0x1b06868	06_其他游戏类
+160	ClassAnswer		160	3	1	0x1b06870	06_其他游戏类
+161	ClassAnswerElement		161	5	1	0x1b06878	06_其他游戏类
+162	ClassDialogInsert		162	2	1	0x1b06880	06_其他游戏类
+163	ClassDialogInsertElement		163	5	1	0x1b06888	06_其他游戏类
+164	ClassQuestion		164	3	1	0x1b068e0	05_势力经济经营
+165	ClassDialogCondition		165	2	1	0x1b068e8	06_其他游戏类
+166	ClassDialogConditionElement		166	9	1	0x1b068f0	06_其他游戏类
+167	ClassDialogFunction		167	1	1	0x1b068f8	06_其他游戏类
+168	ClassDialogFunctionElement		168	7	1	0x1b06900	06_其他游戏类
+169	EnumDialog			12	0		06_其他游戏类
+170	EnumDialogElementType			5	0		06_其他游戏类
+171	EnumDialogType			16	0		06_其他游戏类
+172	EnumAnswerCondition			45	0		06_其他游戏类
+173	EnumAnswerInsert			41	0		06_其他游戏类
+174	EnumDialogFunction			42	0		06_其他游戏类
+175	EnumDialogMove			6	0		06_其他游戏类
+176	EnumDialogFunctionReturn			4	0		06_其他游戏类
+177	EnumDialogConditionType			4	0		06_其他游戏类
+178	EnumDialogCommander			5	0		06_其他游戏类
+179	EnumInsertUnit			4	0		06_其他游戏类
+180	EnumDialogTextType			5	0		06_其他游戏类
+181	sc_dialog		MonoBehaviour	44	74	0x1b06908	06_其他游戏类
+182	sc_dialog_button		MonoBehaviour	7	2	0x1ba2ac8	06_其他游戏类
+183	DynamicFunctions		MonoBehaviour	10	2	0x1ba2c1c	Assembly-CSharp其他
+184	EnumFunctionColor			3	0		06_其他游戏类
+185	FunctionRectTransformParams		185	0	4	0x1ba2dac	Assembly-CSharp其他
+186	FunctionDropDown		186	0	2	0x1ba2e8c	Assembly-CSharp其他
+187	Functions		MonoBehaviour	0	88	0x1ba2f88	Assembly-CSharp其他
+188	gui_attack_area		MonoBehaviour	39	9	0x1ba8214	Assembly-CSharp其他
+189	gui_button_fire		MonoBehaviour	24	9	0x1ba8ef4	Assembly-CSharp其他
+190	gui_convas_button		MonoBehaviour	12	6	0x1ba9890	Assembly-CSharp其他
+191	gui_convas_edit		MonoBehaviour	2	3	0x1ba9ef8	Assembly-CSharp其他
+192	gui_move_button		MonoBehaviour	17	4	0x1baa0ac	Assembly-CSharp其他
+193	gui_touch_area		MonoBehaviour	14	5	0x1baab10	Assembly-CSharp其他
+194	in_joystick		MonoBehaviour	26	8	0x1bab0c4	Assembly-CSharp其他
+195	sc_add_global_builds		MonoBehaviour	1	2	0x1babb7c	05_势力经济经营
+196	sc_clan_ai.ClassArmy.<>c		196	2	3	0x1baf6d8	05_势力经济经营
+197	sc_clan_ai.ClassArmy		197	12	17	0x1bacda4	05_势力经济经营
+198	sc_clan_ai.EnumArmyCondition			6	0		05_势力经济经营
+199	sc_clan_ai.EnumArmyType			5	0		05_势力经济经营
+200	sc_clan_ai.<>c		200	2	3	0x1baf760	05_势力经济经营
+201	sc_clan_ai.<>c__DisplayClass16_0		201	1	2	0x1bae2c4	05_势力经济经营
+202	sc_clan_ai.<>c__DisplayClass27_0		202	1	2	0x1bae90c	05_势力经济经营
+203	sc_clan_ai		MonoBehaviour	6	23	0x1babeb4	05_势力经济经营
+204	sc_global_anim		MonoBehaviour	9	6	0x1bafa08	06_其他游戏类
+205	sc_global_bot.EnumCondition			5	0		05_势力经济经营
+206	sc_global_bot		MonoBehaviour	13	28	0x1bafb60	05_势力经济经营
+207	ClassBuildBuisnes		207	9	1	0x1bb1c28	06_其他游戏类
+208	sc_global_build		MonoBehaviour	15	13	0x1bb1cf8	05_势力经济经营
+209	sc_global_build_set		MonoBehaviour	3	3	0x1bcecd4	05_势力经济经营
+210	sc_global_fight		MonoBehaviour	19	9	0x1bcf040	04_战斗攻城
+211	EnumFNBtype			4	0		06_其他游戏类
+212	sc_global_game.Clan		212	7	1	0x1bd01a8	05_势力经济经营
+213	sc_global_game.ClassQueuedInfo		213	4	1	0x1bd03b0	05_势力经济经营
+214	sc_global_game.<>c__DisplayClass207_0		214	2	3	0x1bd03c0	05_势力经济经营
+215	sc_global_game.<>c__DisplayClass208_0		215	2	3	0x1bd0590	05_势力经济经营
+216	sc_global_game.<>c__DisplayClass210_0		216	3	3	0x1bd0780	05_势力经济经营
+217	sc_global_game.<>c__DisplayClass96_0		217	2	1	0x1bd0910	05_势力经济经营
+218	sc_global_game.<>c__DisplayClass96_1		218	2	3	0x1bd0918	05_势力经济经营
+219	sc_global_game		MonoBehaviour	64	156	0x1bb3024	05_势力经济经营
+220	sc_global_move.EnumIcon			5	0		05_势力经济经营
+221	sc_global_move.EnumCondition			6	0		05_势力经济经营
+222	sc_global_move		MonoBehaviour	23	32	0x1bd0b48	05_势力经济经营
+223	sc_global_place		MonoBehaviour	3	4	0x1bd38fc	05_势力经济经营
+224	sc_global_player		MonoBehaviour	18	18	0x1bd3cc4	06_其他游戏类
+225	sc_global_unit		MonoBehaviour	33	63	0x1bd4f2c	06_其他游戏类
+226	sf_global_nature_area		MonoBehaviour	2	1	0x1bd8e10	06_其他游戏类
+227	ClassGWSit		227	12	1	0x1bd8e18	06_其他游戏类
+228	ClassFGWN		228	4	1	0x1bd8e2c	06_其他游戏类
+229	ClassGWNTouchLimit		229	3	1	0x1bd8e34	06_其他游戏类
+230	WindowButton		230	2	1	0x1bd8e3c	Assembly-CSharp其他
+231	EnumGWindowFon			9	0		06_其他游戏类
+232	EnumGwnTypeUnits			8	0		06_其他游戏类
+233	EnumInfoAcceptButtons			4	0		06_其他游戏类
+234	EnumGwnInventoryType			5	0		03_人物装备兵种
+235	EnumGWN			88	0		06_其他游戏类
+236	global_windows		sc_windows	87	84	0x1bd8e44	06_其他游戏类
+237	ClassArenaRound		237	3	1	0x1bdcf34	06_其他游戏类
+238	ClassArenaType		238	4	1	0x1bdcf3c	06_其他游戏类
+239	sc_arena		MonoBehaviour	24	25	0x1bdcf44	06_其他游戏类
+240	sc_door_trigger		MonoBehaviour	3	5	0x1bdea90	06_其他游戏类
+241	sc_enemy_point		MonoBehaviour	3	2	0x1bdeb90	06_其他游戏类
+242	ClassFU		242	11	1	0x1bdec18	06_其他游戏类
+243	ClassFUALL		243	1	1	0x1bdec20	06_其他游戏类
+244	ClassFS		244	7	1	0x1bdeca8	06_其他游戏类
+245	sc_fight.ClassStuckUnit		245	4	1	0x1be1dec	04_战斗攻城
+246	sc_fight		MonoBehaviour	98	59	0x1bdecb0	04_战斗攻城
+247	sc_hitarea		MonoBehaviour	1	3	0x1be78f0	04_战斗攻城
+248	ClassCBInteriorObject		248	4	1	0x1be7904	05_势力经济经营
+249	ClassCBInteriorObjectArray		249	1	1	0x1be790c	05_势力经济经营
+250	ClassInteriorType		250	7	1	0x1be7914	05_势力经济经营
+251	ClassInteriorMan		251	7	1	0x1be791c	05_势力经济经营
+252	ClassInteriorPoint		252	3	1	0x1be7924	05_势力经济经营
+253	ClassInteriorDoing		253	2	1	0x1be792c	05_势力经济经营
+254	sc_interior.EnumBuisneseType			7	0		05_势力经济经营
+255	sc_interior		MonoBehaviour	9	3	0x1be7934	05_势力经济经营
+256	sc_interior_control		MonoBehaviour	6	6	0x1be7954	05_势力经济经营
+257	sc_interior_object		MonoBehaviour	1	3	0x1be80f0	05_势力经济经营
+258	sc_man_collider		MonoBehaviour	5	4	0x1be8100	03_人物装备兵种
+259	ClassTownMan		259	5	1	0x1be847c	06_其他游戏类
+260	ClassTownInterior		260	6	1	0x1be8484	05_势力经济经营
+261	EnumInteriorType			6	0		05_势力经济经营
+262	sc_town		MonoBehaviour	30	17	0x1be848c	05_势力经济经营
+263	sc_trigger		MonoBehaviour	2	5	0x1bebcd8	06_其他游戏类
+264	sf_level.ClassMaterial		264	2	1	0x1bec0f0	06_其他游戏类
+265	sf_level		MonoBehaviour	3	4	0x1bebdd8	06_其他游戏类
+266	sf_light		MonoBehaviour	4	2	0x1bec0f8	06_其他游戏类
+267	sc_animator		MonoBehaviour	10	26	0x1bec160	06_其他游戏类
+268	sc_body_death.<RotateTowardsNormal>d__10		IEnumerator<object>,	7	6	0x1becc9c	06_其他游戏类
+269	sc_body_death		MonoBehaviour	4	8	0x1bec7c4	06_其他游戏类
+270	ClassSquadCommand		270	2	1	0x1bed108	06_其他游戏类
+271	EnumSquadCommand			6	0		06_其他游戏类
+272	EnumBotDoing			6	0		05_势力经济经营
+273	sc_bot		MonoBehaviour	64	22	0x1bed110	05_势力经济经营
+274	EnumManTownType			9	0		06_其他游戏类
+275	EnumBotTownDialog			9	0		05_势力经济经营
+276	sc_bot_town.EnumBotDoing			4	0		05_势力经济经营
+277	sc_bot_town		MonoBehaviour	28	8	0x1c08e2c	05_势力经济经营
+278	sc_horse		MonoBehaviour	84	39	0x1c09dac	06_其他游戏类
+279	EnumDoing			16	0		06_其他游戏类
+280	EnumSpeed			4	0		06_其他游戏类
+281	sc_man.EnumDoingLocal			7	0		03_人物装备兵种
+282	sc_man.EnumAction			9	0		03_人物装备兵种
+283	sc_man.EnumWeaponHit			9	0		03_人物装备兵种
+284	sc_man.EnumUse			5	0		03_人物装备兵种
+285	sc_man.<DeActivateSphere>d__453		IEnumerator<object>,	5	6	0x1c0d938	03_人物装备兵种
+286	sc_man		MonoBehaviour	257	198	0x1bf2210	03_人物装备兵种
+287	sc_man_death		MonoBehaviour	4	4	0x1c0da78	03_人物装备兵种
+288	sc_unit.EnumUnitType			5	0		03_人物装备兵种
+289	sc_unit		MonoBehaviour	15	4	0x1c0dc20	03_人物装备兵种
+290	sf_lod_group		MonoBehaviour	9	9	0x1c0de44	06_其他游戏类
+291	sc_link		MonoBehaviour	1	2	0x1c0e9c0	06_其他游戏类
+292	sc_link_simple		MonoBehaviour	1	2	0x1c0ea48	06_其他游戏类
+293	sc_main_menu.ClassMenuLoadingInfo		293	12	1	0x1c131fc	06_其他游戏类
+294	sc_main_menu.ClassFonWindow		294	2	1	0x1c13284	06_其他游戏类
+295	sc_main_menu.EnumMenuWindow			25	0		06_其他游戏类
+296	sc_main_menu.EnumMenuWindowFon			4	0		06_其他游戏类
+297	sc_main_menu		sc_windows	56	40	0x1c0eac8	06_其他游戏类
+298	sc_menu		MonoBehaviour	4	4	0x1c1328c	06_其他游戏类
+299	sc_menu_camera2		MonoBehaviour	4	3	0x1c13514	06_其他游戏类
+300	EnumMusicType			4	0		06_其他游戏类
+301	musicScript		MonoBehaviour	8	5	0x1c1362c	Assembly-CSharp其他
+302	sc_bomb.EnumCondition			8	0		04_战斗攻城
+303	sc_bomb		sc_unit	17	19	0x1c13a94	04_战斗攻城
+304	sc_flag.EnumCondition			6	0		04_战斗攻城
+305	sc_flag		MonoBehaviour	16	14	0x1c156c4	04_战斗攻城
+306	sc_gate_network		MonoBehaviour	1	3	0x1c16c34	01_联机网络
+307	sc_horse_network		MonoBehaviour	7	4	0x1c16d94	01_联机网络
+308	sc_man_network		MonoBehaviour	17	5	0x1c17c6c	01_联机网络
+309	ClassPlayerInfo		309	1	1	0x172dd5c	06_其他游戏类
+310	sc_player_info		MonoBehaviour	29	57	0x172dd64	02_存档设置
+311	sc_siege_network		MonoBehaviour	6	5	0x1730364	01_联机网络
+312	TakeScreenshot		MonoBehaviour	0	1	0x173117c	Assembly-CSharp其他
+313	sc_area		MonoBehaviour	4	3	0x1731184	06_其他游戏类
+314	sc_convas		MonoBehaviour	1	3	0x1731354	06_其他游戏类
+315	sc_draw_point		MonoBehaviour	0	2	0x173138c	06_其他游戏类
+316	sc_exit_arrow		MonoBehaviour	2	3	0x17313c0	04_战斗攻城
+317	sc_fog		MonoBehaviour	14	7	0x17316a8	06_其他游戏类
+318	sc_fon_castle		MonoBehaviour	4	4	0x1731b90	06_其他游戏类
+319	sc_fps		MonoBehaviour	8	6	0x1731cf8	06_其他游戏类
+320	sc_help		MonoBehaviour	1	2	0x1732100	06_其他游戏类
+321	sc_icon_player		MonoBehaviour	1	3	0x1732290	06_其他游戏类
+322	ClassLandscape		322	7	1	0x1732388	06_其他游戏类
+323	sc_landscape		MonoBehaviour	12	8	0x1732398	06_其他游戏类
+324	sc_landscape_fon		MonoBehaviour	2	3	0x1732fa4	06_其他游戏类
+325	ClassLSCastle		325	8	1	0x1732fb4	06_其他游戏类
+326	sc_ls_castle.EnumLSWeather			6	0		06_其他游戏类
+327	sc_ls_castle		MonoBehaviour	13	7	0x1732fc8	06_其他游戏类
+328	sc_mp_object		MonoBehaviour	5	3	0x1733b04	06_其他游戏类
+329	sc_object		MonoBehaviour	14	5	0x1733c3c	06_其他游戏类
+330	sc_object_score		MonoBehaviour	1	3	0x17343e4	06_其他游戏类
+331	sc_object_visible		MonoBehaviour	2	3	0x17343f4	06_其他游戏类
+332	sc_onenabled_activate		MonoBehaviour	2	2	0x1734480	06_其他游戏类
+333	sc_place_rotate		MonoBehaviour	1	2	0x1734560	06_其他游戏类
+334	sc_point_radius		MonoBehaviour	3	2	0x17345ec	06_其他游戏类
+335	sc_random_sound		MonoBehaviour	1	2	0x17346e4	06_其他游戏类
+336	sc_rope_fire		MonoBehaviour	3	4	0x17347e8	06_其他游戏类
+337	sc_screen_shot.<SaveScreenshot>d__8		IEnumerator<object>,	10	6	0x1734ad8	02_存档设置
+338	sc_screen_shot		MonoBehaviour	7	5	0x173497c	02_存档设置
+339	sc_squad		MonoBehaviour	20	11	0x1734ff0	03_人物装备兵种
+340	sc_take_object		MonoBehaviour	2	2	0x1736a8c	06_其他游戏类
+341	sc_terrain_fight		MonoBehaviour	10	3	0x1732cb0	04_战斗攻城
+342	sc_test_0		MonoBehaviour	3	6	0x1736bbc	06_其他游戏类
+343	sc_water_tiling		MonoBehaviour	1	3	0x1737094	06_其他游戏类
+344	sf_raycast_objects		MonoBehaviour	0	3	0x1737188	06_其他游戏类
+345	sc_global_point		MonoBehaviour	7	6	0x17376ac	05_势力经济经营
+346	ClassPathPoint		346	11	1	0x1737b30	06_其他游戏类
+347	ClassTarget		347	3	1	0x1737bc0	06_其他游戏类
+348	sc_path		MonoBehaviour	2	3	0x1737bc8	06_其他游戏类
+349	sc_path_point		MonoBehaviour	8	6	0x1737cac	06_其他游戏类
+350	sc_target		MonoBehaviour	5	5	0x1738160	04_战斗攻城
+351	sc_target_point		MonoBehaviour	1	2	0x1738920	04_战斗攻城
+352	sc_scuad_soldier		MonoBehaviour	4	4	0x173897c	06_其他游戏类
+353	EnumSquadType			7	0		06_其他游戏类
+354	ClassSquadControlSlot		354	3	1	0x1738cb4	06_其他游戏类
+355	sc_squad_controll		MonoBehaviour	33	31	0x1738cbc	03_人物装备兵种
+356	sc_squad_new		MonoBehaviour	4	3	0x173d104	03_人物装备兵种
+357	sc_squad_soldiers		MonoBehaviour	21	13	0x173d1b0	03_人物装备兵种
+358	sf_forest_sample		MonoBehaviour	5	1	0x1751f44	06_其他游戏类
+359	sf_landscape.ClassLandscape		359	3	1	0x1752e1c	06_其他游戏类
+360	sf_landscape.ClassTerrain		360	2	1	0x1752e24	06_其他游戏类
+361	sf_landscape.EnumTerrainLandscape			5	0		06_其他游戏类
+362	sf_landscape		MonoBehaviour	8	6	0x1751f4c	06_其他游戏类
+363	sf_landscape_sample		MonoBehaviour	6	1	0x1752e34	06_其他游戏类
+364	sf_landscape_texture_sample		MonoBehaviour	5	1	0x1752e4c	06_其他游戏类
+365	ClassTerrainObjectInfo		365	8	2	0x1752e5c	06_其他游戏类
+366	ClassTerrainPointInfo		366	5	1	0x1752ee4	06_其他游戏类
+367	ClassTerrainPointInfoX		367	1	1	0x1752ef4	06_其他游戏类
+368	ClassObjectsAreas		368	1	2	0x1752efc	06_其他游戏类
+369	ClassObjectsArea		369	3	1	0x175301c	06_其他游戏类
+370	sf_terrain.ClassSettings		370	4	1	0x17530ac	02_存档设置
+371	sf_terrain.ClassLandscapeTexture		371	9	1	0x17530bc	06_其他游戏类
+372	sf_terrain.ClassSetTexture		372	2	1	0x17530e8	06_其他游戏类
+373	sf_terrain.ClassGrassInfo		373	2	1	0x17530f0	06_其他游戏类
+374	sf_terrain.ClassGrassInfos		374	1	1	0x17530f8	06_其他游戏类
+375	sf_terrain.ClassSetMaterial		375	3	1	0x1753100	06_其他游戏类
+376	sf_terrain.ClassLandscapeObject		376	3	1	0x1753108	06_其他游戏类
+377	sf_terrain.ClassLandscapeObjects		377	2	1	0x1753118	06_其他游戏类
+378	sf_terrain.ClassLandscapeObjectTexture		378	3	1	0x1753120	06_其他游戏类
+379	sf_terrain.ClassLandscapeShadowStamp		379	8	1	0x1753128	06_其他游戏类
+380	sf_terrain.EnumObjectType			6	0		06_其他游戏类
+381	sf_terrain		MonoBehaviour	53	83	0x173eb4c	06_其他游戏类
+382	sf_terrain_fon		MonoBehaviour	3	1	0x1753190	06_其他游戏类
+383	sf_terrain_group.ClassTexturePoints		383	1	1	0x17539a4	06_其他游戏类
+384	sf_terrain_group		MonoBehaviour	9	2	0x17531a0	06_其他游戏类
+385	sf_terrain_lodgroup		MonoBehaviour	5	24	0x1753a08	06_其他游戏类
+386	Tutoreal		MonoBehaviour	0	27	0x1755e30	Assembly-CSharp其他
+387	AdjustGridLayoutCellSize.Axis			5	0		Assembly-CSharp其他
+388	AdjustGridLayoutCellSize.RatioMode			4	0		Assembly-CSharp其他
+389	AdjustGridLayoutCellSize		MonoBehaviour	6	6	0x1756474	Assembly-CSharp其他
+390	ui_activate_element.EnumType			4	0		06_其他游戏类
+391	ui_activate_element		MonoBehaviour	1	4	0x1756944	06_其他游戏类
+392	ui_avatar_element		MonoBehaviour	8	2	0x1756a50	06_其他游戏类
+393	ui_button		MonoBehaviour	4	6	0x1756adc	06_其他游戏类
+394	ui_button_help		MonoBehaviour	5	4	0x1756d18	06_其他游戏类
+395	ui_cb_clan_element		MonoBehaviour	10	5	0x1756ef4	05_势力经济经营
+396	ui_cb_unit_element		MonoBehaviour	12	5	0x17571b8	06_其他游戏类
+397	ui_copy_params		MonoBehaviour	4	2	0x1757430	06_其他游戏类
+398	ui_copy_params_start		MonoBehaviour	4	2	0x1757574	06_其他游戏类
+399	ui_drop_down_controller.ClassElement		399	1	1	0x17577a4	06_其他游戏类
+400	ui_drop_down_controller		MonoBehaviour	2	3	0x17576a0	06_其他游戏类
+401	ui_drop_down_element		MonoBehaviour	4	2	0x17578dc	06_其他游戏类
+402	ui_edit		MonoBehaviour	15	5	0x1757a0c	06_其他游戏类
+403	ui_element		MonoBehaviour	2	3	0x1757ef0	06_其他游戏类
+404	ClassUIInfoElement		404	2	1	0x1758014	06_其他游戏类
+405	ui_info		MonoBehaviour	8	7	0x175801c	06_其他游戏类
+406	ui_info_element		MonoBehaviour	1	1	0x1758b10	06_其他游戏类
+407	ui_inventory		MonoBehaviour	14	10	0x1758b18	03_人物装备兵种
+408	ui_inventory_item		MonoBehaviour	10	3	0x175991c	03_人物装备兵种
+409	ui_inventory_item_hor		MonoBehaviour	0	3	0x1759ad8	03_人物装备兵种
+410	ui_inventory_item_simple		MonoBehaviour	4	1	0x1759ae8	03_人物装备兵种
+411	ui_kill_list_element		MonoBehaviour	4	1	0x1759af0	06_其他游戏类
+412	ClassUKLInfoElement		412	6	1	0x1759af8	06_其他游戏类
+413	ui_kills_list		MonoBehaviour	8	7	0x1759b00	06_其他游戏类
+414	ui_list		MonoBehaviour	12	4	0x175a790	06_其他游戏类
+415	ui_list_element		MonoBehaviour	8	4	0x175aec8	06_其他游戏类
+416	EnumLogColor			5	0		06_其他游戏类
+417	ui_log		MonoBehaviour	5	4	0x175af50	06_其他游戏类
+418	ui_player_element		MonoBehaviour	12	10	0x175b104	06_其他游戏类
+419	ui_purchase_element		MonoBehaviour	7	2	0x175b4fc	06_其他游戏类
+420	ui_rebuild_layout		MonoBehaviour	0	3	0x175b558	06_其他游戏类
+421	ui_save_slot		MonoBehaviour	2	1	0x175b694	02_存档设置
+422	ui_scroll_content		MonoBehaviour	1	3	0x175b69c	06_其他游戏类
+423	ui_skill		MonoBehaviour	8	4	0x175b714	06_其他游戏类
+424	ui_skill_info		MonoBehaviour	4	1	0x175b738	06_其他游戏类
+425	ui_slider		MonoBehaviour	4	4	0x175b740	06_其他游戏类
+426	ui_slider_value		MonoBehaviour	0	2	0x175b9c0	06_其他游戏类
+427	ui_team_element		MonoBehaviour	9	3	0x175b9cc	06_其他游戏类
+428	ui_toggle		MonoBehaviour	7	3	0x175c030	06_其他游戏类
+429	uiwn_purchases.<AddMoneyFalse>d__45		IEnumerator<object>,	5	6	0x175d78c	Assembly-CSharp其他
+430	uiwn_purchases.<ButtonFreeMoneyActivateDelay>d__32		IEnumerator<object>,	6	6	0x175c87c	Assembly-CSharp其他
+431	uiwn_purchases		sc_window	20	29	0x175c2b4	Assembly-CSharp其他
+432	uiwn_rate_app.<CloseInvoke>d__13		IEnumerator<object>,	5	6	0x175ded8	Assembly-CSharp其他
+433	uiwn_rate_app		sc_window	8	8	0x175dae8	Assembly-CSharp其他
+434	Versions		MonoBehaviour	0	3	0x175e078	Assembly-CSharp其他
+435	sc_arrow		MonoBehaviour	23	10	0x175e088	04_战斗攻城
+436	sc_balista		MonoBehaviour	5	3	0x175f2c8	04_战斗攻城
+437	sc_catapult		MonoBehaviour	6	3	0x175f7f8	04_战斗攻城
+438	sc_catapult_new		sc_unit	1	4	0x176005c	04_战斗攻城
+439	sc_catapult_old		MonoBehaviour	31	7	0x176010c	04_战斗攻城
+440	sc_explosion		MonoBehaviour	4	3	0x1761db4	04_战斗攻城
+441	sc_explosion_effect		MonoBehaviour	3	3	0x17622b0	04_战斗攻城
+442	ClassGate		442	7	1	0x176238c	06_其他游戏类
+443	sc_gate.EnumCondition			5	0		04_战斗攻城
+444	sc_gate		sc_unit	10	12	0x1762394	04_战斗攻城
+445	sc_gate_new		MonoBehaviour	6	6	0x1763ab0	04_战斗攻城
+446	sc_gate_old		MonoBehaviour	14	8	0x176405c	04_战斗攻城
+447	sc_katel		MonoBehaviour	21	10	0x17648b4	04_战斗攻城
+448	sc_ram		MonoBehaviour	5	4	0x17652d0	06_其他游戏类
+449	sc_rotate_object		MonoBehaviour	2	2	0x1765c6c	06_其他游戏类
+450	sc_ship		MonoBehaviour	20	10	0x1765ce8	04_战斗攻城
+451	sc_siege.ClassPlace		451	5	1	0x176d4b4	04_战斗攻城
+452	sc_siege.EnumSiegeType			7	0		04_战斗攻城
+453	sc_siege.EnumAnim			8	0		04_战斗攻城
+454	sc_siege.EnumCondition			7	0		04_战斗攻城
+455	sc_siege.EnumTarget			6	0		04_战斗攻城
+456	sc_siege.EnumAnimCondition			6	0		04_战斗攻城
+457	sc_siege		sc_unit	96	47	0x17669e8	04_战斗攻城
+458	sc_siege_new.ClassPlace		458	4	1	0x177208c	04_战斗攻城
+459	sc_siege_new.EnumSiegeType			4	0		04_战斗攻城
+460	sc_siege_new.EnumAnim			8	0		04_战斗攻城
+461	sc_siege_new.EnumCondition			7	0		04_战斗攻城
+462	sc_siege_new.EnumTarget			6	0		04_战斗攻城
+463	sc_siege_new		sc_unit	72	31	0x176d4bc	04_战斗攻城
+464	sc_siege_old		MonoBehaviour	19	8	0x1772094	04_战斗攻城
+465	sc_siege_tower		MonoBehaviour	25	11	0x1772bd8	04_战斗攻城
+466	sc_siege_tower_old		MonoBehaviour	24	11	0x17745d0	04_战斗攻城
+467	sc_stone		MonoBehaviour	13	7	0x17757a4	04_战斗攻城
+468	sc_tower		MonoBehaviour	7	4	0x1776520	04_战斗攻城
+469	sc_tower_old		MonoBehaviour	30	8	0x177695c	04_战斗攻城
+470	sc_tower_shoot		MonoBehaviour	3	3	0x1778040	04_战斗攻城
+471	sc_wall_crusher2		MonoBehaviour	17	8	0x1778138	04_战斗攻城
+472	sc_wc_animator		MonoBehaviour	1	2	0x1778b90	06_其他游戏类
+473	sc_weapon_controller		MonoBehaviour	4	3	0x1778c14	03_人物装备兵种
+474	ClassWindow		474	9	1	0x1778da0	06_其他游戏类
+475	EnumWindow			19	0		06_其他游戏类
+476	windows		sc_windows	32	29	0x1778db0	Assembly-CSharp其他
+477	fgwn_camp_forging.EnumType			4	0		Assembly-CSharp其他
+478	fgwn_camp_forging.ClassPopulation		478	2	1	0x177c8bc	Assembly-CSharp其他
+479	fgwn_camp_forging.<SetTouchLimit>d__28		IEnumerator<object>,	5	6	0x177bce4	Assembly-CSharp其他
+480	fgwn_camp_forging		sc_window	21	18	0x177ad48	Assembly-CSharp其他
+481	fgwn_camp_hunting.ClassPopulation		481	2	1	0x177db44	Assembly-CSharp其他
+482	fgwn_camp_hunting.EnumType			4	0		Assembly-CSharp其他
+483	fgwn_camp_hunting		sc_window	17	11	0x177c9e4	Assembly-CSharp其他
+484	fgwn_camp_reading		sc_window	6	6	0x177ddd8	Assembly-CSharp其他
+485	fgwn_siege		sc_window	5	7	0x177ed34	Assembly-CSharp其他
+486	ClassGWNUILangElement		486	4	1	0x177f1e4	06_其他游戏类
+487	gwnui_language_elements		MonoBehaviour	3	4	0x177f1ec	Assembly-CSharp其他
+488	ClassSkillArray		488	1	1	0x177f2ec	06_其他游戏类
+489	gwnui_skills		sc_window	28	20	0x177f2f4	Assembly-CSharp其他
+490	sc_windows		MonoBehaviour	12	3	0x1781674	06_其他游戏类
+491	wn_cb_settings		sc_window	12	5	0x17818cc	02_存档设置
+492	wn_custom_battle		sc_window	15	16	0x17822b4	04_战斗攻城
+493	wn_help.<IEnumeratorClose>d__3		IEnumerator<object>,	5	6	0x17db738	06_其他游戏类
+494	wn_help		MonoBehaviour	1	5	0x17db5d4	06_其他游戏类
+495	wn_language_text.ClassElement		495	2	1	0x17dba44	06_其他游戏类
+496	wn_language_text		MonoBehaviour	1	2	0x17db904	06_其他游戏类
+497	wn_options		sc_window	49	8	0x17dba4c	06_其他游戏类
+498	wn_player_list		sc_window	13	13	0x17ddf74	06_其他游戏类
+499	wn_profile.<ClosePurchaseWindow>d__25		IEnumerator<object>,	5	6	0x17e07bc	06_其他游戏类
+500	wn_profile		sc_window	19	18	0x17dec90	06_其他游戏类
+501	wn_save_slots		sc_window	11	11	0x17e0ef4	02_存档设置
+502	wn_tutorials		sc_window	0	2	0x17e2274	06_其他游戏类
+503	wn_window_controller		sc_window	0	3	0x17e22fc	06_其他游戏类
+504	ClassBSgui		504	2	1	0x17e2418	06_其他游戏类
+505	sc_body_screen.ClassWeaponType		505	6	1	0x17e60f8	03_人物装备兵种
+506	sc_body_screen.ClassArmourPreview		506	5	1	0x17e6108	03_人物装备兵种
+507	sc_body_screen		MonoBehaviour	47	18	0x17e2420	03_人物装备兵种
+508	ClassGlobalTypeUnit		508	8	5	0x17e6110	06_其他游戏类
+509	ClassGlobalTypeUnitSimple		509	3	2	0x17e61f0	06_其他游戏类
+510	ClassGlobalTypeUnitSimpleArray		510	1	3	0x17e6278	06_其他游戏类
+511	ClassGlobalUnit		511	29	11	0x17e6558	06_其他游戏类
+512	ClassGlobalBuild		512	8	1	0x17e70f8	06_其他游戏类
+513	ClassBuildSiege		513	4	1	0x17e7164	04_战斗攻城
+514	ClassUnit		514	9	1	0x17e7174	06_其他游戏类
+515	ClassUnitInfo		515	4	1	0x17e7210	06_其他游戏类
+516	ClassSkills		516	4	2	0x17e6c0c	06_其他游戏类
+517	ClassBaseSkill		517	2	2	0x17e7218	06_其他游戏类
+518	ClassSkill		518	2	2	0x17e7298	06_其他游戏类
+519	ClassAllSkillInfo		519	13	2	0x17e73c4	06_其他游戏类
+520	ClassBaseSkillInfo		520	6	1	0x17e74c0	06_其他游戏类
+521	ClassSkillInfo		521	9	1	0x17e74c8	06_其他游戏类
+522	ClassDifficulty		522	8	1	0x17e74d0	06_其他游戏类
+523	ClassStartHistory		523	4	1	0x17e74d8	06_其他游戏类
+524	ClassSkillManType		524	5	1	0x17e74e0	06_其他游戏类
+525	ClassReturnSquadSkill		525	4	1	0x17e74e8	06_其他游戏类
+526	ClassReturnSkillPermission		526	3	1	0x17e74f0	06_其他游戏类
+527	ClassHeroInfo		527	2	1	0x17e74f8	06_其他游戏类
+528	ClassInfo		528	1	1	0x17e750c	06_其他游戏类
+529	ClassGlobalUnitInfo		529	4	1	0x17e751c	06_其他游戏类
+530	ClassGameInfo		530	4	1	0x17e7524	06_其他游戏类
+531	ClassObjectCondition		531	5	1	0x17e752c	06_其他游戏类
+532	ClassInventory		532	1	3	0x17e753c	03_人物装备兵种
+533	ClassInventoryItem		533	4	2	0x17e6f80	03_人物装备兵种
+534	ClassInventoryItemList		534	1	1	0x17e774c	03_人物装备兵种
+535	ClassInventorySlot		535	2	1	0x17e77d4	03_人物装备兵种
+536	ClassInventorySlotSimple		536	2	1	0x17e77dc	03_人物装备兵种
+537	ClassItemInventoryType		537	2	1	0x17e77e4	03_人物装备兵种
+538	ClassProduct		538	6	1	0x17e77ec	06_其他游戏类
+539	ClassCultureProduct		539	3	1	0x17e7884	06_其他游戏类
+540	ClassProductPrice		540	2	1	0x17e788c	06_其他游戏类
+541	ClassButtonUnit		541	2	1	0x17e789c	06_其他游戏类
+542	ClassInt		542	1	2	0x17e6e4c	06_其他游戏类
+543	ClassListInt		543	1	1	0x17e78a4	06_其他游戏类
+544	ClassIntProcent		544	1	1	0x17e792c	06_其他游戏类
+545	ClassProcent		545	2	1	0x17e7934	06_其他游戏类
+546	ClassAnimationClip		546	1	1	0x17e793c	06_其他游戏类
+547	ClassAudioClip		547	3	1	0x17e7944	06_其他游戏类
+548	ClassAudioClip2		548	1	1	0x17e7954	06_其他游戏类
+549	ClassAudio		549	2	1	0x17e795c	06_其他游戏类
+550	ClassAudioArray		550	1	1	0x17e796c	06_其他游戏类
+551	ClassTransform		551	1	1	0x17e7974	06_其他游戏类
+552	ClassTransformList		552	1	1	0x17e797c	06_其他游戏类
+553	ClassGameObjectArray		553	1	1	0x17e7a04	06_其他游戏类
+554	ClassGameObjectList		554	1	1	0x17e7a0c	06_其他游戏类
+555	ClassTexture2D		555	1	1	0x17e7a94	06_其他游戏类
+556	ClassArea		556	1	1	0x17e7a9c	06_其他游戏类
+557	ClassInt3		557	3	1	0x17e7aa4	06_其他游戏类
+558	ClassWeapon		558	11	1	0x17e7aac	06_其他游戏类
+559	ClassTakeObjectMan		559	2	1	0x17e7b34	06_其他游戏类
+560	ClassAutoFightUnit		560	4	1	0x17e7b3c	04_战斗攻城
+561	ClassBooty		561	3	1	0x17e7c30	06_其他游戏类
+562	ClassWar		562	5	1	0x17e7cb8	06_其他游戏类
+563	ClassTime		563	6	1	0x17e7cc0	06_其他游戏类
+564	ClassProfit		564	5	1	0x17e7cc8	05_势力经济经营
+565	ClassMail		565	2	1	0x17e7cd8	06_其他游戏类
+566	ClassOS		566	4	1	0x17e7ce0	06_其他游戏类
+567	ClassOSList		567	1	1	0x17e7ce8	06_其他游戏类
+568	ClassFIInfo		568	7	1	0x17e7cf0	06_其他游戏类
+569	ClassGlobalSector		569	4	1	0x17e7cf8	06_其他游戏类
+570	ClassBisnes		570	2	1	0x17e7d88	06_其他游戏类
+571	ClassFlag		571	4	1	0x17e7d90	06_其他游戏类
+572	ClassRespect		572	2	1	0x17e7d98	06_其他游戏类
+573	ClassIntAndCount		573	2	1	0x17e7da0	06_其他游戏类
+574	ClassWeapConHitOb		574	2	1	0x17e7da8	06_其他游戏类
+575	ClassObjectRes		575	2	3	0x17e7db0	06_其他游戏类
+576	ClassTextParams		576	10	1	0x17e7ff0	06_其他游戏类
+577	ClassUpdateScroll		577	7	1	0x17e8070	06_其他游戏类
+578	ClassBook		578	5	1	0x17e8088	06_其他游戏类
+579	EnumBool			5	0		06_其他游戏类
+580	EnumGlobalUnitType			6	0		06_其他游戏类
+581	EnumDialogParam			8	0		06_其他游戏类
+582	EnumUnitCharacteristic			7	0		06_其他游戏类
+583	EnumProfitType			6	0		05_势力经济经营
+584	EnumAxis			4	0		06_其他游戏类
+585	EnumGuiAxis			6	0		06_其他游戏类
+586	EnumOrintation			11	0		06_其他游戏类
+587	EnumOrintationSimple			4	0		06_其他游戏类
+588	EnumOrintationSize			6	0		06_其他游戏类
+589	EnumTextShadow			6	0		06_其他游戏类
+590	EnumReturnVoid			7	0		06_其他游戏类
+591	EnumCompareType			7	0		06_其他游戏类
+592	EnumPressed			7	0		06_其他游戏类
+593	EnumButtonPressType			5	0		06_其他游戏类
+594	EnumBaseSkill			8	0		06_其他游戏类
+595	EnumSkill			33	0		06_其他游戏类
+596	EnumSkillManType			14	0		06_其他游戏类
+597	EnumStartHistory			11	0		06_其他游戏类
+598	EnumInventoryType			9	0		03_人物装备兵种
+599	EnumObjectType			23	0		06_其他游戏类
+600	EnumObjectConditionType			44	0		06_其他游戏类
+601	EnumObjectCondition			34	0		06_其他游戏类
+602	EnumObjectConditionGlobalType			9	0		06_其他游戏类
+603	EnumObjectHealthType			5	0		06_其他游戏类
+604	EnumGender			6	0		06_其他游戏类
+605	EnumProduct			25	0		06_其他游戏类
+606	EnumProductType			9	0		06_其他游戏类
+607	EnumProductPriceType			24	0		06_其他游戏类
+608	EnumCultureProduct			10	0		06_其他游戏类
+609	EnumBuildStatus			5	0		06_其他游戏类
+610	EnumUnitArmor			10	0		06_其他游戏类
+611	EnumBodyType			8	0		06_其他游戏类
+612	EnumUnitStatus			6	0		06_其他游戏类
+613	sc_class		MonoBehaviour	0	1	0x17e8090	06_其他游戏类
+614	sc_copy_clan		MonoBehaviour	1	3	0x17e8098	05_势力经济经营
+615	ClassFIMessage		615	2	1	0x17e80a8	06_其他游戏类
+616	ClassFightTeam		616	5	1	0x17e80b0	04_战斗攻城
+617	ClassFIHeroInfo		617	6	1	0x17e81a4	06_其他游戏类
+618	ClassFIBuildInfo		618	6	1	0x17e81ac	06_其他游戏类
+619	sc_fight_info		MonoBehaviour	35	9	0x17e82ac	04_战斗攻城
+620	ClassGameOptions		620	2	1	0x17e94dc	06_其他游戏类
+621	ClassMan		621	1	1	0x17e94e4	06_其他游戏类
+622	CustomAnimTreeArray		622	1	1	0x17e956c	Assembly-CSharp其他
+623	ClassCustomAnimTree		623	2	1	0x17e9574	06_其他游戏类
+624	ClassAnimLegasy		624	2	1	0x17e957c	06_其他游戏类
+625	ClassAnimAnimal		625	3	1	0x17e9584	06_其他游戏类
+626	ClassAnimLegasyArray		626	1	1	0x17e958c	06_其他游戏类
+627	ClassAnimAnimalArray		627	1	1	0x17e9594	06_其他游戏类
+628	ClassKickType		628	19	1	0x17e959c	06_其他游戏类
+629	ClassKickDirection		629	10	1	0x17e95ac	06_其他游戏类
+630	ClassGameModInfo		630	16	1	0x17e95c8	06_其他游戏类
+631	ClassGameModTeamInfo		631	1	1	0x17e95d0	06_其他游戏类
+632	ClassFight		632	1	1	0x17e95d8	04_战斗攻城
+633	ClassGameSetting		633	26	1	0x17e95e0	02_存档设置
+634	ClassGameSettingTeam		634	1	1	0x17e9654	02_存档设置
+635	ClassGameModSetting		635	4	1	0x17e965c	02_存档设置
+636	ClassGameSettings		636	6	1	0x17e9664	02_存档设置
+637	ClassTeamInfo		637	6	1	0x17e9708	06_其他游戏类
+638	ClassModTeamInfo		638	1	1	0x17e9710	06_其他游戏类
+639	ClassTeamColor		639	3	1	0x17e9718	06_其他游戏类
+640	ClassTeam		640	11	1	0x17e9720	06_其他游戏类
+641	ClassTeamControll		641	4	1	0x17e97fc	06_其他游戏类
+642	ClassTeamSoldierPoint		642	4	1	0x17e9950	06_其他游戏类
+643	ClassSpawnArea		643	10	3	0x17e9958	04_战斗攻城
+644	ClassLog		644	3	1	0x17e9c7c	06_其他游戏类
+645	ClassGSSiegeTower		645	4	1	0x17e9c84	04_战斗攻城
+646	ClassGSSiegeShip		646	6	1	0x17e9c8c	04_战斗攻城
+647	ClassGSRam		647	4	1	0x17e9c94	06_其他游戏类
+648	ClassGSOilPot		648	2	1	0x17e9c9c	06_其他游戏类
+649	ClassGSSiegeDefence		649	3	1	0x17e9ca4	04_战斗攻城
+650	ClassGSSiegeDefenceType		650	2	1	0x17e9cac	04_战斗攻城
+651	ClassLevelInfo		651	8	1	0x17e9cb4	06_其他游戏类
+652	ClassStoneEffect		652	3	1	0x17e9d18	06_其他游戏类
+653	ClassManAnimSetting		653	1	1	0x17e9d20	02_存档设置
+654	ClassManAnimSettingBone		654	2	1	0x17e9d28	02_存档设置
+655	ClassGameObjects		655	3	1	0x17e9d30	06_其他游戏类
+656	ClassTakeObject		656	9	1	0x17e9d38	06_其他游戏类
+657	ClassVotePlayer		657	5	1	0x17e9d40	06_其他游戏类
+658	ClassLevelMaterial		658	4	1	0x17e9d48	06_其他游戏类
+659	ClassLevelMaterials		659	2	1	0x17e9da8	06_其他游戏类
+660	ClassSpawnPoints		660	1	1	0x17e9db0	04_战斗攻城
+661	ClassDynamicShadow		661	4	1	0x17e9db8	06_其他游戏类
+662	EnumAnimLegasy			98	0		06_其他游戏类
+663	EnumAnimAnimal			18	0		06_其他游戏类
+664	EnumWeaponType			4	0		06_其他游戏类
+665	EnumWeaponPointType			10	0		06_其他游戏类
+666	EnumWeaponLocalType			13	0		06_其他游戏类
+667	EnumGameCondition			5	0		06_其他游戏类
+668	EnumRoundCondition			7	0		06_其他游戏类
+669	EnumSoundEffect			7	0		06_其他游戏类
+670	EnumProjectile			12	0		06_其他游戏类
+671	EnumPlatform			5	0		06_其他游戏类
+672	EnumBone			16	0		06_其他游戏类
+673	EnumDamageType			6	0		04_战斗攻城
+674	EnumVoteType			5	0		06_其他游戏类
+675	EnumFootStep			11	0		06_其他游戏类
+676	EnumSoldierPoint			4	0		06_其他游戏类
+677	sc_game.<Unloader>d__287		IEnumerator<object>,	5	6	0x17e9dc0	06_其他游戏类
+678	sc_game		MonoBehaviour	202	134	0x178513c	06_其他游戏类
+679	EnumInputHelp			5	0		06_其他游戏类
+680	sc_global_input		MonoBehaviour	16	19	0x17e9eb8	06_其他游戏类
+681	ClassClan		681	45	3	0x17ea684	05_势力经济经营
+682	ClassClanType		682	2	1	0x17eae88	05_势力经济经营
+683	ClassClanPlayerHistory		683	9	1	0x17eae90	05_势力经济经营
+684	ClassGlobalMapUnit		684	75	8	0x17eaea4	01_联机网络
+685	ClassGlobalUnitList		685	1	1	0x17eb1b0	06_其他游戏类
+686	ClassObject		686	21	1	0x17eb238	06_其他游戏类
+687	ClassClanShopObj		687	2	1	0x17eb240	05_势力经济经营
+688	ClassClanShopType		688	2	1	0x17eb248	05_势力经济经营
+689	ClassBuisneseCreate		689	15	1	0x17eb250	06_其他游戏类
+690	ClassBodyType		690	2	1	0x17eb258	06_其他游戏类
+691	ClassClanSquadType		691	2	1	0x17eb260	05_势力经济经营
+692	ClassSquadType		692	5	1	0x17eb268	06_其他游戏类
+693	ClassSquadTypeUnit		693	2	1	0x17eb2f0	06_其他游戏类
+694	ClassSaveInfo		694	37	1	0x17eb300	02_存档设置
+695	ClassMod		695	15	1	0x17eb39c	06_其他游戏类
+696	ClassUnitIndex		696	2	1	0x17eb588	06_其他游戏类
+697	ClassMap		697	4	1	0x17eb590	06_其他游戏类
+698	ClassClanRespect		698	6	1	0x17eb598	05_势力经济经营
+699	ClassUnionSettings		699	30	1	0x17eb5a0	02_存档设置
+700	ClassUnionTerms		700	9	1	0x17eb6d0	06_其他游戏类
+701	ClassClanGameMods		701	1	1	0x17eb7a0	05_势力经济经营
+702	ClassClanGameMod		702	3	1	0x17eb7a8	05_势力经济经营
+703	ClassCGMMans		703	1	1	0x17eb7b0	06_其他游戏类
+704	ClassCGMMan		704	4	1	0x17eb7b8	06_其他游戏类
+705	ClassLevel		705	5	1	0x17eb7c0	06_其他游戏类
+706	ClassLevelFightSettings.ClassSiegeWeapon		706	3	1	0x17eb7d8	02_存档设置
+707	ClassLevelFightSettings.EnumSiegeWeapon			6	0		02_存档设置
+708	ClassLevelFightSettings		708	6	1	0x17eb7d0	02_存档设置
+709	EnumSoldierGlobalTypes			12	0		06_其他游戏类
+710	EnumSoldierExperienceType			8	0		06_其他游戏类
+711	EnumSoldierTypes			65	0		06_其他游戏类
+712	EnumSquadTypes			99	0		06_其他游戏类
+713	EnumUnitNation			10	0		06_其他游戏类
+714	EnumUnitType			4	0		06_其他游戏类
+715	EnumGameType			5	0		06_其他游戏类
+716	EnumMod			4	0		06_其他游戏类
+717	EnumGameMod			16	0		06_其他游戏类
+718	EnumClanRespectType			5	0		05_势力经济经营
+719	EnumClanName			25	0		05_势力经济经营
+720	EnumWeaponMaterialType			8	0		06_其他游戏类
+721	EnumWeaponMaterial			6	0		06_其他游戏类
+722	EnumUnionRefuse			13	0		06_其他游戏类
+723	EnumUnionEnd			4	0		06_其他游戏类
+724	sc_info		MonoBehaviour	102	223	0x1798c4c	06_其他游戏类
+725	ClassMenuMod		725	7	1	0x17eb7e0	06_其他游戏类
+726	ClassGameMod		726	12	1	0x17eb7f0	06_其他游戏类
+727	ClassGameMap		727	17	2	0x17eb7f8	06_其他游戏类
+728	ClassClanSimple		728	3	1	0x17eb8a0	05_势力经济经营
+729	ClassPrifileInfo		729	8	1	0x17eb8a8	06_其他游戏类
+730	ClassControllInfo		730	2	1	0x17eb8b0	06_其他游戏类
+731	ClassFightOpt		731	9	1	0x17eb8c0	04_战斗攻城
+732	ClassQuality		732	11	1	0x17eb8d0	06_其他游戏类
+733	ClassFOLodMan		733	2	1	0x17eb8d8	06_其他游戏类
+734	ClassPurchashing		734	10	1	0x17eb8e0	06_其他游戏类
+735	ClassAvatarPurchase		735	4	1	0x17eb8e8	06_其他游戏类
+736	ClassAvatar		736	3	1	0x17eb8f0	06_其他游戏类
+737	EnumAvatar			6	0		06_其他游戏类
+738	EnumScene			20	0		06_其他游戏类
+739	EnumModScene			7	0		06_其他游戏类
+740	EnumPurchasesType			4	0		06_其他游戏类
+741	sc_info_simple		MonoBehaviour	28	26	0x17eb8f8	06_其他游戏类
+742	ClassTeamScoreUI		742	4	1	0x17ee2b4	06_其他游戏类
+743	sc_input		MonoBehaviour	94	30	0x17ee2bc	06_其他游戏类
+744	ClassLanguage		744	1	1	0x1a606b8	06_其他游戏类
+745	ClassString		745	1	1	0x1a606c0	06_其他游戏类
+746	EnumLanguageType			24	0		06_其他游戏类
+747	sc_language		MonoBehaviour	66	66	0x19122f8	06_其他游戏类
+748	EnumColor			7	0		06_其他游戏类
+749	EnumInfoAdd			7	0		06_其他游戏类
+750	sc_net_work.ClassBanList		750	2	1	0x1a62894	01_联机网络
+751	sc_net_work		MonoBehaviour	11	35	0x1a60748	01_联机网络
+752	sc_player		MonoBehaviour	53	30	0x1a6289c	06_其他游戏类
+753	ClassSetShader		753	3	1	0x1a6a808	06_其他游戏类
+754	sc_set_shader.EnumSetShader			9	0		06_其他游戏类
+755	sc_set_shader		MonoBehaviour	2	2	0x1a6a810	06_其他游戏类
+756	sc_test		MonoBehaviour	8	5	0x1a6ab64	06_其他游戏类
+757	sc_test2		MonoBehaviour	0	4	0x1a6b120	06_其他游戏类
+758	sc_test3		MonoBehaviour	3	5	0x1a6b298	06_其他游戏类
+759	sc_test_empty		MonoBehaviour	5	4	0x1a6b4bc	06_其他游戏类
+760	sc_utils.Functions		760	0	2	0x1a6b5c8	06_其他游戏类
+761	sc_utils		MonoBehaviour	0	1	0x1a6b5c0	06_其他游戏类
+762	sc_weather_new.EnumWeather			12	0		06_其他游戏类
+763	sc_weather_new.EnumWeatherType			6	0		06_其他游戏类
+764	sc_weather_new		MonoBehaviour	33	15	0x1a6b5d8	06_其他游戏类
+765	sc_well_crusher		MonoBehaviour	19	4	0x1a6c5a0	06_其他游戏类
+766	IInitialization		766	0	0		Assembly-CSharp其他
+767	sf_game_controller		MonoBehaviour	1	3	0x1a6cebc	06_其他游戏类
+768	RunTime_Terrain_Convertion		MonoBehaviour	4	4	0x1a6cff0	Assembly-CSharp其他
+769	gui_button_ui		MonoBehaviour,	1	7	0x1a6e2ec	Assembly-CSharp其他
+770	gui_ui_label		MonoBehaviour	4	5	0x1a6e3c0	Assembly-CSharp其他
+771	ui_button_back.<SetButton>d__4		IEnumerator<object>,	5	6	0x1a6e734	06_其他游戏类
+772	ui_button_back		MonoBehaviour	3	3	0x1a6e67c	06_其他游戏类
+773	ScrollContentSize		MonoBehaviour	8	8	0x1a6ea60	Assembly-CSharp其他
+774	sc_window.ClassEvent		774	3	1	0x1a72464	06_其他游戏类
+775	sc_window.ClassEventCondition		775	3	1	0x1a7246c	06_其他游戏类
+776	sc_window.EnumEventCondition			8	0		06_其他游戏类
+777	sc_window.<>c__DisplayClass24_0		777	2	2	0x1a6f6f0	06_其他游戏类
+778	sc_window.<>c__DisplayClass25_0		778	2	2	0x1a6fdb0	06_其他游戏类
+779	sc_window.<>c__DisplayClass25_1		779	2	2	0x1a6fdb8	06_其他游戏类
+780	sc_window.<>c__DisplayClass26_0		780	2	2	0x1a6fdc0	06_其他游戏类
+781	sc_window		MonoBehaviour	13	46	0x1a6eec0	06_其他游戏类
+782	le_build		MonoBehaviour	0	3	0x1a72500	Assembly-CSharp其他
+783	le_soldiers_area		MonoBehaviour	11	4	0x1a72510	Assembly-CSharp其他
+784	le_tower		le_build	6	4	0x1a72dfc	Assembly-CSharp其他
+785	sc_test_script_a		MonoBehaviour	0	3	0x1a73488	06_其他游戏类
+786	sc_target_fps		MonoBehaviour	1	2	0x1a73498	04_战斗攻城
+787	sc_test_controller		MonoBehaviour	32	31	0x1a73520	06_其他游戏类
+788	sc_test_script_0		MonoBehaviour	3	3	0x1a74460	06_其他游戏类
+789	sc_test_script_1		MonoBehaviour	1	3	0x1a74584	06_其他游戏类
+790	CustomTypes		790	4	10	0x1a74594	Assembly-CSharp其他
+791	PhotonNetworkingMessage			32	0		Assembly-CSharp其他
+792	PhotonLogLevel			5	0		Assembly-CSharp其他
+793	PhotonTargets			9	0		Assembly-CSharp其他
+794	CloudRegionCode			15	0		Assembly-CSharp其他
+795	CloudRegionFlag			14	0		Assembly-CSharp其他
+796	ConnectionState			7	0		Assembly-CSharp其他
+797	EncryptionMode			4	0		Assembly-CSharp其他
+798	EncryptionDataParameters		798	4	0		Assembly-CSharp其他
+799	Extensions		799	1	15	0x1a75a30	Assembly-CSharp其他
+800	GameObjectExtensions		800	0	1	0x1a77044	Assembly-CSharp其他
+801	FriendInfo		801	8	10	0x1a77058	Assembly-CSharp其他
+802	LoadBalancingPeer.RoomOptionBit			8	0		Assembly-CSharp其他
+803	LoadBalancingPeer		PhotonPeer	2	24	0x1a7717c	06_其他游戏类
+804	OpJoinRandomRoomParams		804	6	1	0x1a7a1c4	Assembly-CSharp其他
+805	EnterRoomParams		805	8	1	0x1a7a1cc	Assembly-CSharp其他
+806	ErrorCode		806	29	1	0x1a7a1dc	Assembly-CSharp其他
+807	ActorProperties		807	3	1	0x1a7a1e4	Assembly-CSharp其他
+808	GamePropertyKey		808	11	1	0x1a7a1ec	Assembly-CSharp其他
+809	EventCode		809	14	1	0x1a7a1f4	Assembly-CSharp其他
+810	ParameterCode		810	69	1	0x1a7a1fc	Assembly-CSharp其他
+811	OperationCode		811	20	1	0x1a7a204	Assembly-CSharp其他
+812	JoinMode			6	0		Assembly-CSharp其他
+813	MatchmakingMode			5	0		Assembly-CSharp其他
+814	ReceiverGroup			5	0		Assembly-CSharp其他
+815	EventCaching			14	0		Assembly-CSharp其他
+816	PropertyTypeFlag			6	0		Assembly-CSharp其他
+817	RoomOptions		817	27	29	0x1a7a20c	Assembly-CSharp其他
+818	RaiseEventOptions		818	8	3	0x1a7a2ec	Assembly-CSharp其他
+819	LobbyType			5	0		Assembly-CSharp其他
+820	TypedLobby		820	4	5	0x1a775d0	Assembly-CSharp其他
+821	TypedLobbyInfo		TypedLobby	2	2	0x1a7a580	Assembly-CSharp其他
+822	AuthModeOption			5	0		Assembly-CSharp其他
+823	CustomAuthenticationType			11	0		Assembly-CSharp其他
+824	AuthenticationValues		824	10	17	0x1a7a7d0	Assembly-CSharp其他
+825	FindFriendsOptions		825	3	2	0x1a78ab0	Assembly-CSharp其他
+826	ClientState			23	0		Assembly-CSharp其他
+827	JoinType			6	0		Assembly-CSharp其他
+828	DisconnectCause			14	0		Assembly-CSharp其他
+829	ServerConnection			5	0		Assembly-CSharp其他
+830	NetworkingPeer.<>c__DisplayClass163_0		830	1	2	0x1a8e774	Assembly-CSharp其他
+831	NetworkingPeer		LoadBalancingPeer,	105	132	0x1a7ab54	Assembly-CSharp其他
+832	IPunObservable		832	0	0		Assembly-CSharp其他
+833	IPunCallbacks		833	0	0		Assembly-CSharp其他
+834	IPunPrefabPool		834	0	0		Assembly-CSharp其他
+835	PhotonMessageInfo		835	4	3	0x1a8e79c	Assembly-CSharp其他
+836	PunEvent		836	13	1	0x1a8e878	Assembly-CSharp其他
+837	PhotonStream		837	7	20	0x1a8e880	Assembly-CSharp其他
+838	SceneManagerHelper		838	0	3	0x1a8f630	Assembly-CSharp其他
+839	WebRpcResponse		839	8	10	0x1a8f708	Assembly-CSharp其他
+840	PhotonHandler.<>c		840	2	3	0x1a91010	Assembly-CSharp其他
+841	PhotonHandler.<PingAvailableRegionsCoroutine>d__25		IEnumerator<object>,	6	6	0x1a90fe0	Assembly-CSharp其他
+842	PhotonHandler		MonoBehaviour	11	16	0x1a8fac0	Assembly-CSharp其他
+843	PhotonLagSimulationGui		MonoBehaviour	5	7	0x1a91cb4	Assembly-CSharp其他
+844	PhotonNetwork.EventCallback		MulticastDelegate	0	4	0x1a9bfec	Assembly-CSharp其他
+845	PhotonNetwork.<>c		845	1	3	0x1a9c130	Assembly-CSharp其他
+846	PhotonNetwork		846	81	146	0x1a926e0	Assembly-CSharp其他
+847	PhotonPlayer		IEnumerator<object>,	21	40	0x1a9c208	Assembly-CSharp其他
+848	PhotonStatsGui		MonoBehaviour	7	5	0x1a9cef8	Assembly-CSharp其他
+849	PhotonStreamQueue		849	8	8	0x1a9e218	Assembly-CSharp其他
+850	ViewSynchronization			6	0		Assembly-CSharp其他
+851	OnSerializeTransform			7	0		Assembly-CSharp其他
+852	OnSerializeRigidBody			5	0		Assembly-CSharp其他
+853	OwnershipOption			5	0		Assembly-CSharp其他
+854	PhotonView		MonoBehaviour	32	33	0x1a9eabc	Assembly-CSharp其他
+855	PhotonPingManager.<PingSocket>d__10		IEnumerator<object>,	13	6	0x1aa0884	Assembly-CSharp其他
+856	PhotonPingManager		856	8	6	0x1a91a54	Assembly-CSharp其他
+857	PunRPC		Attribute	0	1	0x1aa1298	Assembly-CSharp其他
+858	Room		RoomInfo	21	41	0x1aa12a0	Assembly-CSharp其他
+859	RoomInfo		859	30	28	0x1aa2f3c	Assembly-CSharp其他
+860	Region		860	4	6	0x1aa35a4	Assembly-CSharp其他
+861	ServerSettings.HostingOption			7	0		Assembly-CSharp其他
+862	ServerSettings		ScriptableObject	18	9	0x1aa39e0	Assembly-CSharp其他
+863	PhotonAnimatorView.ParameterType			6	0		Assembly-CSharp其他
+864	PhotonAnimatorView.SynchronizeType			5	0		Assembly-CSharp其他
+865	PhotonAnimatorView.SynchronizedParameter		865	3	1	0x1aa4e8c	Assembly-CSharp其他
+866	PhotonAnimatorView.SynchronizedLayer		866	2	1	0x1aa4c28	Assembly-CSharp其他
+867	PhotonAnimatorView.<>c__DisplayClass18_0		867	1	2	0x1aa469c	Assembly-CSharp其他
+868	PhotonAnimatorView.<>c__DisplayClass19_0		868	1	2	0x1aa4794	Assembly-CSharp其他
+869	PhotonAnimatorView.<>c__DisplayClass22_0		869	1	2	0x1aa48c8	Assembly-CSharp其他
+870	PhotonAnimatorView.<>c__DisplayClass23_0		870	1	2	0x1aa49f8	Assembly-CSharp其他
+871	PhotonAnimatorView.<>c__DisplayClass24_0		871	1	2	0x1aa4c20	Assembly-CSharp其他
+872	PhotonAnimatorView.<>c__DisplayClass25_0		872	1	2	0x1aa4e84	Assembly-CSharp其他
+873	PhotonAnimatorView		MonoBehaviour,	11	19	0x1aa3d44	Assembly-CSharp其他
+874	PhotonRigidbody2DView		MonoBehaviour,	3	3	0x1aa5ad4	Assembly-CSharp其他
+875	PhotonRigidbodyView		MonoBehaviour,	3	3	0x1aa5cbc	Assembly-CSharp其他
+876	PhotonTransformView		MonoBehaviour,	9	10	0x1aa5eb4	Assembly-CSharp其他
+877	PhotonTransformViewPositionControl		877	8	9	0x1aa5fe0	Assembly-CSharp其他
+878	PhotonTransformViewPositionModel.InterpolateOptions			7	0		Assembly-CSharp其他
+879	PhotonTransformViewPositionModel.ExtrapolateOptions			6	0		Assembly-CSharp其他
+880	PhotonTransformViewPositionModel		880	14	1	0x1aa7470	Assembly-CSharp其他
+881	PhotonTransformViewRotationControl		881	2	4	0x1aa60c4	Assembly-CSharp其他
+882	PhotonTransformViewRotationModel.InterpolateOptions			5	0		Assembly-CSharp其他
+883	PhotonTransformViewRotationModel		883	4	1	0x1aa7684	Assembly-CSharp其他
+884	PhotonTransformViewScaleControl		884	2	4	0x1aa60f4	Assembly-CSharp其他
+885	PhotonTransformViewScaleModel.InterpolateOptions			5	0		Assembly-CSharp其他
+886	PhotonTransformViewScaleModel		886	4	1	0x1aa76a0	Assembly-CSharp其他
+887	ConnectAndJoinRandom		MonoBehaviour	3	8	0x1aa7cd0	Assembly-CSharp其他
+888	CullArea		MonoBehaviour	19	14	0x1aa8180	Assembly-CSharp其他
+889	CellTree		889	2	4	0x1aa8b9c	Assembly-CSharp其他
+890	CellTreeNode.ENodeType			5	0		Assembly-CSharp其他
+891	CellTreeNode		891	9	7	0x1aa8be4	Assembly-CSharp其他
+892	InRoomChat		MonoBehaviour	7	6	0x1aa90a0	Assembly-CSharp其他
+893	InputToEvent		MonoBehaviour	10	9	0x1aa9aa0	Assembly-CSharp其他
+894	ManualPhotonViewAllocator		MonoBehaviour	1	3	0x1aaa1d4	Assembly-CSharp其他
+895	MoveByKeys		MonoBehaviour	7	3	0x1aaa578	Assembly-CSharp其他
+896	NetworkCullingHandler		MonoBehaviour,	7	8	0x1aaaa64	Assembly-CSharp其他
+897	OnClickDestroy.<DestroyRpc>d__2		IEnumerator<object>,	5	6	0x1aab960	Assembly-CSharp其他
+898	OnClickDestroy		MonoBehaviour	1	3	0x1aab7cc	Assembly-CSharp其他
+899	OnClickInstantiate		MonoBehaviour	4	3	0x1aabb00	Assembly-CSharp其他
+900	OnJoinedInstantiate		MonoBehaviour	3	2	0x1aabf14	Assembly-CSharp其他
+901	OnStartDelete		MonoBehaviour	0	2	0x1aac234	Assembly-CSharp其他
+902	PickupItem		MonoBehaviour,	8	12	0x1aac2a8	Assembly-CSharp其他
+903	PickupItemSimple		MonoBehaviour	3	5	0x1aacf00	Assembly-CSharp其他
+904	PickupItemSyncer		MonoBehaviour	2	8	0x1aad318	Assembly-CSharp其他
+905	PointedAtGameObjectInfo		MonoBehaviour	0	2	0x1aae388	Assembly-CSharp其他
+906	PunPlayerScores		MonoBehaviour	1	1	0x1aae63c	Assembly-CSharp其他
+907	ScoreExtensions		907	0	3	0x1aae644	Assembly-CSharp其他
+908	PunTeams.Team			5	0		Assembly-CSharp其他
+909	PunTeams		MonoBehaviour	2	9	0x1aae894	Assembly-CSharp其他
+910	TeamExtensions		910	0	2	0x1aaf19c	Assembly-CSharp其他
+911	PunTurnManager		PunBehaviour	13	15	0x1aaf450	Assembly-CSharp其他
+912	IPunTurnManagerCallbacks		912	0	0		Assembly-CSharp其他
+913	TurnExtensions		913	3	6	0x1aaf66c	Assembly-CSharp其他
+914	QuitOnEscapeOrBack		MonoBehaviour	0	2	0x1ab085c	Assembly-CSharp其他
+915	ShowStatusWhenConnecting		MonoBehaviour	1	3	0x1ab08c4	Assembly-CSharp其他
+916	SmoothSyncMovement		MonoBehaviour,	3	4	0x1ab0cf8	Assembly-CSharp其他
+917	SupportLogger		MonoBehaviour	1	2	0x1ab1264	Assembly-CSharp其他
+918	SupportLogging		MonoBehaviour	1	13	0x1ab1384	Assembly-CSharp其他
+919	SetBool		StateMachineBehaviour	2	2	0x1ab1fc8	Assembly-CSharp其他
+920	ChatController		MonoBehaviour	3	4	0x1ab1ff4	Assembly-CSharp其他
+921	DropdownSample		MonoBehaviour	3	2	0x1ab24cc	Assembly-CSharp其他
+922	EnvMapAnimator.<Start>d__4		IEnumerator<object>,	6	6	0x1ab26d0	Assembly-CSharp其他
+923	EnvMapAnimator		MonoBehaviour	3	3	0x1ab25dc	Assembly-CSharp其他
+924	AppOpenAdComponent.AdEventWithAd		UnityEvent<AppOpenAd>	0	1	0x1ab4528	Assembly-CSharp其他
+925	AppOpenAdComponent.AppStateChangedEvent		UnityEvent<AppStateChangedEventArgs,	0	1	0x1ab4570	Assembly-CSharp其他
+926	AppOpenAdComponent		MonoBehaviour	18	16	0x1ab2970	Assembly-CSharp其他
+927	BannerComponent.BannerType			4	0		Assembly-CSharp其他
+928	BannerComponent.AdEvent		UnityEvent	0	1	0x1ab5744	Assembly-CSharp其他
+929	BannerComponent.AdEventString		UnityEvent<string>	0	1	0x1ab574c	Assembly-CSharp其他
+930	BannerComponent.AdEventWithBanner		UnityEvent<Banner>	0	1	0x1ab5794	Assembly-CSharp其他
+931	BannerComponent		MonoBehaviour	17	10	0x1ab45b8	Assembly-CSharp其他
+932	InterstitialAdComponent.AdEvent		UnityEvent	0	1	0x1ab6f6c	Assembly-CSharp其他
+933	InterstitialAdComponent.AdEventString		UnityEvent<string>	0	1	0x1ab6f74	Assembly-CSharp其他
+934	InterstitialAdComponent.AdEventWithAd		UnityEvent<Interstitial>	0	1	0x1ab6fbc	Assembly-CSharp其他
+935	InterstitialAdComponent		MonoBehaviour	15	15	0x1ab57dc	Assembly-CSharp其他
+936	RewardedAdComponent.AdEvent		UnityEvent	0	1	0x1ab8a10	Assembly-CSharp其他
+937	RewardedAdComponent.AdEventString		UnityEvent<string>	0	1	0x1ab8a18	Assembly-CSharp其他
+938	RewardedAdComponent.AdEventWithAd		UnityEvent<RewardedAd>	0	1	0x1ab8a60	Assembly-CSharp其他
+939	RewardedAdComponent.AdEventRewared		UnityEvent<Reward>	0	1	0x1ab8aa8	Assembly-CSharp其他
+940	RewardedAdComponent		MonoBehaviour	16	16	0x1ab7004	Assembly-CSharp其他
+941	UnitySourceGeneratedAssemblyMonoScriptTypes_v1.MonoScriptData		941	6	0		Assembly-CSharp其他
+942	UnitySourceGeneratedAssemblyMonoScriptTypes_v1		942	0	2	0x1ab8af0	Assembly-CSharp其他
+943	AppOpenAd.<>c__DisplayClass22_0		943	2	2	0x1ab91ac	Assembly-CSharp其他
+944	AppOpenAd.<>c__DisplayClass22_1		944	2	2	0x1ab92c4	Assembly-CSharp其他
+945	AppOpenAd.<>c__DisplayClass22_2		945	2	2	0x1ab93dc	Assembly-CSharp其他
+946	AppOpenAd.<>c__DisplayClass22_3		946	2	2	0x1ab94f4	Assembly-CSharp其他
+947	AppOpenAd.<>c__DisplayClass22_4		947	2	2	0x1ab960c	Assembly-CSharp其他
+948	AppOpenAd	YandexMobileAds	948	8	20	0x1ab3e50	Assembly-CSharp其他
+949	AppOpenAdLoader.<>c__DisplayClass3_0		949	5	3	0x1ab9768	Assembly-CSharp其他
+950	AppOpenAdLoader.<>c__DisplayClass3_1		950	2	2	0x1ab9af0	Assembly-CSharp其他
+951	AppOpenAdLoader.<>c__DisplayClass3_2		951	2	2	0x1ab9cf4	Assembly-CSharp其他
+952	AppOpenAdLoader.<>c__DisplayClass4_0		952	1	3	0x1ab98ec	Assembly-CSharp其他
+953	AppOpenAdLoader	YandexMobileAds	953	2	4	0x1ab2c1c	Assembly-CSharp其他
+954	AppStateObserver	YandexMobileAds	954	1	4	0x1ab2ad8	Assembly-CSharp其他
+955	Banner.<>c__DisplayClass20_0		955	2	2	0x1aba55c	Assembly-CSharp其他
+956	Banner.<>c__DisplayClass20_1		956	2	2	0x1aba674	Assembly-CSharp其他
+957	Banner.<>c__DisplayClass20_2		957	2	2	0x1aba78c	Assembly-CSharp其他
+958	Banner.<>c__DisplayClass20_3		958	2	2	0x1aba8a4	Assembly-CSharp其他
+959	Banner	YandexMobileAds	959	6	19	0x1ab4afc	Assembly-CSharp其他
+960	Interstitial.<>c__DisplayClass22_0		960	2	2	0x1abaf3c	Assembly-CSharp其他
+961	Interstitial.<>c__DisplayClass22_1		961	2	2	0x1abb054	Assembly-CSharp其他
+962	Interstitial.<>c__DisplayClass22_2		962	2	2	0x1abb16c	Assembly-CSharp其他
+963	Interstitial.<>c__DisplayClass22_3		963	2	2	0x1abb284	Assembly-CSharp其他
+964	Interstitial.<>c__DisplayClass22_4		964	2	2	0x1abb39c	Assembly-CSharp其他
+965	Interstitial	YandexMobileAds	965	8	20	0x1ab6900	Assembly-CSharp其他
+966	InterstitialAdLoader.<>c__DisplayClass3_0		966	5	3	0x1abb4f8	Assembly-CSharp其他
+967	InterstitialAdLoader.<>c__DisplayClass3_1		967	2	2	0x1abb880	Assembly-CSharp其他
+968	InterstitialAdLoader.<>c__DisplayClass3_2		968	2	2	0x1abba84	Assembly-CSharp其他
+969	InterstitialAdLoader.<>c__DisplayClass4_0		969	1	3	0x1abb67c	Assembly-CSharp其他
+970	InterstitialAdLoader	YandexMobileAds	970	2	4	0x1ab5a3c	Assembly-CSharp其他
+971	RewardedAd.<>c__DisplayClass25_0		971	2	2	0x1abc2a4	Assembly-CSharp其他
+972	RewardedAd.<>c__DisplayClass25_1		972	2	2	0x1abc3bc	Assembly-CSharp其他
+973	RewardedAd.<>c__DisplayClass25_2		973	2	2	0x1abc4d4	Assembly-CSharp其他
+974	RewardedAd.<>c__DisplayClass25_3		974	2	2	0x1abc5ec	Assembly-CSharp其他
+975	RewardedAd.<>c__DisplayClass25_4		975	2	2	0x1abc704	Assembly-CSharp其他
+976	RewardedAd.<>c__DisplayClass25_5		976	2	2	0x1abc81c	Assembly-CSharp其他
+977	RewardedAd	YandexMobileAds	977	9	23	0x1ab8294	Assembly-CSharp其他
+978	RewardedAdLoader.<>c__DisplayClass3_0		978	5	3	0x1abc9ac	Assembly-CSharp其他
+979	RewardedAdLoader.<>c__DisplayClass3_1		979	2	2	0x1abcd34	Assembly-CSharp其他
+980	RewardedAdLoader.<>c__DisplayClass3_2		980	2	2	0x1abcf38	Assembly-CSharp其他
+981	RewardedAdLoader.<>c__DisplayClass4_0		981	1	3	0x1abcb30	Assembly-CSharp其他
+982	RewardedAdLoader	YandexMobileAds	982	2	4	0x1ab7264	Assembly-CSharp其他
+983	ScreenUtils	YandexMobileAds	983	0	2	0x1ab4dbc	Assembly-CSharp其他
+984	YandexAds	YandexMobileAds	984	0	4	0x1abd140	Assembly-CSharp其他
+985	YandexMobileAdsClientFactory	YandexMobileAds.Platforms	985	0	9	0x1abd428	Assembly-CSharp其他
+986	MonoPInvokeCallbackAttribute	YandexMobileAds.Platforms.iOS	Attribute	1	1	0x1abe244	Assembly-CSharp其他
+987	AdInfoFactory.NativeApi		987	0	4	0x1abe318	Assembly-CSharp其他
+988	AdInfoFactory	YandexMobileAds.Platforms.Android	988	0	2	0x1abe274	Assembly-CSharp其他
+989	AppOpenAdClient.NativeApi		989	0	5	0x1abf340	Assembly-CSharp其他
+990	AppOpenAdClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	8	19	0x1abeac0	Assembly-CSharp其他
+991	AppOpenAdLoaderClient.NativeApi		991	1	3	0x1abfd0c	Assembly-CSharp其他
+992	AppOpenAdLoaderClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	4	10	0x1abfa4c	Assembly-CSharp其他
+993	AppStateObserverClient.NativeApi		993	1	3	0x1ac0cd0	Assembly-CSharp其他
+994	AppStateObserverClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	3	7	0x1ac0984	Assembly-CSharp其他
+995	BannerAdSizeClient.NativeApi		995	0	2	0x1ac0ed8	Assembly-CSharp其他
+996	BannerAdSizeClient	YandexMobileAds.Platforms.Android	IEnumerator<object>	1	4	0x1ac0e8c	Assembly-CSharp其他
+997	BannerAdSizeUtils	YandexMobileAds.Platforms.Android	997	4	2	0x1abd42c	Assembly-CSharp其他
+998	BannerClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	5	18	0x1ac10c4	Assembly-CSharp其他
+999	InterstitialAdLoaderClient.NativeApi		999	1	3	0x1ac1ff8	Assembly-CSharp其他
+1000	InterstitialAdLoaderClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	4	10	0x1ac1d38	Assembly-CSharp其他
+1001	InterstitialClient.NativeApi		1001	0	5	0x1ac2d64	Assembly-CSharp其他
+1002	InterstitialClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	8	19	0x1ac25b0	Assembly-CSharp其他
+1003	MobileAdsClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	3	7	0x1abdf20	Assembly-CSharp其他
+1004	RewardedAdClient.NativeApi		1004	0	5	0x1ac42ac	Assembly-CSharp其他
+1005	RewardedAdClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	9	22	0x1ac38cc	Assembly-CSharp其他
+1006	RewardedAdLoaderClient.NativeApi		1006	1	3	0x1ac4c88	Assembly-CSharp其他
+1007	RewardedAdLoaderClient	YandexMobileAds.Platforms.Android	AndroidJavaProxy,	4	10	0x1ac49c8	Assembly-CSharp其他
+1008	ScreenClient	YandexMobileAds.Platforms.Android	IEnumerator<object>	2	4	0x1abe0ac	Assembly-CSharp其他
+1009	Utils	YandexMobileAds.Platforms.Android	1009	12	6	0x1abff08	Assembly-CSharp其他
+1010	AppStateObserverClient.<>c		1010	2	3	0x1ac6108	Assembly-CSharp其他
+1011	AppStateObserverClient	YandexMobileAds.Common	MonoBehaviour,	3	6	0x1ac5c10	Assembly-CSharp其他
+1012	Constants	YandexMobileAds.Common	1012	1	1	0x1ac617c	Assembly-CSharp其他
+1013	DummyAppOpenAdClient	YandexMobileAds.Common	IEnumerator<object>	7	14	0x1ac6184	Assembly-CSharp其他
+1014	DummyAppOpenAdLoaderClient	YandexMobileAds.Common	IEnumerator<object>	3	7	0x1ac6b1c	Assembly-CSharp其他
+1015	DummyBannerAdSizeClient	YandexMobileAds.Common	IEnumerator<object>	2	3	0x1ac713c	Assembly-CSharp其他
+1016	DummyBannerClient	YandexMobileAds.Common	IEnumerator<object>	5	14	0x1ac7178	Assembly-CSharp其他
+1017	DummyInterstitialAdLoaderClient	YandexMobileAds.Common	IEnumerator<object>	3	7	0x1ac7ae4	Assembly-CSharp其他
+1018	DummyInterstitialClient	YandexMobileAds.Common	IEnumerator<object>	7	14	0x1ac821c	Assembly-CSharp其他
+1019	DummyMobileAdsClient	YandexMobileAds.Common	IEnumerator<object>	1	5	0x1ac8b60	Assembly-CSharp其他
+1020	DummyRewardedAdClient	YandexMobileAds.Common	IEnumerator<object>	8	16	0x1ac8e78	Assembly-CSharp其他
+1021	DummyRewardedAdLoaderClient	YandexMobileAds.Common	IEnumerator<object>	3	7	0x1ac996c	Assembly-CSharp其他
+1022	DummyScreenClient	YandexMobileAds.Common	IEnumerator<object>	1	2	0x1ac9f80	Assembly-CSharp其他
+1023	IAppOpenAdClient	YandexMobileAds.Common	1023	0	0		Assembly-CSharp其他
+1024	IAppOpenAdLoaderClient	YandexMobileAds.Common	1024	0	0		Assembly-CSharp其他
+1025	IAppStateObserverClient	YandexMobileAds.Common	1025	0	0		Assembly-CSharp其他
+1026	IBannerAdSizeClient	YandexMobileAds.Common	1026	0	0		Assembly-CSharp其他
+1027	IBannerClient	YandexMobileAds.Common	1027	0	0		Assembly-CSharp其他
+1028	IInterstitialAdLoaderClient	YandexMobileAds.Common	1028	0	0		Assembly-CSharp其他
+1029	IInterstitialClient	YandexMobileAds.Common	1029	0	0		Assembly-CSharp其他
+1030	IMobileAdsClient	YandexMobileAds.Common	1030	0	0		Assembly-CSharp其他
+1031	IRewardedAdClient	YandexMobileAds.Common	1031	0	0		Assembly-CSharp其他
+1032	IRewardedAdLoaderClient	YandexMobileAds.Common	1032	0	0		Assembly-CSharp其他
+1033	IScreenClient	YandexMobileAds.Common	1033	0	0		Assembly-CSharp其他
+1034	MainThreadDispatcher	YandexMobileAds.Common	MonoBehaviour	3	8	0x1aca054	Assembly-CSharp其他
+1035	AdError	YandexMobileAds.Base	1035	2	3	0x1aca774	Assembly-CSharp其他
+1036	AdFailedToLoadEventArgs	YandexMobileAds.Base	EventArgs	4	5	0x1aca7b4	Assembly-CSharp其他
+1037	AdFailureEventArgs	YandexMobileAds.Base	EventArgs	2	3	0x1aca82c	Assembly-CSharp其他
+1038	AdInfo	YandexMobileAds.Base	1038	8	10	0x1aca894	Assembly-CSharp其他
+1039	AdLoadingException	YandexMobileAds.Base	Exception	2	2	0x1aca940	Assembly-CSharp其他
+1040	AdPosition	YandexMobileAds.Base		11	0		Assembly-CSharp其他
+1041	AdRequest	YandexMobileAds.Base	1041	8	9	0x1aca9c4	Assembly-CSharp其他
+1042	AdRequestCreator	YandexMobileAds.Base	1042	3	2	0x1acaadc	Assembly-CSharp其他
+1043	AdRequestError	YandexMobileAds.Base	1043	4	5	0x1acac68	Assembly-CSharp其他
+1044	AdTargeting	YandexMobileAds.Base	1044	10	11	0x1acaccc	Assembly-CSharp其他
+1045	AdTheme	YandexMobileAds.Base		5	0		Assembly-CSharp其他
+1046	AppOpenAdLoadedEventArgs	YandexMobileAds.Base	EventArgs	2	3	0x1acae10	Assembly-CSharp其他
+1047	AppStateChangedEventArgs	YandexMobileAds.Base	EventArgs	2	3	0x1acae78	Assembly-CSharp其他
+1048	BannerAdSizeType	YandexMobileAds.Base		5	0		Assembly-CSharp其他
+1049	BannerAdSize	YandexMobileAds.Base	1049	6	11	0x1acaee0	Assembly-CSharp其他
+1050	Creative	YandexMobileAds.Base	1050	6	8	0x1acb1d4	Assembly-CSharp其他
+1051	Gender	YandexMobileAds.Base	1051	3	0		Assembly-CSharp其他
+1052	GenericEventArgs<T>	YandexMobileAds.Base	EventArgs	2	3		Assembly-CSharp其他
+1053	ImpressionData	YandexMobileAds.Base	EventArgs	1	1	0x1acb3f0	Assembly-CSharp其他
+1054	Location.Builder		1054	6	11	0x1acb4d0	Assembly-CSharp其他
+1055	Location	YandexMobileAds.Base	1055	6	7	0x1acb464	Assembly-CSharp其他
+1056	MobileAdsPackageInfo	YandexMobileAds.Base	1056	2	0		Assembly-CSharp其他
+1057	Reward	YandexMobileAds.Base	EventArgs	2	1	0x1acb578	Assembly-CSharp其他
+1058	InterstitialAdLoadedEventArgs	YandexMobileAds.Base	EventArgs	2	3	0x1acb5f4	Assembly-CSharp其他
+1059	RewardedAdLoadedEventArgs	YandexMobileAds.Base	EventArgs	2	3	0x1acb65c	Assembly-CSharp其他
+1060	TMP_DigitValidator	TMPro	TMP_InputValidator	0	2	0x1acb6c4	Assembly-CSharp其他
+1061	TMP_PhoneNumberValidator	TMPro	TMP_InputValidator	0	2	0x1acb764	Assembly-CSharp其他
+1062	TMP_TextEventHandler.CharacterSelectionEvent		UnityEvent<char,	0	1	0x1acc7c4	Assembly-CSharp其他
+1063	TMP_TextEventHandler.SpriteSelectionEvent		UnityEvent<char,	0	1	0x1acc80c	Assembly-CSharp其他
+1064	TMP_TextEventHandler.WordSelectionEvent		UnityEvent<string,	0	1	0x1acc854	Assembly-CSharp其他
+1065	TMP_TextEventHandler.LineSelectionEvent		UnityEvent<string,	0	1	0x1acc89c	Assembly-CSharp其他
+1066	TMP_TextEventHandler.LinkSelectionEvent		UnityEvent<string,	0	1	0x1acc8e4	Assembly-CSharp其他
+1067	TMP_TextEventHandler	TMPro	MonoBehaviour,	17	20	0x1acbccc	Assembly-CSharp其他
+1068	Benchmark01.<Start>d__10		IEnumerator<object>,	6	6	0x1acc998	Assembly-CSharp其他
+1069	Benchmark01	TMPro.Examples	MonoBehaviour	10	2	0x1acc92c	Assembly-CSharp其他
+1070	Benchmark01_UGUI.<Start>d__10		IEnumerator<object>,	6	6	0x1acd02c	Assembly-CSharp其他
+1071	Benchmark01_UGUI	TMPro.Examples	MonoBehaviour	10	2	0x1accfc0	Assembly-CSharp其他
+1072	Benchmark02	TMPro.Examples	MonoBehaviour	4	2	0x1acd54c	Assembly-CSharp其他
+1073	Benchmark03.BenchmarkType			7	0		Assembly-CSharp其他
+1074	Benchmark03	TMPro.Examples	MonoBehaviour	3	3	0x1acdb44	Assembly-CSharp其他
+1075	Benchmark04	TMPro.Examples	MonoBehaviour	5	2	0x1acdfac	Assembly-CSharp其他
+1076	CameraController.CameraModes			5	0		Assembly-CSharp其他
+1077	CameraController	TMPro.Examples	MonoBehaviour	25	5	0x1ace2c0	Assembly-CSharp其他
+1078	ObjectSpin.MotionType			5	0		Assembly-CSharp其他
+1079	ObjectSpin	TMPro.Examples	MonoBehaviour	11	3	0x1acf0e0	Assembly-CSharp其他
+1080	ShaderPropAnimator.<AnimateProperties>d__6		IEnumerator<object>,	5	6	0x1acf4ec	Assembly-CSharp其他
+1081	ShaderPropAnimator	TMPro.Examples	MonoBehaviour	4	4	0x1acf3e0	Assembly-CSharp其他
+1082	SimpleScript	TMPro.Examples	MonoBehaviour	3	3	0x1acf6c8	Assembly-CSharp其他
+1083	SkewTextExample.<WarpText>d__7		IEnumerator<object>,	8	6	0x1acf994	Assembly-CSharp其他
+1084	SkewTextExample	TMPro.Examples	MonoBehaviour	4	5	0x1acf820	Assembly-CSharp其他
+1085	TMP_ExampleScript_01.objectType			4	0		Assembly-CSharp其他
+1086	TMP_ExampleScript_01	TMPro.Examples	MonoBehaviour	5	3	0x1ad04cc	Assembly-CSharp其他
+1087	TMP_FrameRateCounter.FpsCounterAnchorPositions			6	0		Assembly-CSharp其他
+1088	TMP_FrameRateCounter	TMPro.Examples	MonoBehaviour	10	5	0x1ad0788	Assembly-CSharp其他
+1089	TMP_TextEventCheck	TMPro.Examples	MonoBehaviour	2	8	0x1ad0d6c	Assembly-CSharp其他
+1090	TMP_TextInfoDebugTool	TMPro.Examples	MonoBehaviour	0	1	0x1ad1c2c	Assembly-CSharp其他
+1091	TMP_TextSelector_A	TMPro.Examples	MonoBehaviour,	6	5	0x1ad1c34	Assembly-CSharp其他
+1092	TMP_TextSelector_B	TMPro.Examples	MonoBehaviour,	14	11	0x1ad2518	Assembly-CSharp其他
+1093	TMP_UiFrameRateCounter.FpsCounterAnchorPositions			6	0		Assembly-CSharp其他
+1094	TMP_UiFrameRateCounter	TMPro.Examples	MonoBehaviour	9	5	0x1ad403c	Assembly-CSharp其他
+1095	TMPro_InstructionOverlay.FpsCounterAnchorPositions			6	0		Assembly-CSharp其他
+1096	TMPro_InstructionOverlay	TMPro.Examples	MonoBehaviour	6	3	0x1ad4640	Assembly-CSharp其他
+1097	TeleType.<Start>d__4		IEnumerator<object>,	7	6	0x1ad4b1c	Assembly-CSharp其他
+1098	TeleType	TMPro.Examples	MonoBehaviour	3	3	0x1ad4a0c	Assembly-CSharp其他
+1099	TextConsoleSimulator.<RevealCharacters>d__7		IEnumerator<object>,	9	6	0x1ad5138	Assembly-CSharp其他
+1100	TextConsoleSimulator.<RevealWords>d__8		IEnumerator<object>,	9	6	0x1ad51cc	Assembly-CSharp其他
+1101	TextConsoleSimulator	TMPro.Examples	MonoBehaviour	2	8	0x1ad4e78	Assembly-CSharp其他
+1102	TextMeshProFloatingText.<DisplayTextMeshFloatingText>d__16		IEnumerator<object>,	12	6	0x1ad5c14	Assembly-CSharp其他
+1103	TextMeshProFloatingText.<DisplayTextMeshProFloatingText>d__15		IEnumerator<object>,	12	6	0x1ad5bec	Assembly-CSharp其他
+1104	TextMeshProFloatingText	TMPro.Examples	MonoBehaviour	13	6	0x1ad5614	Assembly-CSharp其他
+1105	TextMeshSpawner	TMPro.Examples	MonoBehaviour	4	3	0x1ad6b74	Assembly-CSharp其他
+1106	VertexColorCycler.<AnimateVertexColors>d__3		IEnumerator<object>,	7	6	0x1ad6f9c	Assembly-CSharp其他
+1107	VertexColorCycler	TMPro.Examples	MonoBehaviour	1	4	0x1ad6eb8	Assembly-CSharp其他
+1108	VertexJitter.VertexAnim		1108	4	0		Assembly-CSharp其他
+1109	VertexJitter.<AnimateVertexColors>d__11		IEnumerator<object>,	9	6	0x1ad75d0	Assembly-CSharp其他
+1110	VertexJitter	TMPro.Examples	MonoBehaviour	5	7	0x1ad72d0	Assembly-CSharp其他
+1111	VertexShakeA.<AnimateVertexColors>d__11		IEnumerator<object>,	7	6	0x1ad820c	Assembly-CSharp其他
+1112	VertexShakeA	TMPro.Examples	MonoBehaviour	6	7	0x1ad7f1c	Assembly-CSharp其他
+1113	VertexShakeB.<AnimateVertexColors>d__10		IEnumerator<object>,	7	6	0x1ad8f84	Assembly-CSharp其他
+1114	VertexShakeB	TMPro.Examples	MonoBehaviour	5	7	0x1ad8c94	Assembly-CSharp其他
+1115	VertexZoom.<>c__DisplayClass10_0		1115	2	2	0x1ada264	Assembly-CSharp其他
+1116	VertexZoom.<AnimateVertexColors>d__10		IEnumerator<object>,	9	6	0x1ada224	Assembly-CSharp其他
+1117	VertexZoom	TMPro.Examples	MonoBehaviour	5	7	0x1ad9f24	Assembly-CSharp其他
+1118	WarpTextExample.<WarpText>d__8		IEnumerator<object>,	7	6	0x1adb108	Assembly-CSharp其他
+1119	WarpTextExample	TMPro.Examples	MonoBehaviour	5	5	0x1adaf94	Assembly-CSharp其他
+1120	MonoBehaviour	Photon	MonoBehaviour	2	2	0x1adbbb4	Assembly-CSharp其他
+1121	PunBehaviour	Photon	MonoBehaviour,	0	30	0x1adbc48	Assembly-CSharp其他
+1122	ChannelCreationOptions	Photon.Chat	1122	5	6	0x1adbcc4	Assembly-CSharp其他
+1123	ChannelWellKnownProperties	Photon.Chat	1123	2	1	0x1adbd54	Assembly-CSharp其他
+1124	ChatChannel	Photon.Chat	1124	15	18	0x1adbd5c	Assembly-CSharp其他
+1125	ChatClient	Photon.Chat	IEnumerator<object>	38	72	0x1adc8a0	Assembly-CSharp其他
+1126	ChatDisconnectCause	Photon.Chat		13	0		Assembly-CSharp其他
+1127	ChatEventCode	Photon.Chat	1127	9	1	0x1ae1e34	Assembly-CSharp其他
+1128	ChatOperationCode	Photon.Chat	1128	9	1	0x1ae1e3c	Assembly-CSharp其他
+1129	ChatParameterCode	Photon.Chat	1129	19	1	0x1ae1e44	Assembly-CSharp其他
+1130	ChatPeer	Photon.Chat	PhotonPeer	5	8	0x1add088	Assembly-CSharp其他
+1131	CustomAuthenticationType	Photon.Chat		10	0		Assembly-CSharp其他
+1132	AuthenticationValues	Photon.Chat	1132	10	16	0x1ae22d4	Assembly-CSharp其他
+1133	ParameterCode	Photon.Chat	1133	9	1	0x1ae2630	Assembly-CSharp其他
+1134	ErrorCode	Photon.Chat	1134	15	1	0x1ae2638	Assembly-CSharp其他
+1135	ChatState	Photon.Chat		14	0		Assembly-CSharp其他
+1136	ChatUserStatus	Photon.Chat	1136	8	0		Assembly-CSharp其他
+1137	IChatClientListener	Photon.Chat	1137	0	0		Assembly-CSharp其他
+1138	PhotonPing	Photon.Realtime	IEnumerator<object>	6	5	0x1ae2640	Assembly-CSharp其他
+1139	PingMono	Photon.Realtime	PhotonPing	1	4	0x1ae27e4	Assembly-CSharp其他
+1140	PlayerRoomIndexing.RoomIndexingChanged		MulticastDelegate	0	4	0x1ae3d00	Assembly-CSharp其他
+1141	PlayerRoomIndexing	ExitGames.UtilityScripts	PunBehaviour	9	14	0x1ae2c40	Assembly-CSharp其他
+1142	PlayerRoomIndexingExtensions	ExitGames.UtilityScripts	1142	0	1	0x1ae3dd8	Assembly-CSharp其他
+1143	ButtonInsideScrollList	ExitGames.UtilityScripts	MonoBehaviour,	1	4	0x1ae3ed4	Assembly-CSharp其他
+1144	TextButtonTransition	ExitGames.UtilityScripts	MonoBehaviour,	3	4	0x1ae4070	Assembly-CSharp其他
+1145	TextToggleIsOnTransition	ExitGames.UtilityScripts	MonoBehaviour,	7	6	0x1ae413c	Assembly-CSharp其他
+1146	TimeKeeper	ExitGames.Client.DemoParticle	1146	7	8	0x1ae4448	Assembly-CSharp其他
+1147	GizmoType	ExitGames.Client.GUI		6	0		Assembly-CSharp其他
+1148	GizmoTypeDrawer	ExitGames.Client.GUI	1148	0	2	0x1ae451c	Assembly-CSharp其他
+1149	SC_UI_Edge_Fade	SF3	BaseMeshEffect	10	5	0x1ae46a8	06_其他游戏类
+1150	MeshPaint.Detail		1150	6	7	0x1ae4f9c	Assembly-CSharp其他
+1151	MeshPaint	MeshPainter	MonoBehaviour	0	1	0x1ae4f94	Assembly-CSharp其他
+1152	UndoManager.State		1152	1	3	0x1ae53b4	Assembly-CSharp其他
+1153	UndoManager	MeshPainter	IEnumerator<object>	8	12	0x1ae4fd4	Assembly-CSharp其他
+1154	ClassObjects	FSG.MeshAnimator	1154	1	1	0x1ae5658	06_其他游戏类
+1155	CrowdSpawner	FSG.MeshAnimator	MonoBehaviour	21	7	0x1ae5660	Assembly-CSharp其他
+1156	AnimatorStateMachine	FSG.MeshAnimator	MonoBehaviour	3	3	0x1ae6af4	Assembly-CSharp其他
+1157	PerformanceTester	FSG.MeshAnimator	MonoBehaviour	9	5	0x1ae6d94	Assembly-CSharp其他
+1158	IMeshAnimation	FSG.MeshAnimator	1158	0	0		Assembly-CSharp其他
+1159	IMeshAnimator	FSG.MeshAnimator	1159	0	0		Assembly-CSharp其他
+1160	MecanimMeshAnimatorController	FSG.MeshAnimator	MonoBehaviour	4	3	0x1ae7948	Assembly-CSharp其他
+1161	ExposedTransformCrossfade.LerpMatrix4x4Job		IEnumerator<object>	4	1	0x1ae8424	Assembly-CSharp其他
+1162	ExposedTransformCrossfade	FSG.MeshAnimator	1162	12	3	0x1ae7d68	Assembly-CSharp其他
+1163	MeshAnimationBase	FSG.MeshAnimator	ScriptableObject,	22	17	0x1ae8800	Assembly-CSharp其他
+1164	MeshAnimationEvent.Mode			5	0		Assembly-CSharp其他
+1165	MeshAnimationEvent	FSG.MeshAnimator	1165	6	2	0x1ae8920	Assembly-CSharp其他
+1166	MeshAnimatorBase.MeshAnimatorLODLevel		1166	4	0		Assembly-CSharp其他
+1167	MeshAnimatorBase	FSG.MeshAnimator	MonoBehaviour,	44	42	0x1ae8d94	Assembly-CSharp其他
+1168	MeshAnimatorManager.<UnscaledUpdate>d__13		IEnumerator<object>,	5	6	0x1aec7dc	Assembly-CSharp其他
+1169	MeshAnimatorManager	FSG.MeshAnimator	MonoBehaviour	7	12	0x1aebd24	Assembly-CSharp其他
+1170	MeshFrameDataBase	FSG.MeshAnimator	1170	3	1	0x1aec918	Assembly-CSharp其他
+1171	MeshNormalMode	FSG.MeshAnimator		5	0		Assembly-CSharp其他
+1172	RootMotionMode	FSG.MeshAnimator		5	0		Assembly-CSharp其他
+1173	AllocatedArray<T>	FSG.MeshAnimator	1173	2	4		Assembly-CSharp其他
+1174	AllocatedArray	FSG.MeshAnimator	1174	0	2		Assembly-CSharp其他
+1175	Comparers.StringComparer		IEnumerator<object>	0	3	0x1aecac4	Assembly-CSharp其他
+1176	Comparers.FloatComparer		IEnumerator<object>	0	3	0x1aecaf4	Assembly-CSharp其他
+1177	Comparers.IntComparer		IEnumerator<object>	0	3	0x1aecb1c	Assembly-CSharp其他
+1178	Comparers.ByteComparer		IEnumerator<object>	0	3	0x1aecb44	Assembly-CSharp其他
+1179	Comparers.BoolComparer		IEnumerator<object>	0	3	0x1aecb70	Assembly-CSharp其他
+1180	Comparers.FuncEqualityComparer<T>		EqualityComparer<T>	2	3		Assembly-CSharp其他
+1181	Comparers.<>c__10<T>		1181	2	3		Assembly-CSharp其他
+1182	Comparers	FSG.MeshAnimator	1182	5	2	0x1aec920	Assembly-CSharp其他
+1183	GenericObjectPool<T>	FSG.MeshAnimator	1183	2	5		Assembly-CSharp其他
+1184	MatrixUtils	FSG.MeshAnimator	1184	0	4	0x1aecbb4	Assembly-CSharp其他
+1185	PooledDictionary<T,	FSG.MeshAnimator	Dictionary<T,	5	11		Assembly-CSharp其他
+1186	SnapshotMeshAnimation.VertexEntry		1186	5	5	0x1aefc04	Assembly-CSharp其他
+1187	SnapshotMeshAnimation.<>c		1187	1	4	0x1aefc1c	Assembly-CSharp其他
+1188	SnapshotMeshAnimation.<>c__DisplayClass32_0		1188	2	2	0x1aef79c	Assembly-CSharp其他
+1189	SnapshotMeshAnimation	FSG.MeshAnimator.Snapshot	MeshAnimationBase	17	19	0x1aeceac	Assembly-CSharp其他
+1190	SnapshotMeshAnimator.LerpVector3Job		IEnumerator<object>	4	1	0x1af1cf8	Assembly-CSharp其他
+1191	SnapshotMeshAnimator.CalculateBoundsJob		IEnumerator<object>	2	1	0x1af1d6c	Assembly-CSharp其他
+1192	SnapshotMeshAnimator.CrossfadeJobData		1192	14	3	0x1af0c38	Assembly-CSharp其他
+1193	SnapshotMeshAnimator	FSG.MeshAnimator.Snapshot	MeshAnimatorBase	17	15	0x1aefdd0	Assembly-CSharp其他
+1194	SnapshotMeshFrameData	FSG.MeshAnimator.Snapshot	MeshFrameDataBase	3	5	0x1af21f8	Assembly-CSharp其他
+1195	MeshTriangleData	FSG.MeshAnimator.Snapshot	1195	2	1	0x1af2344	Assembly-CSharp其他
+1196	DeltaCompressedFrameData	FSG.MeshAnimator.Snapshot	1196	13	4	0x1aecf80	Assembly-CSharp其他
+1197	ShaderMeshAnimation	FSG.MeshAnimator.ShaderAnimated	MeshAnimationBase	7	10	0x1af2df0	Assembly-CSharp其他
+1198	ShaderMeshAnimator	FSG.MeshAnimator.ShaderAnimated	MeshAnimatorBase	26	29	0x1af2f30	Assembly-CSharp其他
+1199	BetterLightScript	ArchanorAssets	MonoBehaviour	4	3	0x1af4f88	Assembly-CSharp其他
+1200	loopScript.<EffectLoop>d__4		IEnumerator<object>,	6	6	0x1af52bc	Assembly-CSharp其他
+1201	loopScript	ArchanorAssets	MonoBehaviour	2	4	0x1af5200	Assembly-CSharp其他
+1202	sc_oil_pot_animator	SF	MonoBehaviour	1	4	0x1af5508	06_其他游戏类
+1203	sc_siege	SF	MonoBehaviour	4	1	0x1af56a4	04_战斗攻城
+1204	sc_siege_move.ClassSounds		1204	5	1	0x1af68f4	04_战斗攻城
+1205	sc_siege_move.ClassEffects		1205	1	1	0x1af68fc	04_战斗攻城
+1206	sc_siege_move.ClassPlatform		1206	6	1	0x1af6904	04_战斗攻城
+1207	sc_siege_move.ClassPlatformHit		1207	2	1	0x1af690c	04_战斗攻城
+1208	sc_siege_move.EnumCondition			4	0		04_战斗攻城
+1209	sc_siege_move.EnumPlatformOpenType			4	0		04_战斗攻城
+1210	sc_siege_move.EnumPlatformOpenCondition			5	0		04_战斗攻城
+1211	sc_siege_move	SF	sc_siege	18	15	0x1af56b4	04_战斗攻城
+1212	sc_siege_ship	SF	sc_siege_move	0	1	0x1af6914	04_战斗攻城
+1213	sc_terrain_matrix.ClassMatrixByte		1213	1	1	0x1af69f8	06_其他游戏类
+1214	sc_terrain_matrix.ClassMatrixTexture		1214	1	1	0x1af69f0	06_其他游戏类
+1215	sc_terrain_matrix	SF	MonoBehaviour	1	2	0x1af692c	06_其他游戏类
+1216	sf_shadow_sample	SF	MonoBehaviour	3	1	0x1af6a00	06_其他游戏类
+1217	sf_terrain_object	SF	MonoBehaviour	1	1	0x1af6a10	06_其他游戏类
+1218	ClassTerrainShadow	SF	1218	6	1	0x1af6a18	06_其他游戏类
+1219	sf_terrain_object_info	SF	MonoBehaviour	1	1	0x1af6a7c	06_其他游戏类
+1220	ClassTerrainObject	SF	1220	2	1	0x1af6a84	06_其他游戏类
+1221	sf_terrain_objects	SF	MonoBehaviour	5	1	0x1af6a8c	06_其他游戏类
+1222	ui_server_element	SF	MonoBehaviour	14	4	0x1af6a94	06_其他游戏类
+1223	gwnui_language_element.ClassLanguageElement		1223	4	1	0x1af6f90	Assembly-CSharp其他
+1224	gwnui_language_element	SF	MonoBehaviour	6	5	0x1af6d38	Assembly-CSharp其他
+1225	wn_create_game	SF	sc_window	9	4	0x1af6f98	06_其他游戏类
+1226	wn_global_game_mods	SF	sc_window	0	2	0x1af7b10	05_势力经济经营
+1227	wn_global_mods	SF	sc_window	0	1	0x1af7ba8	06_其他游戏类
+1228	wn_loading_battle	SF	sc_window	15	2	0x1af7bb0	04_战斗攻城
+1229	wn_online.ClassCreateGame		1229	3	1	0x1af98a4	01_联机网络
+1230	wn_online.ClassPassword		1230	2	1	0x1af98ac	01_联机网络
+1231	wn_online	SF	sc_window	11	17	0x1af8384	01_联机网络
+1232	sf_test_controller	SF	MonoBehaviour	2	6	0x1af98b4	06_其他游戏类
+1233	sc_input_area	SF	MonoBehaviour,	12	11	0x1af9b64	06_其他游戏类
+1234	SC_Arabic_Shaper	SF	1234	21	18	0x1af9ed8	06_其他游戏类
+1235	SC_Illustration_Image	SF	MonoBehaviour	2	3	0x1afb538	06_其他游戏类
+1236	SC_UI_Attribute	SF	MonoBehaviour	2	6	0x1afb660	05_势力经济经营
+1237	SC_UI_Button	SF	SC_UI_Element	5	7	0x1afb980	06_其他游戏类
+1238	SC_UI_Button_Sound	SF	MonoBehaviour	7	12	0x1afbe20	06_其他游戏类
+1239	SC_UI_Damage_Feed.Entry		1239	3	1	0x1afcb7c	04_战斗攻城
+1240	SC_UI_Damage_Feed	SF	MonoBehaviour	11	6	0x1afc340	04_战斗攻城
+1241	SC_UI_Damage_Popup	SF	MonoBehaviour	4	4	0x1afc67c	04_战斗攻城
+1242	SC_UI_Element	SF	MonoBehaviour	8	12	0x1afce4c	06_其他游戏类
+1243	SC_UI_Equipment.Slot		1243	2	1	0x1afdc64	03_人物装备兵种
+1244	SC_UI_Equipment	SF	MonoBehaviour	8	15	0x1afcfc8	03_人物装备兵种
+1245	SC_UI_Flag	SF	MonoBehaviour	9	7	0x1afdc6c	06_其他游戏类
+1246	SC_UI_Inventory	SF	MonoBehaviour	16	20	0x1afe054	03_人物装备兵种
+1247	SC_UI_Inventory_Item	SF	MonoBehaviour	25	22	0x1afd314	03_人物装备兵种
+1248	SC_UI_Inventory_Item_Info	SF	MonoBehaviour	15	6	0x1b10d44	03_人物装备兵种
+1249	SC_UI_Item_View	SF	MonoBehaviour	9	15	0x1b117f4	06_其他游戏类
+1250	SC_UI_List_Element	SF	MonoBehaviour	15	20	0x1b1210c	06_其他游戏类
+1251	SC_UI_Money_Add.<HideAfterDelay>d__17		IEnumerator<object>,	5	6	0x1b12f6c	06_其他游戏类
+1252	SC_UI_Money_Add	SF	MonoBehaviour	10	10	0x1b12988	06_其他游戏类
+1253	SC_UI_Player_Element	SF	MonoBehaviour	10	11	0x1b130c4	06_其他游戏类
+1254	SC_UI_Profit_Entry	SF	MonoBehaviour	11	2	0x1b136b4	05_势力经济经营
+1255	SC_UI_Recruitment_Option	SF	MonoBehaviour	5	4	0x1b139cc	03_人物装备兵种
+1256	SC_UI_Rtl_Text	SF	BaseMeshEffect	27	21	0x1b13bb0	06_其他游戏类
+1257	SC_UI_Rtl_Text_Manager	SF	1257	3	5	0x1b16e08	06_其他游戏类
+1258	SC_UI_Save_Indicator	SF	MonoBehaviour	4	8	0x1b17488	02_存档设置
+1259	SC_UI_Spirit_Option	SF	MonoBehaviour	8	4	0x1b179dc	06_其他游戏类
+1260	SC_UI_Squad_Status	SF	MonoBehaviour	5	2	0x1b17c90	06_其他游戏类
+1261	SC_UI_Tabs.Tab		1261	2	1	0x1b189f0	06_其他游戏类
+1262	SC_UI_Tabs.Binding		1262	2	1	0x1b18840	06_其他游戏类
+1263	SC_UI_Tabs.<>c__DisplayClass20_0		1263	2	2	0x1b18748	06_其他游戏类
+1264	SC_UI_Tabs	SF	MonoBehaviour	10	15	0x1b17de8	06_其他游戏类
+1265	SC_UI_Weapon_List.<>c__DisplayClass16_0		1265	2	2	0x1b196cc	06_其他游戏类
+1266	SC_UI_Weapon_List	SF	MonoBehaviour	13	9	0x1b18a14	06_其他游戏类
+1267	ui_army_element	SF	MonoBehaviour	14	13	0x1b198b8	06_其他游戏类
+1268	ui_army_lord_element.OnButtonClick		MulticastDelegate	0	4	0x1b1a520	06_其他游戏类
+1269	ui_army_lord_element	SF	MonoBehaviour	13	11	0x1b1a628	06_其他游戏类
+1270	ui_bar	SF	MonoBehaviour	5	5	0x1b1aa68	06_其他游戏类
+1271	ui_body_screen_elements	SF	MonoBehaviour	0	2	0x1b1adbc	03_人物装备兵种
+1272	ui_button	SF	ui_element	0	1	0x1b1ae48	06_其他游戏类
+1273	ui_button_settings.<SetButton>d__1		IEnumerator<object>,	5	6	0x1b1af20	02_存档设置
+1274	ui_button_settings	SF	MonoBehaviour	0	3	0x1b1ae68	02_存档设置
+1275	ui_edit_element	SF	MonoBehaviour	9	3	0x1b1b168	06_其他游戏类
+1276	ui_element	SF	MonoBehaviour	8	19	0x1b1b37c	06_其他游戏类
+1277	ui_element_functions	SF	MonoBehaviour	2	5	0x1b1bba0	06_其他游戏类
+1278	ui_global_map_icon	SF	ui_element	2	3	0x1b1bcd0	05_势力经济经营
+1279	ui_global_map_name	SF	MonoBehaviour	4	3	0x1b1bcf4	05_势力经济经营
+1280	ui_grid_layout_cell_size.Axis			5	0		06_其他游戏类
+1281	ui_grid_layout_cell_size.RatioMode			4	0		06_其他游戏类
+1282	ui_grid_layout_cell_size	SF	MonoBehaviour	7	7	0x1b1be50	06_其他游戏类
+1283	ui_language_element.ClassLanguageElement		1283	4	1	0x1b1c7f0	06_其他游戏类
+1284	ui_language_element	SF	MonoBehaviour	7	4	0x1b1c4ec	06_其他游戏类
+1285	ui_list.<>c__DisplayClass7_0		1285	4	2	0x1b1ca38	06_其他游戏类
+1286	ui_list.<IEnumeratorForceRebuildLayoutImmediate>d__12		IEnumerator<object>,	5	6	0x1b1d01c	06_其他游戏类
+1287	ui_list	SF	MonoBehaviour	6	10	0x1b1c7f8	06_其他游戏类
+1288	ui_list_element	SF	ui_element	0	1	0x1b1d35c	06_其他游戏类
+1289	ui_money_element	SF	MonoBehaviour	1	2	0x1b1d36c	06_其他游戏类
+1290	ui_unit	SF	ui_element	3	4	0x1b1d44c	06_其他游戏类
+1291	ui_windows.ClassWindow		1291	4	1	0x1b1d9b0	06_其他游戏类
+1292	ui_windows	SF	MonoBehaviour	3	3	0x1b1d854	06_其他游戏类
+1293	SC_Start_Game	SF	1293	0	2	0x1b1d9b8	06_其他游戏类
+1294	SC_Window_Advisor	SF	sc_window	18	18	0x1b1e780	06_其他游戏类
+1295	SC_Window_Arena	SF	sc_window	9	6	0x1b20620	06_其他游戏类
+1296	SC_Window_Armor_Preview	SF	sc_window	5	11	0x1b20d68	03_人物装备兵种
+1297	SC_Window_Auto_Fight.SidePanel		1297	9	1	0x1b24090	04_战斗攻城
+1298	SC_Window_Auto_Fight	SF	sc_window	18	26	0x1b215ec	04_战斗攻城
+1299	SC_Window_Battle_Equipments	SF	sc_window	17	16	0x1b24174	03_人物装备兵种
+1300	SC_Window_Battle_Losses.SidePanel		1300	6	1	0x1b26a5c	04_战斗攻城
+1301	SC_Window_Battle_Losses	SF	sc_window	8	11	0x1b258c8	04_战斗攻城
+1302	SC_Window_Battle_Units.<>c__DisplayClass20_0		1302	2	2	0x1b28614	04_战斗攻城
+1303	SC_Window_Battle_Units.<>c__DisplayClass25_0		1303	2	2	0x1b28950	04_战斗攻城
+1304	SC_Window_Battle_Units	SF	sc_window	15	17	0x1b26b40	04_战斗攻城
+1305	SC_Window_Business_Slots	SF	sc_window	2	7	0x1b28b8c	05_势力经济经营
+1306	SC_Window_Character_Appearance.<>c__DisplayClass34_0		1306	2	1	0x1b2a61c	03_人物装备兵种
+1307	SC_Window_Character_Appearance.<>c__DisplayClass34_1		1307	2	2	0x1b2a624	03_人物装备兵种
+1308	SC_Window_Character_Appearance	SF	sc_window	18	27	0x1b29124	03_人物装备兵种
+1309	SC_Window_Chat	SF	sc_window	11	7	0x1b2a8d4	06_其他游戏类
+1310	SC_Window_Control	SF	sc_window	6	14	0x1b2afac	06_其他游戏类
+1311	SC_Window_Countrry_States.<>c__DisplayClass17_0		1311	2	2	0x1b2c294	05_势力经济经营
+1312	SC_Window_Countrry_States	SF	sc_window	17	10	0x1b2bc20	05_势力经济经营
+1313	SC_Window_Country_Relations.<>c__DisplayClass15_0		1313	2	2	0x1b2d6d8	05_势力经济经营
+1314	SC_Window_Country_Relations	SF	sc_window	15	9	0x1b2d074	05_势力经济经营
+1315	SC_Window_Create_Soldiers.<>c__DisplayClass28_0		1315	2	2	0x1b2eef0	06_其他游戏类
+1316	SC_Window_Create_Soldiers	SF	sc_window	22	14	0x1b2e50c	06_其他游戏类
+1317	SC_Window_Create_Soldiers_Edit.<>c		1317	2	3	0x1b314b0	06_其他游戏类
+1318	SC_Window_Create_Soldiers_Edit	SF	sc_window	26	28	0x1b2f4f0	06_其他游戏类
+1319	SC_Window_Custom_Business.ItemGrid		1319	5	1	0x1b35600	05_势力经济经营
+1320	SC_Window_Custom_Business.<>c__DisplayClass57_0		1320	3	2	0x1b34724	05_势力经济经营
+1321	SC_Window_Custom_Business.<>c__DisplayClass58_0		1321	1	2	0x1b34958	05_势力经济经营
+1322	SC_Window_Custom_Business.<>c__DisplayClass59_0		1322	1	2	0x1b34c18	05_势力经济经营
+1323	SC_Window_Custom_Business.<>c__DisplayClass71_0		1323	1	1	0x1b354c4	05_势力经济经营
+1324	SC_Window_Custom_Business.<>c__DisplayClass71_1		1324	2	2	0x1b354cc	05_势力经济经营
+1325	SC_Window_Custom_Business.<>c__DisplayClass81_0		1325	1	2	0x1b354d4	05_势力经济经营
+1326	SC_Window_Custom_Business	SF	sc_window	48	42	0x1b3155c	05_势力经济经营
+1327	SC_Window_Dead_Animals	SF	sc_window	6	4	0x1b35780	06_其他游戏类
+1328	SC_Window_Dead_Soldiers	SF	sc_window	6	3	0x1b35e4c	06_其他游戏类
+1329	SC_Window_Deserters	SF	sc_window	6	2	0x1b364e4	06_其他游戏类
+1330	SC_Window_Exchange_Units.ExchangeMode			4	0		05_势力经济经营
+1331	SC_Window_Exchange_Units.SquadPanel		1331	10	1	0x1b391a0	05_势力经济经营
+1332	SC_Window_Exchange_Units.<>c__DisplayClass27_0		1332	2	1	0x1b39228	05_势力经济经营
+1333	SC_Window_Exchange_Units.<>c__DisplayClass27_1		1333	2	2	0x1b39230	05_势力经济经营
+1334	SC_Window_Exchange_Units	SF	sc_window	13	28	0x1b36afc	05_势力经济经营
+1335	SC_Window_Flags	SF	sc_window	20	13	0x1b39268	06_其他游戏类
+1336	SC_Window_Fort_Control.Upgrade		1336	3	1	0x1b3b790	05_势力经济经营
+1337	SC_Window_Fort_Control.UpgradeList		1337	1	1	0x1b3b798	05_势力经济经营
+1338	SC_Window_Fort_Control.FortLayout		1338	4	1	0x1b3b7a0	05_势力经济经营
+1339	SC_Window_Fort_Control.<>c__DisplayClass28_0		1339	2	2	0x1b3b6f4	05_势力经济经营
+1340	SC_Window_Fort_Control	SF	sc_window	18	17	0x1b3a524	05_势力经济经营
+1341	SC_Window_Game_Map.<>c__DisplayClass16_0		1341	2	2	0x1b3c450	06_其他游戏类
+1342	SC_Window_Game_Map	SF	sc_window	11	10	0x1b3b7c4	06_其他游戏类
+1343	SC_Window_Game_Menu	SF	sc_window	1	7	0x1b3c564	06_其他游戏类
+1344	SC_Window_Game_Mod.<>c__DisplayClass17_0		1344	2	2	0x1b3d824	06_其他游戏类
+1345	SC_Window_Game_Mod	SF	sc_window	11	11	0x1b3ca4c	06_其他游戏类
+1346	SC_Window_Global_Mods	SF	sc_window	1	7	0x1b3d938	06_其他游戏类
+1347	SC_Window_Impose_Tribute.<>c__DisplayClass22_0		1347	2	2	0x1b3e638	05_势力经济经营
+1348	SC_Window_Impose_Tribute	SF	sc_window	22	10	0x1b3dd20	05_势力经济经营
+1349	SC_Window_Improve_Relations.<>c__DisplayClass22_0		1349	2	2	0x1b3fcf0	05_势力经济经营
+1350	SC_Window_Improve_Relations	SF	sc_window	22	7	0x1b3f63c	05_势力经济经营
+1351	SC_Window_Inventory	SF	sc_window	21	24	0x1b409c4	03_人物装备兵种
+1352	SC_Window_Loot	SF	sc_window	20	22	0x1b4272c	05_势力经济经营
+1353	SC_Window_Market.ModeSettings		1353	3	1	0x1b47520	02_存档设置
+1354	SC_Window_Market.MarketMode			4	0		05_势力经济经营
+1355	SC_Window_Market.<>c		1355	4	5	0x1b47530	05_势力经济经营
+1356	SC_Window_Market	SF	sc_window	50	35	0x1b43e70	05_势力经济经营
+1357	SC_Window_Market_Products	SF	sc_window	5	8	0x1b475ec	05_势力经济经营
+1358	SC_Window_Online_Vote	SF	sc_window	3	4	0x1b4820c	01_联机网络
+1359	SC_Window_Player_Stats	SF	sc_window	7	3	0x1b4881c	06_其他游戏类
+1360	SC_Window_Profit	SF	sc_window	7	7	0x1b48c8c	05_势力经济经营
+1361	SC_Window_Ready_Business	SF	sc_window	10	8	0x1b495ac	05_势力经济经营
+1362	SC_Window_Settlement_Conquered	SF	sc_window	9	7	0x1b4a018	06_其他游戏类
+1363	SC_Window_Squad_Control.<>c__DisplayClass14_0		1363	2	2	0x1b4b474	06_其他游戏类
+1364	SC_Window_Squad_Control.<>c__DisplayClass14_1		1364	2	2	0x1b4b47c	06_其他游戏类
+1365	SC_Window_Squad_Control.<>c__DisplayClass14_2		1365	2	2	0x1b4b484	06_其他游戏类
+1366	SC_Window_Squad_Control.<>c__DisplayClass14_3		1366	2	2	0x1b4b48c	06_其他游戏类
+1367	SC_Window_Squad_Control	SF	sc_window	14	13	0x1b4ad9c	06_其他游戏类
+1368	SC_Window_Squad_Info	SF	sc_window	4	4	0x1b4c07c	06_其他游戏类
+1369	SC_Window_Start_Menu.<>c__DisplayClass49_0		1369	2	2	0x1b4da9c	06_其他游戏类
+1370	SC_Window_Start_Menu.<>c__DisplayClass52_0		1370	2	2	0x1b4dc44	06_其他游戏类
+1371	SC_Window_Start_Menu	SF	sc_window	40	18	0x1b4c460	06_其他游戏类
+1372	SC_Window_Up_Spirit.SpiritOption		1372	3	1	0x1b4e5e0	06_其他游戏类
+1373	SC_Window_Up_Spirit	SF	sc_window	8	7	0x1b4de90	06_其他游戏类
+1374	SC_Window_War_And_Peace.<>c__DisplayClass16_0		1374	2	2	0x1b4ed38	05_势力经济经营
+1375	SC_Window_War_And_Peace	SF	sc_window	16	10	0x1b4e5f0	05_势力经济经营
+1376	SC_Window_War_And_Peace_Confirm	SF	sc_window	27	13	0x1b4f76c	05_势力经济经营
+1377	SC_Window_Winner	SF	sc_window	12	8	0x1b51034	06_其他游戏类
+1378	sc_windows	SF	MonoBehaviour	0	1	0x1b51bb0	06_其他游戏类
+1379	wn_army_controll.ClassWindow		1379	6	1	0x1b5370c	03_人物装备兵种
+1380	wn_army_controll.EnumWindow			4	0		03_人物装备兵种
+1381	wn_army_controll	SF	sc_window	15	30	0x1b51bb8	03_人物装备兵种
+1382	wn_fight_settings	SF	sc_window	15	5	0x1b53714	02_存档设置
+1383	wn_global_build.<>c__DisplayClass19_0		1383	2	2	0x1b54ee0	05_势力经济经营
+1384	wn_global_build	SF	sc_window	18	17	0x1b545ec	05_势力经济经营
+1385	wn_global_fight	SF	sc_window	6	7	0x1b55854	04_战斗攻城
+1386	wn_global_map.ClassMod		1386	7	1	0x1b579c8	05_势力经济经营
+1387	wn_global_map.EnumMod			8	0		05_势力经济经营
+1388	wn_global_map.EnumButton			4	0		05_势力经济经营
+1389	wn_global_map.<>c__DisplayClass27_0		1389	1	2	0x1b57588	05_势力经济经营
+1390	wn_global_map.<>c__DisplayClass31_0		1390	1	2	0x1b57668	05_势力经济经营
+1391	wn_global_map	SF	sc_window	20	17	0x1b561e4	05_势力经济经营
+1392	wn_global_menu	SF	sc_window	0	1	0x1b57a28	06_其他游戏类
+1393	wn_global_units_info	SF	sc_window	3	6	0x1b57a30	05_势力经济经营
+1394	wn_info.ButtonCaptions		1394	3	1	0x1b58690	06_其他游戏类
+1395	wn_info	SF	sc_window	8	8	0x1b57e70	06_其他游戏类
+1396	wn_many_units	SF	sc_window	2	6	0x1b58698	06_其他游戏类
+1397	wn_squad_menu	SF	sc_window	1	5	0x1b589a8	06_其他游戏类
+1398	wn_squad_units	SF	sc_window	19	27	0x1b5a160	06_其他游戏类
+1399	ClassInts	SF	1399	1	1	0x1b5c660	06_其他游戏类
+1400	ClassIntList	SF	1400	1	1	0x1b5c668	06_其他游戏类
+1401	ClassIntsArray	SF	1401	1	1	0x1b5c6f0	06_其他游戏类
+1402	ClassBoolList	SF	1402	1	1	0x1b5c6f8	06_其他游戏类
+1403	ClassRenderersArray	SF	1403	1	1	0x1b5c780	06_其他游戏类
+1404	ClassMeshFiltersArray	SF	1404	1	1	0x1b5c808	06_其他游戏类
+1405	ClassRay	SF	1405	2	1	0x1b5c890	06_其他游戏类
+1406	EnumGlobalUnitTitle	SF		5	0		06_其他游戏类
+1407	Classes	SF	MonoBehaviour	0	1	0x1b5c898	06_其他游戏类
+1408	EnumColor	SF		5	0		06_其他游戏类
+1409	EnumCheckText	SF		5	0		06_其他游戏类
+1410	Functions.InputCustom		1410	0	5	0x1b5ed70	Assembly-CSharp其他
+1411	Functions	SF	MonoBehaviour	0	27	0x1b5c8a0	Assembly-CSharp其他
+1412	sc_global_map.<>c		1412	2	3	0x1b62284	05_势力经济经营
+1413	sc_global_map	SF	MonoBehaviour	36	33	0x1b5f14c	05_势力经济经营
+1414	sc_info_global	SF	MonoBehaviour	2	1	0x1b6230c	06_其他游戏类
+1415	SC_Animator_Hit_State	SF	StateMachineBehaviour	3	3	0x1b62314	06_其他游戏类
+1416	sc_flag_check	SF	MonoBehaviour	1	3	0x1b625e0	04_战斗攻城
+1417	sc_level.ClassLevel		1417	2	1	0x1b62d7c	06_其他游戏类
+1418	sc_level.ClassMaterial		1418	5	1	0x1b62d84	06_其他游戏类
+1419	sc_level	SF	MonoBehaviour	3	5	0x1b62798	06_其他游戏类
+1420	sf_spawn_point	SF	MonoBehaviour	2	2	0x1b62d94	04_战斗攻城
+1421	sc_ads_rewarded	SF	MonoBehaviour	0	4	0x1b62e68	06_其他游戏类
+1422	sc_object_parent	SF	MonoBehaviour	1	4	0x1b631cc	06_其他游戏类
+1423	sc_save_light_settings	SF	MonoBehaviour	3	1	0x1b63300	02_存档设置
+1424	sc_script_sample	SF	sc_siege	0	4	0x1b63310	06_其他游戏类
+1425	SO_Data_Clans	SF	ScriptableObject	4	3	0x1b63324	05_势力经济经营
+1426	SO_Data_Objects	SF	ScriptableObject	3	2	0x1b634e8	06_其他游戏类
+1427	SO_Data_Units	SF	ScriptableObject	4	2	0x1b635c8	03_人物装备兵种
+1428	sc_settings_water	SF	MonoBehaviour	1	3	0x1b636a8	02_存档设置
+1429	sc_settings.ClassGraphics		1429	8	1	0x1b65870	02_存档设置
+1430	sc_settings.ClassQuality		1430	10	1	0x1b65878	02_存档设置
+1431	sc_settings.ClassShaders		1431	7	1	0x1b65880	02_存档设置
+1432	sc_settings.ClassLevelSettings		1432	0	1	0x1b65890	02_存档设置
+1433	sc_settings.ClassGameSettings		1433	3	1	0x1b65898	02_存档设置
+1434	sc_settings	SF	MonoBehaviour	13	41	0x1b63948	02_存档设置
+1435	NavMeshLink	UnityEngine.AI	MonoBehaviour	20	28	0x1b658a0	Assembly-CSharp其他
+1436	NavMeshModifier	UnityEngine.AI	MonoBehaviour	9	12	0x1b6642c	Assembly-CSharp其他
+1437	NavMeshModifierVolume	UnityEngine.AI	MonoBehaviour	9	12	0x1b6686c	Assembly-CSharp其他
+1438	CollectObjects	UnityEngine.AI		5	0		Assembly-CSharp其他
+1439	NavMeshSurface.<>c		1439	5	6	0x1b69658	Assembly-CSharp其他
+1440	NavMeshSurface	UnityEngine.AI	MonoBehaviour	35	50	0x1b66cd4	Assembly-CSharp其他
+1441	UIGradient.Type			6	0		Assembly-CSharp其他
+1442	UIGradient.Blend			5	0		Assembly-CSharp其他
+1443	UIGradient	UnityEngine.UI.Michsky.LSS	BaseMeshEffect	8	11	0x1b698e8	Assembly-CSharp其他
+1444	AdditiveLoadTrigger.EventType			4	0		Assembly-CSharp其他
+1445	AdditiveLoadTrigger	Michsky.LSS	MonoBehaviour	4	2	0x1b6aad8	Assembly-CSharp其他
+1446	LaunchURL	Michsky.LSS	MonoBehaviour	1	2	0x1b6acb0	Assembly-CSharp其他
+1447	LoadingScreen.<DestroyLoadingScreen>d__75		IEnumerator<object>,	5	6	0x1b6c558	Assembly-CSharp其他
+1448	LoadingScreen	Michsky.LSS	MonoBehaviour	67	11	0x1b6ad14	Assembly-CSharp其他
+1449	LoadingScreenManager.LoadingMode			4	0		Assembly-CSharp其他
+1450	LoadingScreenManager	Michsky.LSS	MonoBehaviour	14	8	0x1b6c904	Assembly-CSharp其他
+1451	SpinnerItem	Michsky.LSS	MonoBehaviour	3	3	0x1b6cdc0	Assembly-CSharp其他
+1452	Example	Exploder	MonoBehaviour	1	5	0x1b6d0d0	Assembly-CSharp其他
+1453	Explodable	Exploder	MonoBehaviour	0	1	0x1b6d43c	Assembly-CSharp其他
+1454	ExploderObject.SFXOption		1454	5	2	0x1b74c18	Assembly-CSharp其他
+1455	ExploderObject.FragmentOption		1455	17	2	0x1b74cb8	Assembly-CSharp其他
+1456	ExploderObject.OnExplosion		MulticastDelegate	0	4	0x1b6d15c	Assembly-CSharp其他
+1457	ExploderObject.ExplosionState			4	0		Assembly-CSharp其他
+1458	ExploderObject.OnCracked		MulticastDelegate	0	4	0x1b6d29c	Assembly-CSharp其他
+1459	ExploderObject.State			9	0		Assembly-CSharp其他
+1460	ExploderObject.CutMesh		1460	16	0		Assembly-CSharp其他
+1461	ExploderObject.MeshData		1461	7	0		Assembly-CSharp其他
+1462	ExploderObject.<>c		1462	2	3	0x1b74e8c	Assembly-CSharp其他
+1463	ExploderObject	Exploder	MonoBehaviour	44	27	0x1b6d444	Assembly-CSharp其他
+1464	ExploderOption	Exploder	MonoBehaviour	6	2	0x1b7448c	Assembly-CSharp其他
+1465	ExploderSettings	Exploder	1465	21	1	0x1b74f34	Assembly-CSharp其他
+1466	ExploderQueue	Exploder	1466	2	4	0x1b6e7a0	Assembly-CSharp其他
+1467	DeactivateOptions	Exploder		5	0		Assembly-CSharp其他
+1468	FadeoutOptions	Exploder		5	0		Assembly-CSharp其他
+1469	Fragment	Exploder	MonoBehaviour	24	16	0x1b75098	Assembly-CSharp其他
+1470	FragmentPool	Exploder	MonoBehaviour	9	20	0x1b6e028	Assembly-CSharp其他
+1471	Profiler	Exploder	1471	1	4	0x1b76960	Assembly-CSharp其他
+1472	ExploderSlowMotion	Exploder	MonoBehaviour	4	3	0x1b76e3c	Assembly-CSharp其他
+1473	ExploderUtils	Exploder	1473	0	11	0x1b76f98	Assembly-CSharp其他
+1474	HUDFPS	Exploder	MonoBehaviour	4	3	0x1b77208	Assembly-CSharp其他
+1475	TestVertexColors	Exploder	MonoBehaviour	0	2	0x1b7736c	Assembly-CSharp其他
+1476	ExploderSingleton	Exploder.Utils	MonoBehaviour	1	2	0x1b77474	Assembly-CSharp其他
+1477	Hull2D.<>c		1477	2	3	0x1b77988	Assembly-CSharp其他
+1478	Hull2D	Exploder.Utils	1478	0	5	0x1b77504	Assembly-CSharp其他
+1479	ArrayDictionary.DicItem<T>		1479	3	0		Assembly-CSharp其他
+1480	ArrayDictionary<T>	Exploder.Core	1480	4	10		Assembly-CSharp其他
+1481	Contour.MidPoint		1481	5	0		Assembly-CSharp其他
+1482	Contour	Exploder.Core	1482	5	6	0x1b77a3c	Assembly-CSharp其他
+1483	LSHash	Exploder.Core	1483	3	5	0x1b77da0	Assembly-CSharp其他
+1484	CutterMesh	Exploder.Core	1484	3	0		Assembly-CSharp其他
+1485	MeshCutter.Triangle		1485	7	0		Assembly-CSharp其他
+1486	MeshCutter	Exploder.Core	1486	16	9	0x1b6dff0	Assembly-CSharp其他
+1487	MeshUtils	Exploder.Core	1487	0	5	0x1b81644	Assembly-CSharp其他
+1488	Polygon	Exploder.Core	1488	5	8	0x1b81718	Assembly-CSharp其他
+1489	Plane.PointClass			6	0		Assembly-CSharp其他
+1490	Plane	Exploder.Core.Math	1490	5	13	0x1b82c6c	Assembly-CSharp其他
+1491	ExplodeAllObjects	Exploder.Examples	MonoBehaviour	4	5	0x1b833fc	Assembly-CSharp其他
+1492	CursorLocking	Exploder.Demo	MonoBehaviour	1	2	0x1b835d8	Assembly-CSharp其他
+1493	ExploderMouseLook.RotationAxes			5	0		Assembly-CSharp其他
+1494	ExploderMouseLook	Exploder.Demo	MonoBehaviour	13	4	0x1b836a4	Assembly-CSharp其他
+1495	GrenadeController	Exploder.Demo	MonoBehaviour	7	3	0x1b83af0	Assembly-CSharp其他
+1496	GrenadeObject	Exploder.Demo	MonoBehaviour	10	6	0x1b83d30	Assembly-CSharp其他
+1497	PanelChairBomb	Exploder.Demo	UseObject	6	4	0x1b84088	Assembly-CSharp其他
+1498	PanelResetScene	Exploder.Demo	UseObject	1	4	0x1b84444	Assembly-CSharp其他
+1499	PanelThrowObject	Exploder.Demo	UseObject	2	3	0x1b846a8	Assembly-CSharp其他
+1500	RPGController	Exploder.Demo	MonoBehaviour	4	5	0x1b84ad8	Assembly-CSharp其他
+1501	RobotScript	Exploder.Demo	MonoBehaviour	5	4	0x1b85130	Assembly-CSharp其他
+1502	Rocket.OnHit		MulticastDelegate	0	4	0x1b84b64	Assembly-CSharp其他
+1503	Rocket	Exploder.Demo	MonoBehaviour	13	6	0x1b852e8	Assembly-CSharp其他
+1504	ShotgunController	Exploder.Demo	MonoBehaviour	13	3	0x1b857c0	Assembly-CSharp其他
+1505	TargetType	Exploder.Demo		6	0		Assembly-CSharp其他
+1506	TargetManager	Exploder.Demo	MonoBehaviour	6	8	0x1b85c38	Assembly-CSharp其他
+1507	ThrowObject	Exploder.Demo	MonoBehaviour	1	3	0x1b86480	Assembly-CSharp其他
+1508	UseObject	Exploder.Demo	MonoBehaviour	3	3	0x1b8417c	Assembly-CSharp其他
+1509	WeaponManager	Exploder.Demo	MonoBehaviour	2	2	0x1b86588	Assembly-CSharp其他
+1510	DemoClickExplode.<>c		1510	3	4	0x1b86e34	Assembly-CSharp其他
+1511	DemoClickExplode	Exploder.Demo	MonoBehaviour	3	9	0x1b86694	Assembly-CSharp其他
+1512	DemoClickExplode2D.<>c		1512	3	4	0x1b87680	Assembly-CSharp其他
+1513	DemoClickExplode2D	Exploder.Demo	MonoBehaviour	3	9	0x1b86f14	Assembly-CSharp其他
+1514	DemoSelfExplode	Exploder.Demo	MonoBehaviour	1	6	0x1b87760	Assembly-CSharp其他
+1515	DemoSimple.<>c		1515	3	4	0x1b87fc8	Assembly-CSharp其他
+1516	DemoSimple	Exploder.Demo	MonoBehaviour	2	3	0x1b87ac0	Assembly-CSharp其他
+1517	sc_tool_log	M_Tools	MonoBehaviour	5	5	0x1b880a8	06_其他游戏类
+1518	sc_commands	M_Tools	MonoBehaviour	1	4	0x1b88600	06_其他游戏类
+1519	sc_editor_info.ClassText		1519	2	1	0x1b886a0	06_其他游戏类
+1520	sc_editor_info.ClassColor		1520	2	1	0x1b886a8	06_其他游戏类
+1521	sc_editor_info	M_Tools	MonoBehaviour	2	1	0x1b88698	06_其他游戏类
+1522	sc_gizmos.EnumType			7	0		06_其他游戏类
+1523	sc_gizmos	M_Tools	MonoBehaviour	6	7	0x1b886b0	06_其他游戏类
+1524	EnumMaterialType	M_Tools		11	0		06_其他游戏类
+1525	sc_materials_helper	M_Tools	MonoBehaviour	15	2	0x1b89184	06_其他游戏类
+1526	sc_mesh_materials_helper	M_Tools	MonoBehaviour	10	2	0x1b8a7c0	06_其他游戏类
+1527	sc_objects_helper	M_Tools	MonoBehaviour	4	5	0x1b8af1c	06_其他游戏类
+1528	sc_set_mesh_bones	M_Tools	MonoBehaviour	1	4	0x1b8b6d4	06_其他游戏类
+1529	sc_sound_controller	M_SC	MonoBehaviour	4	6	0x1b8bc94	06_其他游戏类
+1530	sc_shadow	M_SS	MonoBehaviour	0	2	0x1b8c3a4	06_其他游戏类
+1531	ClassPool	M_Pool	1531	2	1	0x1b8c41c	06_其他游戏类
+1532	ClassPoolObjects	M_Pool	1532	9	1	0x1b8c4a4	06_其他游戏类
+1533	ClassEnumPools	M_Pool	1533	1	1	0x1b8c5a4	06_其他游戏类
+1534	EnumObjectPool	M_Pool		5	0		06_其他游戏类
+1535	sc_pool_controller	M_Pool	MonoBehaviour	5	14	0x1b8c5ac	06_其他游戏类
+1536	sc_lod	M_LG	MonoBehaviour	6	4	0x1b8ddb0	06_其他游戏类
+1537	sc_lod_controller.LOD		1537	17	1	0x1b8fc48	06_其他游戏类
+1538	sc_lod_controller.LOD_List		1538	1	1	0x1b91db4	06_其他游戏类
+1539	sc_lod_controller.LOD_Renderer		1539	1	1	0x1b8fc40	06_其他游戏类
+1540	sc_lod_controller.LOD_Pool		1540	2	1	0x1b90080	06_其他游戏类
+1541	sc_lod_controller.LOD_Matrix		1541	1	1	0x1b8f1d0	06_其他游戏类
+1542	sc_lod_controller.EnumTypeDistance			17	0		06_其他游戏类
+1543	sc_lod_controller.EnumType			5	0		06_其他游戏类
+1544	sc_lod_controller.DelegateCheckLOD		MulticastDelegate	0	4	0x1b8eb54	06_其他游戏类
+1545	sc_lod_controller.DelegateSetLOD		MulticastDelegate	0	4	0x1b8ec5c	06_其他游戏类
+1546	sc_lod_controller.DelegateActivateLOD		MulticastDelegate	0	4	0x1b8ed68	06_其他游戏类
+1547	sc_lod_controller.DelegateActivateCurrentLOD		MulticastDelegate	0	4	0x1b8ee74	06_其他游戏类
+1548	sc_lod_controller	M_LG	MonoBehaviour	26	41	0x1b8ddd0	06_其他游戏类
+1549	sc_lod_group	M_LG	MonoBehaviour	6	4	0x1b91fe0	06_其他游戏类
+1550	sc_analytics	M_Analytics	MonoBehaviour	2	3	0x1b92084	06_其他游戏类
+1551	MoreGames.Translation		1551	3	2	0x1b92f10	Assembly-CSharp其他
+1552	MoreGames	M_Ads	MonoBehaviour	12	12	0x1b9214c	Assembly-CSharp其他
+1553	MoreGamesItem	M_Ads	MonoBehaviour	6	9	0x1b92f70	Assembly-CSharp其他
+1554	Ads.AdService		1554	6	1	0x1b94a00	Assembly-CSharp其他
+1555	Ads.ClassStartAdTimer		1555	4	1	0x1b949f0	Assembly-CSharp其他
+1556	Ads.EnumAdType			5	0		Assembly-CSharp其他
+1557	Ads.ClassReward		1557	2	1	0x1b949f8	Assembly-CSharp其他
+1558	Ads	M_Ads	MonoBehaviour	26	20	0x1b931f0	Assembly-CSharp其他
+1559	AdsBase	M_Ads	MonoBehaviour	1	6	0x1b94a08	Assembly-CSharp其他
+1560	CustomAds.ClassCustomAds		1560	2	1	0x1b952d4	Assembly-CSharp其他
+1561	CustomAds.ClassCustomAd		1561	3	1	0x1b952e4	Assembly-CSharp其他
+1562	CustomAds	M_Ads	AdsBase	3	13	0x1b94a90	Assembly-CSharp其他
+1563	RewardButton	M_Ads	MonoBehaviour	8	6	0x1b952f4	Assembly-CSharp其他
+1564	ui_resize_element.RectTransformParams		1564	0	4	0x1b958fc	06_其他游戏类
+1565	ui_resize_element	M_Ads	MonoBehaviour	5	2	0x1b95784	06_其他游戏类
+1566	sc_ad_starting_gui	M_Ads	MonoBehaviour	3	5	0x1b959ec	06_其他游戏类
+1567	sc_ads.AdMob		1567	5	1	0x1b99940	06_其他游戏类
+1568	sc_ads.AdMobID		1568	4	1	0x1b99948	06_其他游戏类
+1569	sc_ads.UnityAds		1569	5	1	0x1b99a1c	06_其他游戏类
+1570	sc_ads.ClassCustomAds		1570	4	1	0x1b99aa0	06_其他游戏类
+1571	sc_ads.ClassCustomAd		1571	3	1	0x1b99ab0	06_其他游戏类
+1572	sc_ads.Banner		1572	2	1	0x1b99ac0	06_其他游戏类
+1573	sc_ads.ClassStartAdTimer		1573	4	1	0x1b992e8	06_其他游戏类
+1574	sc_ads.EnumAdType			5	0		06_其他游戏类
+1575	sc_ads.EnumAdCondition			4	0		06_其他游戏类
+1576	sc_ads.<>c		1576	17	18	0x1b99ac8	06_其他游戏类
+1577	sc_ads.<PauseFalse>d__91		IEnumerator<object>,	6	6	0x1b99044	06_其他游戏类
+1578	sc_ads.<ShowInterstitialAdCoroutine>d__41		IEnumerator<object>,	6	6	0x1b96910	06_其他游戏类
+1579	sc_ads	M_Ads	MonoBehaviour,	25	76	0x1b95d20	06_其他游戏类
+1580	sc_ads_events	M_Ads	MonoBehaviour	0	3	0x1b9a608	06_其他游戏类
+1581	sc_ads_reward	M_Ads	MonoBehaviour	3	5	0x1b9a758	06_其他游戏类
+1582	sc_ads_scene	M_Ads	MonoBehaviour	4	4	0x1b9a960	06_其他游戏类
+1583	sc_custom_ads.ClassDescription		1583	1	1	0x1b9b970	06_其他游戏类
+1584	sc_custom_ads.EnumCount			5	0		06_其他游戏类
+1585	sc_custom_ads.EnumShowImageType			4	0		06_其他游戏类
+1586	sc_custom_ads.<FadeToNewImage>d__41		IEnumerator<object>,	7	6	0x1b9b580	06_其他游戏类
+1587	sc_custom_ads.<ImageSlideshowRoutine>d__40		IEnumerator<object>,	5	6	0x1b9b4d0	06_其他游戏类
+1588	sc_custom_ads	M_Ads	MonoBehaviour	30	12	0x1b9ab68	06_其他游戏类
+1589	AdMob.PlatformSettings		1589	8	5	0x1b9e740	Assembly-CSharp其他
+1590	AdMob.AdState			6	0		Assembly-CSharp其他
+1591	AdMob.<InitializationCoroutine>d__42		IEnumerator<object>,	7	6	0x1b9c620	Assembly-CSharp其他
+1592	AdMob.<LoadAdsCoroutine>d__46		IEnumerator<object>,	7	6	0x1b9c8d4	Assembly-CSharp其他
+1593	AdMob	M_Ads	AdsBase	33	67	0x1b9bd00	Assembly-CSharp其他
+1594	UnityAds.PlatformSettings		1594	8	5	0x1ba0050	Assembly-CSharp其他
+1595	UnityAds.AdState			6	0		Assembly-CSharp其他
+1596	UnityAds.<InitializationCoroutine>d__24		IEnumerator<object>,	7	6	0x1b9ee64	Assembly-CSharp其他
+1597	UnityAds.<LoadAdsCoroutine>d__26		IEnumerator<object>,	7	6	0x1b9ef08	Assembly-CSharp其他
+1598	UnityAds	M_Ads	AdsBase,	17	37	0x1b9ea08	Assembly-CSharp其他
+1599	YandexAds.PlatformSettings		1599	8	5	0x1ba27e0	Assembly-CSharp其他
+1600	YandexAds.AdState			6	0		Assembly-CSharp其他
+1601	YandexAds.<LoadAdsCoroutine>d__38		IEnumerator<object>,	7	6	0x1ba0b54	Assembly-CSharp其他
+1602	YandexAds	M_Ads	AdsBase	28	57	0x1ba02f0	Assembly-CSharp其他
+1603	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=12		1603	0	0		Assembly-CSharp其他
+1604	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=13		1604	0	0		Assembly-CSharp其他
+1605	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=16		1605	0	0		Assembly-CSharp其他
+1606	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=20		1606	0	0		Assembly-CSharp其他
+1607	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=24		1607	0	0		Assembly-CSharp其他
+1608	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=28		1608	0	0		Assembly-CSharp其他
+1609	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=32		1609	0	0		Assembly-CSharp其他
+1610	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=36		1610	0	0		Assembly-CSharp其他
+1611	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=40		1611	0	0		Assembly-CSharp其他
+1612	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=42		1612	0	0		Assembly-CSharp其他
+1613	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=44		1613	0	0		Assembly-CSharp其他
+1614	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=48		1614	0	0		Assembly-CSharp其他
+1615	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=56		1615	0	0		Assembly-CSharp其他
+1616	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=60		1616	0	0		Assembly-CSharp其他
+1617	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=64		1617	0	0		Assembly-CSharp其他
+1618	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=76		1618	0	0		Assembly-CSharp其他
+1619	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=80		1619	0	0		Assembly-CSharp其他
+1620	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=84		1620	0	0		Assembly-CSharp其他
+1621	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=100		1621	0	0		Assembly-CSharp其他
+1622	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=108		1622	0	0		Assembly-CSharp其他
+1623	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=172		1623	0	0		Assembly-CSharp其他
+1624	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=240		1624	0	0		Assembly-CSharp其他
+1625	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=260		1625	0	0		Assembly-CSharp其他
+1626	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=420		1626	0	0		Assembly-CSharp其他
+1627	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=32061		1627	0	0		Assembly-CSharp其他
+1628	<PrivateImplementationDetails>.__StaticArrayInitTypeSize=60303		1628	0	0		Assembly-CSharp其他
+1629	<PrivateImplementationDetails>		1629	94	1	0x1ba2930	Assembly-CSharp其他
+1630	__JobReflectionRegistrationOutput__1221673671587648887		1630	0	2	0x1ba29ac	Assembly-CSharp其他
+1631	<Module>		1631	0	0		Assembly-CSharp其他
+1632	Interop.Error			83	0		Assembly-CSharp其他
+1633	Interop.ErrorInfo		1633	4	6	0x2aa2708	Assembly-CSharp其他
+1634	Interop.Sys.NodeType			11	0		Assembly-CSharp其他
+1635	Interop.Sys.DirectoryEntry		1635	3	1	0x2aa31bc	Assembly-CSharp其他
+1636	Interop.Sys.FileStatus		1636	17	0		Assembly-CSharp其他
+1637	Interop.Sys.FileStatusFlags			4	0		Assembly-CSharp其他
+1638	Interop.Sys.Permissions			15	0		Assembly-CSharp其他
+1639	Interop.Sys		1639	1	29	0x2aa2458	Assembly-CSharp其他
+1640	Interop		1640	0	6	0x2aa1e94	Assembly-CSharp其他
+1641	InteropErrorExtensions		1641	0	1	0x2aa32e4	Assembly-CSharp其他
+1642	Locale		1642	0	2	0x2aa32ec	Assembly-CSharp其他
+1643	SR		1643	0	8	0x2aa32f8	Assembly-CSharp其他
+1644	CertificateImportFlags	Mono		5	0		Assembly-CSharp其他
+1645	DependencyInjector	Mono	1645	3	4	0x2aa34f4	Assembly-CSharp其他
+1646	ISystemCertificateProvider	Mono	1646	0	0		Assembly-CSharp其他
+1647	ISystemDependencyProvider	Mono	1647	0	0		Assembly-CSharp其他
+1648	Runtime	Mono	1648	1	1	0x2aa3a4c	Assembly-CSharp其他
+1649	RuntimeClassHandle	Mono	1649	2	7	0x2aa3ac8	Assembly-CSharp其他
+1650	RuntimeRemoteClassHandle	Mono	1650	2	1	0x2aa3c24	Assembly-CSharp其他
+1651	RuntimeGenericParamInfoHandle	Mono	1651	3	5	0x2aa3c3c	Assembly-CSharp其他
+1652	RuntimeEventHandle	Mono	1652	2	4	0x2aa3de4	Assembly-CSharp其他
+1653	RuntimePropertyHandle	Mono	1653	2	4	0x2aa3ef4	Assembly-CSharp其他
+1654	RuntimeGPtrArrayHandle	Mono	1654	3	6	0x2aa4004	Assembly-CSharp其他
+1655	RuntimeMarshal	Mono	1655	0	6	0x2aa40c4	Assembly-CSharp其他
+1656	RuntimeStructs.RemoteClass		1656	6	0		Assembly-CSharp其他
+1657	RuntimeStructs.MonoClass		1657	0	0		Assembly-CSharp其他
+1658	RuntimeStructs.GenericParamInfo		1658	6	0		Assembly-CSharp其他
+1659	RuntimeStructs.GPtrArray		1659	3	0		Assembly-CSharp其他
+1660	RuntimeStructs	Mono	1660	0	0		Assembly-CSharp其他
+1661	MonoAssemblyName.<public_key_token>e__FixedBuffer		1661	2	0		Assembly-CSharp其他
+1662	MonoAssemblyName	Mono	1662	14	0		Assembly-CSharp其他
+1663	ValueTuple	Mono	1663	0	0		Assembly-CSharp其他
+1664	ValueTuple<T1>	Mono	1664	2	0		Assembly-CSharp其他
+1665	ValueTuple<T1,	Mono	1665	3	0		Assembly-CSharp其他
+1666	ValueTuple<T1,	Mono	1666	4	0		Assembly-CSharp其他
+1667	ValueTuple<T1,	Mono	1667	5	0		Assembly-CSharp其他
+1668	ValueTuple<T1,	Mono	1668	6	0		Assembly-CSharp其他
+1669	SafeGPtrArrayHandle	Mono	IEnumerator<object>	3	4	0x2aa4304	Assembly-CSharp其他
+1670	SafeStringMarshal	Mono	IEnumerator<object>	3	6	0x2aa435c	Assembly-CSharp其他
+1671	SecurityParser	Mono.Xml	SmallXmlParser,	3	10	0x2aa43d8	Assembly-CSharp其他
+1672	SmallXmlParser.IContentHandler		1672	0	0		Assembly-CSharp其他
+1673	SmallXmlParser.IAttrList		1673	0	0		Assembly-CSharp其他
+1674	SmallXmlParser.AttrListImpl		IEnumerator<object>	5	9	0x2aa65c8	Assembly-CSharp其他
+1675	SmallXmlParser	Mono.Xml	1675	12	23	0x2aa4440	Assembly-CSharp其他
+1676	SmallXmlParserException	Mono.Xml	SystemException	2	1	0x2aa4cf0	Assembly-CSharp其他
+1677	MonoPInvokeCallbackAttribute	Mono.Interop	Attribute	0	1	0x2aa6820	Assembly-CSharp其他
+1678	CodePointIndexer.TableRange		1678	5	1	0x2aa698c	Assembly-CSharp其他
+1679	CodePointIndexer	Mono.Globalization.Unicode	1679	4	2	0x2aa6828	Assembly-CSharp其他
+1680	TailoringInfo	Mono.Globalization.Unicode	1680	4	1	0x2aa6a2c	Assembly-CSharp其他
+1681	Contraction	Mono.Globalization.Unicode	1681	4	1	0x2aa6a70	Assembly-CSharp其他
+1682	ContractionComparer	Mono.Globalization.Unicode	IEnumerator<object>	1	3	0x2aa6ad8	Assembly-CSharp其他
+1683	Level2Map	Mono.Globalization.Unicode	1683	2	1	0x2aa6be0	Assembly-CSharp其他
+1684	MSCompatUnicodeTable.<>c		1684	2	3	0x2aa8900	Assembly-CSharp其他
+1685	MSCompatUnicodeTable	Mono.Globalization.Unicode	1685	20	21	0x2aa6c10	Assembly-CSharp其他
+1686	MSCompatUnicodeTableUtil	Mono.Globalization.Unicode	1686	7	1	0x2aa8994	Assembly-CSharp其他
+1687	NormalizationTableUtil	Mono.Globalization.Unicode	1687	5	3	0x2aa8e04	Assembly-CSharp其他
+1688	SimpleCollator.Context		1688	7	1	0x2aaac14	Assembly-CSharp其他
+1689	SimpleCollator.PreviousInfo		1689	2	1	0x2aac7b0	Assembly-CSharp其他
+1690	SimpleCollator.Escape		1690	6	0		Assembly-CSharp其他
+1691	SimpleCollator.ExtenderType			7	0		Assembly-CSharp其他
+1692	SimpleCollator	Mono.Globalization.Unicode	IEnumerator<object>	12	48	0x2aa9248	Assembly-CSharp其他
+1693	SortKeyBuffer	Mono.Globalization.Unicode	1693	22	11	0x2aaa400	Assembly-CSharp其他
+1694	ASN1	Mono.Security	1694	5	10	0x2aaf0f8	Assembly-CSharp其他
+1695	BitConverterLE	Mono.Security	1695	0	9	0x2aaff78	Assembly-CSharp其他
+1696	CryptoConvert	Mono.Security.Cryptography	1696	0	18	0x2ab024c	Assembly-CSharp其他
+1697	KeyBuilder	Mono.Security.Cryptography	1697	2	3	0x2ab2768	Assembly-CSharp其他
+1698	KeyPairPersistence	Mono.Security.Cryptography	1698	18	29	0x2ab28c0	Assembly-CSharp其他
+1699	MD2	Mono.Security.Cryptography	HashAlgorithm	0	2	0x2ab4348	Assembly-CSharp其他
+1700	MD2Managed	Mono.Security.Cryptography	MD2	6	7	0x2ab448c	Assembly-CSharp其他
+1701	MD4	Mono.Security.Cryptography	HashAlgorithm	0	2	0x2ab4a54	Assembly-CSharp其他
+1702	MD4Managed	Mono.Security.Cryptography	MD4	5	15	0x2ab4ac4	Assembly-CSharp其他
+1703	PKCS1	Mono.Security.Cryptography	1703	4	21	0x2ab581c	Assembly-CSharp其他
+1704	RSAManaged.KeyGeneratedEventHandler		MulticastDelegate	0	2	0x2ab9ed0	Assembly-CSharp其他
+1705	RSAManaged	Mono.Security.Cryptography	RSA	18	17	0x2ab7470	Assembly-CSharp其他
+1706	SymmetricTransform	Mono.Security.Cryptography	IEnumerator<object>,	17	22	0x2ab9ff0	Assembly-CSharp其他
+1707	DSAManaged.KeyGeneratedEventHandler		MulticastDelegate	0	2	0x2abd6cc	Assembly-CSharp其他
+1708	DSAManaged	Mono.Security.Cryptography	DSA	18	19	0x2abb754	Assembly-CSharp其他
+1709	BigInteger.Sign			5	0		Assembly-CSharp其他
+1710	BigInteger.ModulusRing		1710	2	6	0x2abf9f8	Assembly-CSharp其他
+1711	BigInteger.Kernel		1711	0	16	0x2abdb28	Assembly-CSharp其他
+1712	BigInteger	Mono.Math	1712	5	49	0x2abd7ec	Assembly-CSharp其他
+1713	ConfidenceFactor	Mono.Math.Prime		8	0		Assembly-CSharp其他
+1714	PrimalityTest	Mono.Math.Prime	MulticastDelegate	0	2	0x2ac0980	Assembly-CSharp其他
+1715	PrimalityTests	Mono.Math.Prime	1715	0	4	0x2ac0aa0	Assembly-CSharp其他
+1716	PrimeGeneratorBase	Mono.Math.Prime.Generator	1716	0	4	0x2ac10bc	Assembly-CSharp其他
+1717	SequentialSearchPrimeGeneratorBase	Mono.Math.Prime.Generator	PrimeGeneratorBase	0	5	0x2ac1140	Assembly-CSharp其他
+1718	Win32Native	Microsoft.Win32	1718	0	2	0x2ac14b0	Assembly-CSharp其他
+1719	SafeHandleCache<T>	Microsoft.Win32.SafeHandles	1719	1	1		Assembly-CSharp其他
+1720	SafePasswordHandle	Microsoft.Win32.SafeHandles	SafeHandle	0	7	0x2ac1518	Assembly-CSharp其他
+1721	SafeFileHandle	Microsoft.Win32.SafeHandles	SafeHandleZeroOrMinusOneIsInvalid	0	2	0x2ac1730	Assembly-CSharp其他
+1722	SafeWaitHandle	Microsoft.Win32.SafeHandles	SafeHandleZeroOrMinusOneIsInvalid	0	2	0x2ac17e8	Assembly-CSharp其他
+1723	SafeHandleZeroOrMinusOneIsInvalid	Microsoft.Win32.SafeHandles	SafeHandle	0	2	0x2ac175c	Assembly-CSharp其他
+1724	SafeHandleMinusOneIsInvalid	Microsoft.Win32.SafeHandles	SafeHandle	0	2	0x2ac1884	Assembly-CSharp其他
+1725	TaskTrace	Internal.Threading.Tasks.Tracing	1725	2	5	0x2ac1900	Assembly-CSharp其他
+1726	AsyncStatus	Internal.Runtime.Augments		6	0		Assembly-CSharp其他
+1727	TaskTraceCallbacks	Internal.Runtime.Augments	1727	0	0		Assembly-CSharp其他
+1728	RuntimeAugments	Internal.Runtime.Augments	1728	2	3	0x2ac1b8c	Assembly-CSharp其他
+1729	ReflectionExecutionDomainCallbacks	Internal.Runtime.Augments	1729	0	2	0x2ac1c88	Assembly-CSharp其他
+1730	RuntimeThread	Internal.Runtime.Augments	1730	3	9	0x2ac1cdc	Assembly-CSharp其他
+1731	Helpers	Internal.Cryptography	1731	0	6	0x2ac1e60	Assembly-CSharp其他
+1732	string.TrimType			5	0		Assembly-CSharp其他
+1733	string.ProbabilisticMap		1733	0	0		Assembly-CSharp其他
