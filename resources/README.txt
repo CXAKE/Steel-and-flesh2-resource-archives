@@ -1,5 +1,5 @@
 钢铁之躯2 (com.VS.SteelAndFlesh2) 2.3.0 资源导出包
-APK: /storage/emulated/0/MT2/apks/钢铁之躯2_2.3.0.apk
+APK: 钢铁之躯2_2.3.0.apk
 架构: arm64-v8a（仅此架构）
 引擎: Unity 6000.3.20f1 / IL2CPP
 原 APK 未修改。

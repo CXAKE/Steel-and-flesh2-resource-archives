@@ -3,6 +3,14 @@
 #   python3 反汇编函数.py 0x1A61104 0x40
 #   python3 反汇编函数.py --class sc_net_work --method CloseServer
 # 依赖：binutils 的 objdump（aarch64）；脚本自己定位 原始输出/libil2cpp.so 与 script.json
+"""按 RVA 或 类名+方法名 反汇编 libil2cpp.so 中的单个函数。
+
+用法：
+  python3 反汇编函数.py 0x1A61104 0x40
+  python3 反汇编函数.py --class sc_net_work --method CloseServer
+
+依赖：支持 AArch64 的 binutils objdump。
+"""
 import sys, os, json, subprocess, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -30,7 +38,10 @@ def find_method(cls, meth):
     return None
 
 if __name__ == '__main__':
-    if len(sys.argv) >= 2 and sys.argv[1] in ('-h', '--help'):
+    if len(sys.argv) < 2:
+        print(__doc__)
+        sys.exit(1)
+    if sys.argv[1] in ('-h', '--help'):
         print(__doc__); sys.exit(0)
     if len(sys.argv) >= 4 and sys.argv[1] == '--class' and sys.argv[3] == '--method':
         cls, meth = sys.argv[2], sys.argv[4]

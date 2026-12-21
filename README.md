@@ -92,6 +92,7 @@
 ```text
 SteelAndFlesh2-2.3.0/
 ├── README.md                    # 你正在看的这份说明
+├── NOTICE.md                    # 版权与使用说明
 ├── .gitignore                   # 排除大 ZIP、临时文件
 ├── .gitattributes               # 二进制文件与换行规则
 ├── docs/

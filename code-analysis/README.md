@@ -1,6 +1,6 @@
 # 钢铁之躯2（com.VS.SteelAndFlesh2）2.3.0 代码分析包
 
-来源 APK：`/storage/emulated/0/MT2/apks/钢铁之躯2_2.3.0.apk`
+来源 APK：`钢铁之躯2_2.3.0.apk`
 Unity 6000.3.20f1 / IL2CPP / arm64-v8a / IL2CPP metadata **version 39**
 
 ## 包里有什么
@@ -12,7 +12,7 @@ Unity 6000.3.20f1 / IL2CPP / arm64-v8a / IL2CPP metadata **version 39**
 | `原始输出/il2cpp.h` | C 结构体布局（IDA/Ghidra 用） |
 | `原始输出/stringliteral.json` | 字符串字面量表 |
 | `原始输出/libil2cpp.so` | APK 里原样提取的 IL2CPP 主库 |
-| `DummyDll/` | 87 个 Dumper 生成的占位程序集（86 个程序集 + Il2CppDummyDll.dll）；`Assembly-CSharp.dll` 可用 dnSpy / ILSpy 打开看类结构 |
+| `DummyDll/` | 87 个 Dumper 生成文件（86 个 `.dll` + `__Generated`）；`Assembly-CSharp.dll` 可用 dnSpy / ILSpy 打开看类结构 |
 | `游戏类/` | 从 dump.cs 抽出的 938 个游戏类，按模块分 6 个文件（不含 Photon/Unity/广告等第三方库） |
 | `清单/类清单.tsv` | 1734 个 Assembly-CSharp 类型的类名、基类、字段数、方法数、首个方法 RVA、分类 |
 | `清单/关键方法RVA索引.tsv` | 1051 个游戏方法（带关键字筛选）的类名、签名、RVA、文件 Offset、属性 |
@@ -45,5 +45,5 @@ RVA 与文件偏移：`文件偏移 = RVA - 0x4000`（本 SO 的代码段偏移�
 
 - 官方 Il2CppDumper v6.7.46 不支持 metadata v39，本次用的是支持 v39 的分支
   `benjGam/Il2CppDumper-v39-rva-fixed`（含 FieldRVA 修正），用 .NET 8 编译运行；
-  输出目录：`/tmp/tools/v39/build`。
+  输出目录为本地临时构建目录（未纳入仓库）。
 - 原始 APK 未修改。
